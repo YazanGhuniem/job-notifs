@@ -5,8 +5,8 @@
   "fifththird"
  ],
  "failures": {
-  "fifththird": 38,
-  "nvidia": 38,
+  "fifththird": 39,
+  "nvidia": 39,
   "uber": 18
  },
  "seen": {
@@ -982,5 +982,5 @@
   "ff6e7f33fefee10a": "2026-11-21T03:35:06+00:00",
   "ffbec46b18c6eb00": "2026-09-15T05:31:14+00:00"
  },
- "updated_at": "2026-11-28T09:30:36+00:00"
+ "updated_at": "2026-11-28T17:50:40+00:00"
 }
