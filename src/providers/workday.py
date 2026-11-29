@@ -57,12 +57,24 @@ INTERN_FACET_RE = re.compile(r"\bintern|\bco-?op\b", re.I)
 _lock = threading.Lock()
 _last_request = 0.0
 _session = None
+# Set once a request is still 429 after every backoff. GitHub Actions runners
+# share IPs that Workday blocks from the first request, and the limit is
+# shared across tenants — so once one board is shut out, the rest will be too.
+# Fail them fast instead of burning ~3 minutes each and risking the job's
+# timeout (a cancelled run sends alerts but never saves state).
+_blocked = False
+
+
+class WorkdayBlocked(RuntimeError):
+    pass
 
 
 def _post(api: str, body: dict) -> dict:
     """One paced, rate-limit-aware Workday request. Serialised process-wide."""
-    global _last_request, _session
+    global _last_request, _session, _blocked
     with _lock:
+        if _blocked:
+            raise WorkdayBlocked("skipped: Workday already rate-limited this run")
         if _session is None:
             _session = make_session(retry_429=False)
         for wait in (*BACKOFF, None):
@@ -79,6 +91,8 @@ def _post(api: str, body: dict) -> dict:
             if r.status_code != 429 or wait is None:
                 break
             time.sleep(wait)
+        if r.status_code == 429:
+            _blocked = True
         r.raise_for_status()
         return r.json()
 

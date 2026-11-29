@@ -64,7 +64,13 @@ companies:
       # Hardware-heavy but big CS-internship employers. Tesla alone is ~60
       # listings; delete these two lines if it turns out to be noise.
       - Tesla
-      - Nvidia Corporation
+      # Was "Nvidia Corporation", which never matched — the feed calls it
+      # "NVIDIA". NVIDIA and P&G also have direct Workday entries below, but
+      # Workday blocks GitHub Actions' IPs outright (Nov 2026), so in CI the
+      # feed is the only thing that reaches them. If the direct fetch ever
+      # works there too, expect the odd duplicate alert (different job IDs).
+      - NVIDIA
+      - Procter & Gamble
 
   microsoft:
     name: Microsoft
