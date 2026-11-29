@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29 22:47 UTC",
- "count": 647,
+ "updated": "2026-11-29 23:07 UTC",
+ "count": 692,
  "jobs": [
   {
    "title": "Machine Learning Engineer Intern - PhD",
@@ -45,6 +45,33 @@
    "url": "https://www.tesla.com/careers/search/job/291227",
    "posted": "2026-11-25",
    "found": "2026-11-25",
+   "phd": false
+  },
+  {
+   "title": "Software Engineer Intern - Simulation Technology",
+   "company": "NVIDIA",
+   "location": "Canada | Santa Clara, CA | United States",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineering-Intern--Simulation-Technology---Summer-2027_JR2029531",
+   "posted": "2026-11-25",
+   "found": "2026-11-29",
+   "phd": false
+  },
+  {
+   "title": "AI and Quant Devtech Engineering Intern",
+   "company": "NVIDIA",
+   "location": "Canada | Santa Clara, CA | United States",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineering-Intern---Summer-2027_JR2030517",
+   "posted": "2026-11-25",
+   "found": "2026-11-29",
+   "phd": false
+  },
+  {
+   "title": "Developer Technology Intern",
+   "company": "NVIDIA",
+   "location": "Canada | Santa Clara, CA | United States",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Intern--AI---Summer-2027_JR2030178",
+   "posted": "2026-11-25",
+   "found": "2026-11-29",
    "phd": false
   },
   {
@@ -208,6 +235,15 @@
    "posted": "2026-11-19",
    "found": "2026-11-20",
    "phd": true
+  },
+  {
+   "title": "Applied Research Scientist Intern - Agentic Biology",
+   "company": "NVIDIA",
+   "location": "United States",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Research-Scientist-Intern--Agentic-Biology---Summer-2027_JR2029307",
+   "posted": "2026-11-19",
+   "found": "2026-11-29",
+   "phd": false
   },
   {
    "title": "2027 - AI and People Transformation Intern, NYC",
@@ -561,6 +597,15 @@
    "phd": false
   },
   {
+   "title": "Performance Engineering Intern - Platform Performance and Power",
+   "company": "NVIDIA",
+   "location": "Canada | Santa Clara, CA | United States",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Performance-Engineering-Intern--Platform-Performance-and-Power----Spring-2027_JR2029541",
+   "posted": "2026-11-10",
+   "found": "2026-11-29",
+   "phd": false
+  },
+  {
    "title": "Research Scientist Intern - AI Core Machine Learning",
    "company": "Meta",
    "location": "Menlo Park, CA | Sunnyvale, CA",
@@ -603,6 +648,15 @@
    "url": "https://lifeattiktok.com/search/7704986879082907909",
    "posted": "2026-11-09",
    "found": "2026-11-09",
+   "phd": false
+  },
+  {
+   "title": "Systems Research Intern - Observability",
+   "company": "NVIDIA",
+   "location": "Canada | Santa Clara, CA | United States",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Systems-Research-Intern--Observability---Summer-2027_JR2026644",
+   "posted": "2026-11-09",
+   "found": "2026-11-29",
    "phd": false
   },
   {
@@ -876,6 +930,15 @@
    "phd": false
   },
   {
+   "title": "Research and Engineering Intern - Agentic Systems Intelligence",
+   "company": "NVIDIA",
+   "location": "Austin, TX | Redmond, WA | Santa Clara, CA",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-and-Engineering-Intern--Agentic-Systems-Intelligence---Summer-2027_JR2028260",
+   "posted": "2026-11-05",
+   "found": "2026-11-29",
+   "phd": false
+  },
+  {
    "title": "Research Intern - Multiple Teams",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -939,6 +1002,15 @@
    "phd": true
   },
   {
+   "title": "Talent Analytics & Assessment Science Intern",
+   "company": "Procter & Gamble",
+   "location": "Cincinnati, OH",
+   "url": "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Intern--Talent-Analytics---Assessment-Science_R000162095",
+   "posted": "2026-11-04",
+   "found": "2026-11-29",
+   "phd": false
+  },
+  {
    "title": "Software Engineer, Internship - Connectivity Platform and Product",
    "company": "Palantir",
    "location": "New York, NY | United States",
@@ -954,6 +1026,15 @@
    "url": "https://jobs.lever.co/palantir/45e4617d-d658-4b30-8dc9-378ca84a027a",
    "posted": "2026-11-04",
    "found": "2026-11-10",
+   "phd": false
+  },
+  {
+   "title": "Deep Learning Scientist Intern - LLM, Multimodal and Agentic AI",
+   "company": "NVIDIA",
+   "location": "Canada | Santa Clara, CA | United States",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Scientist-Intern--LLM--Multimodal-and-Agentic-AI---Summer-2027_JR2027548",
+   "posted": "2026-11-04",
+   "found": "2026-11-29",
    "phd": false
   },
   {
@@ -1018,6 +1099,24 @@
    "posted": "2026-11-03",
    "found": "2026-11-03",
    "phd": true
+  },
+  {
+   "title": "Math Libraries Intern",
+   "company": "NVIDIA",
+   "location": "Canada | Santa Clara, CA | United States",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Math-Libraries-Intern--cuEST---Summer-2027_JR2028449",
+   "posted": "2026-11-02",
+   "found": "2026-11-29",
+   "phd": false
+  },
+  {
+   "title": "AI Compiler and Kernel Intern",
+   "company": "NVIDIA",
+   "location": "Austin, TX",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Austin/AI-Compiler-and-Kernel-Intern---Summer-2027_JR2029220-1",
+   "posted": "2026-11-02",
+   "found": "2026-11-29",
+   "phd": false
   },
   {
    "title": "Research Intern - Coding Agents & Post-Training Optimization",
@@ -1152,6 +1251,24 @@
    "url": "https://www.tesla.com/careers/search/job/287982",
    "posted": "2026-10-29",
    "found": "2026-10-29",
+   "phd": false
+  },
+  {
+   "title": "Compiler Software Engineer Intern",
+   "company": "NVIDIA",
+   "location": "Redmond, WA",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Redmond/Compiler-Software-Engineering-Intern---Summer-2027_JR2028607",
+   "posted": "2026-10-29",
+   "found": "2026-11-29",
+   "phd": false
+  },
+  {
+   "title": "VLSI CAD Timing Intern - Applied AI",
+   "company": "NVIDIA",
+   "location": "Santa Clara, CA | United States",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/VLSI-CAD-Timing-Intern--Applied-AI---Summer-2027_JR2026799",
+   "posted": "2026-10-29",
+   "found": "2026-11-29",
    "phd": false
   },
   {
@@ -1621,6 +1738,24 @@
    "posted": "2026-10-21",
    "found": "2026-10-21",
    "phd": false
+  },
+  {
+   "title": "Research Intern - Robotic Perception and Learning",
+   "company": "NVIDIA",
+   "location": "Seattle, WA | Redmond, WA | Santa Clara, CA",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Redmond/PhD-Research-Intern--Robotic-Perception-and-Learning---2027_JR2027089",
+   "posted": "2026-10-21",
+   "found": "2026-11-29",
+   "phd": false
+  },
+  {
+   "title": "PhD Research Intern - AI for Climate and Weather Simulation",
+   "company": "NVIDIA",
+   "location": "Canada | Santa Clara, CA | United States",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--AI-for-Climate-and-Weather-Simulation---2027_JR2026949",
+   "posted": "2026-10-21",
+   "found": "2026-11-29",
+   "phd": true
   },
   {
    "title": "Research Scientist Intern",
@@ -2136,6 +2271,15 @@
    "phd": false
   },
   {
+   "title": "Sparse Linear Algebra Libraries Intern",
+   "company": "NVIDIA",
+   "location": "Santa Clara, CA",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Sparse-Linear-Algebra-Libraries-Intern---Summer-2027_JR2027429",
+   "posted": "2026-10-13",
+   "found": "2026-11-29",
+   "phd": false
+  },
+  {
    "title": "Research Intern - Agentic Graph Learning",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -2253,6 +2397,15 @@
    "phd": false
   },
   {
+   "title": "Differentiable Simulation Research Intern",
+   "company": "NVIDIA",
+   "location": "Santa Clara, CA",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Differentiable-Simulation-Research-Intern---Summer-2027_JR2027561",
+   "posted": "2026-10-12",
+   "found": "2026-11-29",
+   "phd": false
+  },
+  {
    "title": "Research Scientist Intern - Robotics",
    "company": "Meta",
    "location": "Redmond, WA",
@@ -2295,6 +2448,15 @@
    "url": "https://www.tesla.com/careers/search/job/286261",
    "posted": "2026-10-09",
    "found": "2026-10-29",
+   "phd": false
+  },
+  {
+   "title": "Research Intern - World Models and Synthetic Data for Autonomous Driving",
+   "company": "NVIDIA",
+   "location": "Santa Clara, CA",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--World-Models-and-Synthetic-Data-for-Autonomous-Driving---Summer-2027_JR2026839-1",
+   "posted": "2026-10-09",
+   "found": "2026-11-29",
    "phd": false
   },
   {
@@ -2451,6 +2613,15 @@
    "phd": false
   },
   {
+   "title": "Research Intern - Spatial Intelligence",
+   "company": "NVIDIA",
+   "location": "Santa Clara, CA",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--Spatial-Intelligence---Summer-2027_JR2027305",
+   "posted": "2026-10-08",
+   "found": "2026-11-29",
+   "phd": false
+  },
+  {
    "title": "Research Intern - Brain-Computer Interfaces",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -2505,6 +2676,15 @@
    "phd": false
   },
   {
+   "title": "PhD Research Intern - AI-Aided Engineering",
+   "company": "NVIDIA",
+   "location": "Santa Clara, CA",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--AI-Aided-Engineering---2027_JR2026940",
+   "posted": "2026-10-07",
+   "found": "2026-11-29",
+   "phd": true
+  },
+  {
    "title": "Data Scientist Intern - Product Analytics",
    "company": "Meta",
    "location": "Menlo Park, CA",
@@ -2521,6 +2701,15 @@
    "posted": "2026-10-07",
    "found": "2026-10-07",
    "phd": false
+  },
+  {
+   "title": "PhD Research Intern - Cross-Disciplinary Vision Science",
+   "company": "NVIDIA",
+   "location": "Santa Clara, CA | Durham, NC | Westford, MA",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Cross-Disciplinary-Vision-Science---Summer-2027_JR2026499",
+   "posted": "2026-10-06",
+   "found": "2026-11-29",
+   "phd": true
   },
   {
    "title": "Software Engineer Intern - Systems and Infrastructure - PhD",
@@ -2583,6 +2772,15 @@
    "url": "https://www.tesla.com/careers/search/job/285797",
    "posted": "2026-10-05",
    "found": "2026-10-06",
+   "phd": false
+  },
+  {
+   "title": "Research Intern - Efficient Deep Learning",
+   "company": "NVIDIA",
+   "location": "Remote in USA | Santa Clara, CA",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--Efficient-Deep-Learning---2027_JR2025478",
+   "posted": "2026-10-05",
+   "found": "2026-11-29",
    "phd": false
   },
   {
@@ -2665,6 +2863,15 @@
    "posted": "2026-10-02",
    "found": "2026-10-02",
    "phd": false
+  },
+  {
+   "title": "PhD Research Intern - Embodied and Agentic AI",
+   "company": "NVIDIA",
+   "location": "California | Santa Clara, CA",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Embodied-and-Agentic-AI---2027_JR2025792",
+   "posted": "2026-10-02",
+   "found": "2026-11-29",
+   "phd": true
   },
   {
    "title": "2027 Industrial Engineer Intern",
@@ -2892,6 +3099,15 @@
    "phd": false
   },
   {
+   "title": "PhD Research Intern - Programming Systems",
+   "company": "NVIDIA",
+   "location": "Santa Clara, CA",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Programming-Systems---2027_JR2025379",
+   "posted": "2026-09-30",
+   "found": "2026-11-29",
+   "phd": true
+  },
+  {
    "title": "Software Development Engineer Intern, AWS Database - 2027 (US)",
    "company": "Amazon",
    "location": "Seattle, Washington, USA",
@@ -2971,6 +3187,15 @@
    "posted": "2026-09-29",
    "found": "2026-09-29",
    "phd": false
+  },
+  {
+   "title": "PhD Research Intern - AI Accelerator Design and VLSI",
+   "company": "NVIDIA",
+   "location": "Santa Clara, CA",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--AI-Accelerator-Design-and-VLSI---2027_JR2026584-1",
+   "posted": "2026-09-29",
+   "found": "2026-11-29",
+   "phd": true
   },
   {
    "title": "2027 Summer Intern, PhD, Machine Learning Research, Planning/Prediction",
@@ -3135,6 +3360,15 @@
    "phd": true
   },
   {
+   "title": "Research Intern - Electronic Design Automation",
+   "company": "NVIDIA",
+   "location": "Santa Clara, CA",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Electronic-Design-Automation---2027_JR2026471",
+   "posted": "2026-09-23",
+   "found": "2026-11-29",
+   "phd": false
+  },
+  {
    "title": "Data Engineer Intern (2027)",
    "company": "Figma",
    "location": "San Francisco, CA \u2022 New York, NY",
@@ -3270,6 +3504,24 @@
    "phd": true
   },
   {
+   "title": "Research Intern - Robotics",
+   "company": "NVIDIA",
+   "location": "Seattle, WA | Santa Clara, CA",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Intern--Robotics---Summer-2027_JR2025647",
+   "posted": "2026-09-21",
+   "found": "2026-11-29",
+   "phd": false
+  },
+  {
+   "title": "PhD Research Intern",
+   "company": "NVIDIA",
+   "location": "Santa Clara, CA",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Learning-Embodied-Skills-from-Human-Data---2027_JR2025405",
+   "posted": "2026-09-21",
+   "found": "2026-11-29",
+   "phd": true
+  },
+  {
    "title": "PhD Intern, Data Science (2027)",
    "company": "Figma",
    "location": "San Francisco, CA \u2022 New York, NY",
@@ -3333,6 +3585,33 @@
    "phd": false
   },
   {
+   "title": "Research Intern - Hardware and Systems Architecture",
+   "company": "NVIDIA",
+   "location": "Santa Clara, CA",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Hardware-and-Systems-Architecture---2027_JR2025893",
+   "posted": "2026-09-17",
+   "found": "2026-11-29",
+   "phd": false
+  },
+  {
+   "title": "Architecture Research Intern - Architecture - 2027",
+   "company": "NVIDIA",
+   "location": "Seattle, WA | Santa Clara, CA | Westford, MA",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Architecture---2027_JR2025395",
+   "posted": "2026-09-17",
+   "found": "2026-11-29",
+   "phd": false
+  },
+  {
+   "title": "PhD Research Intern - Generalist Embodied Agents Research",
+   "company": "NVIDIA",
+   "location": "Remote in USA | Santa Clara, CA",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Generalist-Embodied-Agents-Research---2027_JR2025103",
+   "posted": "2026-09-17",
+   "found": "2026-11-29",
+   "phd": true
+  },
+  {
    "title": "Software Development Engineer Intern - Summer 2027 (USA)",
    "company": "Amazon",
    "location": "Seattle, Washington, USA",
@@ -3375,6 +3654,24 @@
    "url": "https://jobs.ashbyhq.com/ramp/b39ceb08-a0a7-4f8b-a760-2fb88e209956",
    "posted": "2026-09-15",
    "found": "2026-09-30",
+   "phd": false
+  },
+  {
+   "title": "PhD Research Intern - Generative AI for Physical AI",
+   "company": "NVIDIA",
+   "location": "Santa Clara, CA",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Generative-AI-for-Physical-AI---2027_JR2025025",
+   "posted": "2026-09-15",
+   "found": "2026-11-29",
+   "phd": true
+  },
+  {
+   "title": "Generative AI Research Intern - Fundamental Generative AI",
+   "company": "NVIDIA",
+   "location": "Santa Clara, CA",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--Fundamental-Generative-AI---2027_JR2025406",
+   "posted": "2026-09-15",
+   "found": "2026-11-29",
    "phd": false
   },
   {
@@ -3529,6 +3826,24 @@
    "posted": "2026-09-14",
    "found": "2026-09-15",
    "phd": false
+  },
+  {
+   "title": "Research Intern",
+   "company": "NVIDIA",
+   "location": "Santa Clara, CA",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Autonomous-Systems-and-Physical-AI-Research---2027_JR2024171",
+   "posted": "2026-09-13",
+   "found": "2026-11-29",
+   "phd": false
+  },
+  {
+   "title": "PhD Research Intern - Circuits",
+   "company": "NVIDIA",
+   "location": "Santa Clara, CA | Durham, NC",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Circuits---2027_JR2024174",
+   "posted": "2026-09-13",
+   "found": "2026-11-29",
+   "phd": true
   },
   {
    "title": "Software Engineer Intern - Data Platforms",
@@ -3981,6 +4296,42 @@
    "phd": false
   },
   {
+   "title": "Analytics & Insights Intern - Advanced Analytics",
+   "company": "Procter & Gamble",
+   "location": "Cincinnati, OH",
+   "url": "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Analytics---Insights-Internship--Advanced-Analytics-_R000157697",
+   "posted": "2026-08-24",
+   "found": "2026-11-29",
+   "phd": false
+  },
+  {
+   "title": "Data & AI Engineering Intern",
+   "company": "Procter & Gamble",
+   "location": "Cincinnati, OH",
+   "url": "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data---AI-Engineering-Internship_R000157499",
+   "posted": "2026-08-24",
+   "found": "2026-11-29",
+   "phd": false
+  },
+  {
+   "title": "Data Scientist Intern",
+   "company": "Procter & Gamble",
+   "location": "Cincinnati, OH",
+   "url": "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data-Scientist--Master-s-Degree--Internship_R000157504",
+   "posted": "2026-08-24",
+   "found": "2026-11-29",
+   "phd": false
+  },
+  {
+   "title": "IT Engineering Internship - Software, Platform, Network",
+   "company": "Procter & Gamble",
+   "location": "Cincinnati, OH",
+   "url": "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/IT-Engineering-Internship--Software--Platform----Network-_R000157503",
+   "posted": "2026-08-24",
+   "found": "2026-11-29",
+   "phd": false
+  },
+  {
    "title": "Research Intern, PhD, Summer 2027",
    "company": "Google",
    "location": "Mountain View, CA, USA | Atlanta, GA, USA",
@@ -4122,6 +4473,51 @@
    "url": "https://lifeattiktok.com/search/7670875283026053381",
    "posted": "2026-08-19",
    "found": "2026-08-19",
+   "phd": false
+  },
+  {
+   "title": "Systems Software Engineering Intern",
+   "company": "NVIDIA",
+   "location": "Santa Clara, CA",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Systems-Software-Engineering_JR2023492",
+   "posted": "2026-08-19",
+   "found": "2026-11-29",
+   "phd": false
+  },
+  {
+   "title": "Deep Learning Intern - Deep Learning Applications and Algorithms - Deep Learning Frameworks and Libraries",
+   "company": "NVIDIA",
+   "location": "Santa Clara, CA",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning_JR2023497-1",
+   "posted": "2026-08-19",
+   "found": "2026-11-29",
+   "phd": false
+  },
+  {
+   "title": "Software Engineering Intern",
+   "company": "NVIDIA",
+   "location": "Canada | Santa Clara, CA",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495",
+   "posted": "2026-08-19",
+   "found": "2026-11-29",
+   "phd": false
+  },
+  {
+   "title": "Deep Learning Computer Architecture Intern",
+   "company": "NVIDIA",
+   "location": "Santa Clara, CA",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning-Computer-Architecture_JR2023491",
+   "posted": "2026-08-19",
+   "found": "2026-11-29",
+   "phd": false
+  },
+  {
+   "title": "Autonomous Vehicles and Robotics Intern",
+   "company": "NVIDIA",
+   "location": "Santa Clara, CA",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Autonomous-Vehicles-and-Robotics_JR2023496",
+   "posted": "2026-08-19",
+   "found": "2026-11-29",
    "phd": false
   },
   {
@@ -5340,6 +5736,15 @@
    "phd": false
   },
   {
+   "title": "Software Engineer Project Intern - Model Infrastructure",
+   "company": "TikTok",
+   "location": "San Jose, CA",
+   "url": "https://lifeattiktok.com/search/7624284785283746053",
+   "posted": "2026-06-15",
+   "found": "2026-09-03",
+   "phd": false
+  },
+  {
    "title": "2027 Software Engineer Intern",
    "company": "Anduril",
    "location": "Atlanta, Georgia, United States; Boston, Massachusetts, United States; Broomfield, Colorado, United States; Colorado Springs, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Irvine, California, United States; Reston, Virginia, United States; Seattle, Washington, United States",
@@ -5383,6 +5788,15 @@
    "posted": "2026-05-28",
    "found": "2026-11-26",
    "phd": false
+  },
+  {
+   "title": "PhD Research Intern - Generative AI",
+   "company": "NVIDIA",
+   "location": "California | Santa Clara, CA | United States",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Generative-AI---2026_JR2016035",
+   "posted": "2026-05-28",
+   "found": "2026-11-29",
+   "phd": true
   },
   {
    "title": "Software PhD Intern",
@@ -5580,15 +5994,6 @@
    "url": "https://jobs.ashbyhq.com/ramp/acf6b28d-767f-483f-8ff2-114620cd7e04",
    "posted": "2026-04-09",
    "found": "2026-09-24",
-   "phd": false
-  },
-  {
-   "title": "Software Engineer Project Intern - Model Infrastructure",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7624284785283746053",
-   "posted": "2026-04-03",
-   "found": "2026-09-03",
    "phd": false
   },
   {
