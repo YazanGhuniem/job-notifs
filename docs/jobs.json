@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28 23:00 UTC",
- "count": 644,
+ "updated": "2026-11-29 03:30 UTC",
+ "count": 649,
  "jobs": [
   {
    "title": "Research Intern - Distributed AI systems for agentic workflows",
@@ -883,6 +883,51 @@
    "posted": "2026-11-05",
    "found": "2026-11-05",
    "phd": true
+  },
+  {
+   "title": "Machine Learning Engineer PhD Intern",
+   "company": "PayPal",
+   "location": "San Jose, CA",
+   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer-PhD-Intern---Summer-2027_R0138579",
+   "posted": "2026-11-05",
+   "found": "2026-11-29",
+   "phd": true
+  },
+  {
+   "title": "Software Engineer Intern",
+   "company": "PayPal",
+   "location": "Austin, TX | San Jose, CA | Chicago, IL | Omaha, NE | Scottsdale, AZ",
+   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Software-Engineer-Intern---Summer-2027_R0138586",
+   "posted": "2026-11-05",
+   "found": "2026-11-29",
+   "phd": false
+  },
+  {
+   "title": "Data Scientist Intern",
+   "company": "PayPal",
+   "location": "San Jose, CA",
+   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Data-Scientist-Intern---Summer-2027_R0138582",
+   "posted": "2026-11-05",
+   "found": "2026-11-29",
+   "phd": false
+  },
+  {
+   "title": "Machine Learning Engineer Intern",
+   "company": "PayPal",
+   "location": "San Jose, CA",
+   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer-Intern---Summer-2027_R0138581",
+   "posted": "2026-11-05",
+   "found": "2026-11-29",
+   "phd": false
+  },
+  {
+   "title": "Mobile Engineer Intern",
+   "company": "PayPal",
+   "location": "Austin, TX | San Jose, CA | Chicago, IL | Omaha, NE | Scottsdale, AZ",
+   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Mobile-Engineer-Intern---Summer-2027_R0138583",
+   "posted": "2026-11-05",
+   "found": "2026-11-29",
+   "phd": false
   },
   {
    "title": "Software Engineer, Internship - Sovereign AI Systems",
