@@ -17,6 +17,9 @@ permissions:
 jobs:
   check:
     runs-on: ubuntu-latest
+    # Normal runs take a few minutes (Workday is paced). Without a cap a hung
+    # request would hold the concurrency group and block every later run.
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
 

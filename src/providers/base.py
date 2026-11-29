@@ -13,12 +13,20 @@ UA = (
 )
 
 
-def make_session() -> requests.Session:
+def make_session(retry_429: bool = True) -> requests.Session:
+    """Pass retry_429=False when the caller handles rate limits itself —
+    urllib3's few-second backoff is far too short for some hosts, and it
+    raises RetryError before the caller ever sees the 429."""
     s = requests.Session()
+    statuses = (500, 502, 503, 504) + ((429,) if retry_429 else ())
     retry = Retry(
         total=3,
         backoff_factor=1.0,
-        status_forcelist=(429, 500, 502, 503, 504),
+        status_forcelist=statuses,
+        # A server-sent Retry-After is obeyed with no upper bound, so one
+        # bad header can park a thread for many minutes and stall the whole
+        # run. Use our own short backoff instead.
+        respect_retry_after_header=False,
         allowed_methods=frozenset(["GET", "POST"]),
     )
     adapter = HTTPAdapter(max_retries=retry)

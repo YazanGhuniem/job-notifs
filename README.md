@@ -139,9 +139,12 @@ config/companies.yaml ─→ providers/*.py ─→ filters.py ─→ state.py �
    53 boards              normalize to Job   4 gates      dedupe     Telegram
 ```
 
-- **`src/providers/`** — one module per ATS. All 53 boards fetch concurrently
-  (8 threads, ~12s total). Every call is isolated: one dead board can't abort
-  the run.
+- **`src/providers/`** — one module per ATS. Boards fetch concurrently
+  (8 threads). Every call is isolated: one dead board can't abort the run.
+  The exception is **Workday**, which rate-limits at roughly 10–12 requests a
+  minute across all its tenants: those boards share one paced queue, use the
+  tenant's own intern job-type filter where it has one, and retry 429s. That
+  makes a full run take a few minutes rather than seconds.
 - **`src/state.py`** — `state/seen.json`, keyed on a hash of company + ATS job
   ID so re-worded titles don't re-notify. Pruned after 120 days. Committed back
   to the repo by CI each run.
