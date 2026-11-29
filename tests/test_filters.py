@@ -128,6 +128,18 @@ LOCATIONS = [
     ("MEXICO CITY GENERAL OFFICE", False),
     ("SCHWALBACH GO & TECH CENTER", False),
     ("KUALA LUMPUR GENERAL OFFICE", False),
+    # Cambridge is in US_CITIES for Cambridge, MA. The UK one must not ride
+    # along — 9 Apple/Microsoft/Meta reqs did, Nov 2026.
+    ("Cambridge, UK", False),
+    ("Cambridge, U.K.", False),
+    ("Cambridge, England", False),
+    ("Edinburgh, Scotland", False),
+    ("Cambridge, MA", True),
+    ("Cambridge, Massachusetts", True),
+    # ...and the token-only "uk" check must not fire inside a US city.
+    ("Milwaukee, WI", True),
+    ("Boston, MA (New England)", True),
+    ("Cambridge, UK | Cambridge, MA", True),
 ]
 
 

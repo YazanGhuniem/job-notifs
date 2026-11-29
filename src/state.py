@@ -67,6 +67,16 @@ class State:
             return True
         return False
 
+    def forget_companies_except(self, active: set[str]) -> None:
+        """Drop health counters for companies no longer configured.
+
+        Nothing else ever resets them: a removed or disabled board never
+        records a success, so its old failure count would sit in the state
+        file forever (Uber's did, after it moved to the aggregator).
+        """
+        self.failures = {k: v for k, v in self.failures.items() if k in active}
+        self.alerted = [k for k in self.alerted if k in active]
+
     def _prune(self) -> None:
         cutoff = datetime.now(timezone.utc) - timedelta(days=RETENTION_DAYS)
         keep = {}

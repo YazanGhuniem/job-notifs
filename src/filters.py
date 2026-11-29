@@ -83,7 +83,16 @@ NON_US_MARKERS = (
     "bogota", "costa rica", "israel", "tel aviv", "uae", "dubai",
     "saudi", "riyadh", "egypt", "cairo", "south africa", "nigeria",
     "kenya", "turkey", "istanbul", "ukraine", "kyiv",
+    # UK nations and cities. Needed because "Cambridge, UK" otherwise hits
+    # Cambridge (MA) in US_CITIES. "england" is checked with "new england"
+    # stripped out first — see _segment_ok.
+    "england", "scotland", "wales", "edinburgh", "manchester", "glasgow",
+    "cambridgeshire", "belfast",
 )
+
+# Non-US codes that are only safe as whole tokens — as a substring "uk"
+# fires inside "Milwaukee".
+NON_US_TOKENS = {"uk", "u.k", "u.k.", "gb", "gbr"}
 
 # Named metros for the optional `location.areas` targeting list. Each entry
 # expands to the spellings ATS boards actually use, because a posting in
@@ -247,7 +256,11 @@ class Filters:
             return False
 
         allow_ca = self.loc_mode == "us_ca"
-        has_non_us = any(m in loc for m in NON_US_MARKERS)
+        tokens = set(re.split(r"[,|/()\-\s]+", loc))
+        # "New England" is a US region; don't let it read as England.
+        loc_for_markers = loc.replace("new england", "")
+        has_non_us = (any(m in loc_for_markers for m in NON_US_MARKERS)
+                      or bool(tokens & NON_US_TOKENS))
         is_canada = any(m in loc for m in CANADA_MARKERS)
 
         # A posting listing several offices counts if ANY of them is in the US.
@@ -264,7 +277,6 @@ class Filters:
             # Postal codes as standalone tokens: "US, CA, Santa Clara",
             # "Austin, TX". Substring matching would fire on "IN" inside
             # "Bangalore, India", hence the tokenization.
-            tokens = set(re.split(r"[,|/()\-\s]+", loc))
             if tokens & {c.lower() for c in US_STATES.values()}:
                 return True
 

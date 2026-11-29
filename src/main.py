@@ -184,6 +184,9 @@ def main() -> int:
     print(f"sent {sent} messages")
 
     # Health tracking: alert once when a board has been broken for a while.
+    # Skipped on --company runs, where `companies` is just the one board.
+    if not args.company:
+        state.forget_companies_except(set(companies))
     ok_names = {c for c in companies} - {n for n, _ in errors}
     for name in ok_names:
         state.record_success(name)

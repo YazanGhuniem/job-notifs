@@ -1,12 +1,13 @@
 # Internship Notifier
 
-Telegram alerts the moment one of ~50 companies posts a CS internship in the US.
+Telegram alerts the moment one of ~85 companies posts a CS internship in the US.
 
 Polls each company's job board directly through its applicant-tracking system's
 public JSON API — no scraping, nothing to break when someone restyles a careers
 page. Runs on GitHub Actions every 30 minutes, so it works with your laptop shut.
 
-Currently watching **55 boards / ~18,700 live postings**, of which ~295 match.
+Currently watching **62 boards plus a 23-company aggregator feed / ~21,000 live
+postings**, of which ~720 match.
 
 ---
 
@@ -136,7 +137,7 @@ cases found while tuning against 16k real postings.
 
 ```
 config/companies.yaml ─→ providers/*.py ─→ filters.py ─→ state.py ─→ notify.py
-   53 boards              normalize to Job   4 gates      dedupe     Telegram
+   63 sources             normalize to Job   4 gates      dedupe     Telegram
 ```
 
 - **`src/providers/`** — one module per ATS. Boards fetch concurrently
@@ -156,20 +157,27 @@ config/companies.yaml ─→ providers/*.py ─→ filters.py ─→ state.py �
 ### Supported ATS types
 
 `greenhouse` · `ashby` · `lever` · `workday` · `smartrecruiters` · `eightfold`
-· `amazon` · `microsoft`
+· `amazon` · `google` · `microsoft` (disabled) · `simplify` (aggregator feed)
 
 ---
 
 ## Known gaps
 
-**Not covered — no public JSON board:** Google, Apple, Meta, Salesforce,
-Atlassian, Zoom, eBay, Etsy, Yelp, HashiCorp, Grammarly, Retool, Rippling,
-Hugging Face, Mistral.
+**Covered only through the aggregator.** Apple, Meta, Microsoft, Uber,
+Salesforce, Atlassian, Rippling, Retool, HashiCorp, Grammarly, Hugging Face,
+Mistral, TikTok and the rest of `only_companies` in
+[config/companies.yaml](config/companies.yaml) have no usable public board, so
+they're read from the community-maintained SimplifyJobs internship lists. That
+means they alert when the list picks a posting up, not the moment it goes live.
+Google is fetched directly (`ats: google`).
 
 Apple has an API that responds, but it rejects every documented search and
 filter form — you can only pull all ~6000 reqs, too heavy to poll every 30
-minutes. The others run custom or JS-only sites. Each would need its own
-scraper.
+minutes.
+
+**Not covered at all:** Zoom, eBay, Yelp, Bloomberg, Two Sigma, Citadel,
+Capital One, Rokt. They run custom or locked-down sites and aren't on the
+aggregator allowlist; each would need its own scraper.
 
 **Uber moved to the aggregator (Aug 2026).** Its own careers API
 (`loadSearchJobsResults`) started returning 404 when Uber migrated to
@@ -183,7 +191,9 @@ from the SimplifyJobs feed like Apple/Meta/Microsoft.
 certificate that doesn't cover that hostname — from GitHub Actions as well as
 locally, so the endpoint is genuinely gone rather than being blocked. No public
 replacement exists. The provider code is kept; flip `enabled: true` in
-`config/companies.yaml` if Microsoft republishes an API.
+`config/companies.yaml` if Microsoft republishes an API. Until then Microsoft
+internships still arrive through the aggregator (~50 matching), just with the
+aggregator's delay.
 
 **Timing.** GitHub's scheduled runs are best-effort and can lag 5–15 minutes
 under load. Change the cron in
