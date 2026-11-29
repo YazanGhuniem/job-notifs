@@ -24,6 +24,13 @@ internship_exclude:
   - '\bintern(ship)? (program )?(manager|coordinator|recruiter|host|mentor)\b'
   - '\bmanager, intern'
   - '\bintern(al)? audit'
+  # European job-ad gender tags — "(m/f/d)", "(m/w/d)", "(h/f/x)". No US
+  # posting uses them, and they're the only usable signal when Workday
+  # collapses a req's location to "2 Locations" and the location gate has to
+  # fail open. Caught four German/French P&G reqs that were sailing through.
+  - '\(\s*[mhwfdx](\s*/\s*[mhwfdx]){1,2}\s*\)'
+  # Mexico City, as P&G writes it in titles rather than locations.
+  - '\bcdmx\b'
 
 # ---------------------------------------------------------------------------
 # Gate 2 — must be computer-science relevant.
@@ -83,8 +90,12 @@ cs_include:
   - '\bsite reliability\b'
   - '\bcompiler'
   - '\bkernel\b'
-  - '\bembedded software\b'
+  # Bare "embedded" on purpose: "Embedded Systems Engineer Intern" and
+  # "Embedded Engineer Co-op" are the common titles, and neither says
+  # "software". The veto list still drops the pure-hardware ones.
+  - '\bembedded\b'
   - '\bfirmware\b'
+  - '\brtos\b'
   # Security
   - '\bsecurity engineer'
   - '\bcyber ?security\b'
@@ -117,6 +128,12 @@ cs_include:
   - '\btechnology (co-?op|development|leadership|rotation)'
   - '\binformation (security|systems)\b'
   - '\bdata (intern(ship)?|co-?op)\b'
+  # R&D. At P&G the CS-relevant co-ops are titled "R&D Engineer Co-op" with
+  # no discipline named — the software/data ones and the formulation-chemistry
+  # ones share a title, so this fails open and the veto list below sorts them
+  # out (chemical / materials / mechanical R&D gets dropped there).
+  - '\br\s?&\s?d\b'
+  - '\bresearch (and|&) development\b'
 
 # ---------------------------------------------------------------------------
 # Gate 3 — veto. ALWAYS applied, because generic cs_include patterns like
@@ -199,7 +216,7 @@ cs_exclude_override:
   - '\bmachine learning\b'
   - '\bml\b'          # but NOT bare \bai\b — too weak, it would save sales roles
   - '\bdeep learning\b'
-  - '\bembedded software\b'
+  - '\bembedded\b'
   - '\bfirmware\b'
   - '\bcomputer vision\b'
   - '\bnlp\b'
@@ -222,6 +239,25 @@ cs_exclude_override:
 location:
   mode: us            # us | us_ca | anywhere
   fail_open: true
+
+  # Optional metro targeting. Commented out = every US posting qualifies,
+  # which is the default. Uncomment to narrow to specific areas:
+  #
+  #   areas:
+  #     - new york
+  #     - cincinnati
+  #
+  # Known metros expand to their suburbs automatically — "new york" also
+  # catches Brooklyn, Queens, Jersey City and Hoboken; "san francisco" covers
+  # the whole Bay Area. Any name not in that table (see METRO_ALIASES in
+  # src/filters.py) still works as a plain city match.
+  #
+  # A posting in several offices qualifies if ANY of them is in a targeted
+  # area. Postings with no geography ("Remote", Workday's "3 Locations")
+  # still come through — fail_open applies here too, so targeting never
+  # silently hides a role that might be in your city.
+  #
+  # areas: []
 
 # Drop postings that explicitly require a PhD. Off by default — some are open
 # to strong undergrads, and matching ones get tagged [PhD] in the alert instead.

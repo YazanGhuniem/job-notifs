@@ -6,7 +6,7 @@ Polls each company's job board directly through its applicant-tracking system's
 public JSON API — no scraping, nothing to break when someone restyles a careers
 page. Runs on GitHub Actions every 30 minutes, so it works with your laptop shut.
 
-Currently watching **52 boards / ~16,000 live postings**, of which ~70 match.
+Currently watching **55 boards / ~18,700 live postings**, of which ~295 match.
 
 ---
 

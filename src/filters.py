@@ -40,6 +40,14 @@ US_CITIES = {
     "arlington", "bethesda", "mclean", "reston", "irvine", "culver city",
     "brooklyn", "oakland", "berkeley", "washington dc", "nashville",
     "columbus", "ann arbor", "madison", "st. louis", "kirkland", "hillsboro",
+    # P&G's US sites. Workday gives them as unpunctuated plant names with no
+    # state ("CINCINNATI GENERAL OFFICES", "MASON BUS AND INNOVATION CTR"),
+    # which the state/postal-code checks below can't see. Deliberately NOT
+    # adding P&G's Lima, Ohio plant — "LIMA GO" is indistinguishable from
+    # Lima, Peru, and a wrong US call is worse than a missed plant req.
+    "cincinnati", "mason", "iowa city", "west chester", "greensboro",
+    "cape girardeau", "box elder", "brown summit", "tabler station",
+    "st. bernard", "oxnard", "sacramento",
 }
 
 # Substrings that positively identify the US.
@@ -77,6 +85,54 @@ NON_US_MARKERS = (
     "kenya", "turkey", "istanbul", "ukraine", "kyiv",
 )
 
+# Named metros for the optional `location.areas` targeting list. Each entry
+# expands to the spellings ATS boards actually use, because a posting in
+# Brooklyn or Sunnyvale never says "New York" or "Bay Area".
+#
+# Two-letter codes are matched as whole tokens, everything else as a
+# substring — "ny" as a substring fires inside "Germany".
+#
+# An `areas` entry that isn't listed here is used as a literal substring, so
+# you can write any city without touching this table.
+METRO_ALIASES = {
+    "new york": (
+        "new york", "nyc", "manhattan", "brooklyn", "queens", "bronx",
+        # NYC-metro offices that people commute to from the city.
+        "jersey city", "hoboken", "newark", "long island city",
+    ),
+    "san francisco": (
+        "san francisco", "sf", "bay area", "palo alto", "mountain view",
+        "sunnyvale", "santa clara", "menlo park", "san jose", "san mateo",
+        "redwood city", "oakland", "berkeley", "cupertino", "foster city",
+    ),
+    "seattle": ("seattle", "bellevue", "redmond", "kirkland"),
+    "boston": ("boston", "cambridge", "somerville", "waltham"),
+    "los angeles": ("los angeles", "culver city", "santa monica", "pasadena"),
+    "chicago": ("chicago", "evanston"),
+    "washington dc": (
+        "washington dc", "washington, d.c", "arlington", "bethesda",
+        "mclean", "reston", "alexandria",
+    ),
+    "cincinnati": ("cincinnati", "mason", "west chester", "st. bernard"),
+    "austin": ("austin",),
+    "atlanta": ("atlanta",),
+    "denver": ("denver", "boulder"),
+    "philadelphia": ("philadelphia", "philly"),
+    "pittsburgh": ("pittsburgh",),
+    "san diego": ("san diego",),
+    "dallas": ("dallas", "plano", "irving"),
+    "detroit": ("detroit", "ann arbor"),
+    "raleigh": ("raleigh", "durham", "chapel hill", "research triangle"),
+}
+
+# Locations carrying no geography at all. The area gate can't judge these, so
+# they follow fail_open like the US gate does.
+NO_GEOGRAPHY_RE = re.compile(
+    r"[\s|,\-]*(remote|anywhere|global|flexible|in-office"
+    r"|multiple locations|\d+\s+locations?)[\s|,\-]*",
+    re.I,
+)
+
 PHD_RE = re.compile(r"\b(ph\.?d|doctoral|doctorate)\b", re.I)
 
 
@@ -106,8 +162,60 @@ class Filters:
         loc = cfg.get("location") or {}
         self.loc_mode = loc.get("mode", "us")
         self.loc_fail_open = loc.get("fail_open", True)
+        # Optional metro targeting. Empty list = no targeting, which is the
+        # default and matches the behaviour before this existed.
+        self.areas = self._expand_areas(loc.get("areas") or [])
         self.exclude_phd = cfg.get("exclude_phd", False)
         self.max_alerts = cfg.get("max_alerts_per_run", 15)
+
+    @staticmethod
+    def _expand_areas(names: list[str]) -> list[tuple[str, ...]]:
+        """Turn ["new york", "cincinnati"] into their alias tuples.
+
+        An unknown name is kept as-is, so any city works without editing
+        METRO_ALIASES — you just don't get the surrounding suburbs.
+        """
+        out = []
+        for name in names:
+            key = str(name).strip().lower()
+            if not key:
+                continue
+            out.append(METRO_ALIASES.get(key, (key,)))
+        return out
+
+    # -- gate 5 (optional) -------------------------------------------------
+    def area_ok(self, raw: str) -> bool:
+        """Is this posting in one of the targeted metros?
+
+        Off unless `location.areas` is set. Runs after the US gate, so it only
+        ever narrows an already-US posting. Multi-office postings pass if ANY
+        office is in a targeted metro, and postings with no geography at all
+        ("Remote", "3 Locations") follow fail_open — same reasoning as gate 4:
+        a missed posting costs more than an extra notification.
+        """
+        if not self.areas:
+            return True
+
+        raw = (raw or "").strip()
+        if not raw:
+            return self.loc_fail_open
+
+        segments = [s for s in re.split(r"[|;]", raw) if s.strip()] or [raw]
+        judged_any = False
+        for seg in segments:
+            loc = seg.strip().lower()
+            if NO_GEOGRAPHY_RE.fullmatch(loc):
+                continue  # tells us nothing; let another segment decide
+            judged_any = True
+            tokens = set(re.split(r"[,|/()\-\s]+", loc))
+            for aliases in self.areas:
+                for alias in aliases:
+                    hit = alias in tokens if len(alias) == 2 else alias in loc
+                    if hit:
+                        return True
+
+        # Every segment was "Remote"/"3 Locations" — nothing to judge.
+        return self.loc_fail_open if not judged_any else False
 
     # -- gate 4 ------------------------------------------------------------
     def location_ok(self, raw: str) -> bool:
@@ -203,6 +311,12 @@ class Filters:
         # non-geographic locations ("Flexible - Any SpaceX Site").
         if not assume_us and not self.location_ok(job.location):
             return Verdict(False, "location")
+
+        # Metro targeting, if configured. assume_us companies are exempt from
+        # gate 4 but NOT from this one — "Flexible - Any SpaceX Site" carries
+        # no geography, so it falls through to fail_open below.
+        if not self.area_ok(job.location):
+            return Verdict(False, "outside-target-area")
 
         is_phd = bool(PHD_RE.search(job.title))
         if is_phd and self.exclude_phd:

@@ -168,6 +168,43 @@ companies:
     tenant: fifththird
     site: 53careers
 
+  # ------------------------------------------------- NYC-heavy
+  # Added to deepen New York coverage — the existing boards only carried ~28
+  # NYC matches, most of them Palantir. Etsy (Brooklyn) is a Workday tenant;
+  # the rest are Greenhouse.
+  jane_street:  {name: Jane Street,  ats: greenhouse, token: janestreet}   # 233
+  braze:        {name: Braze,        ats: greenhouse, token: braze}        # 278
+  jump_trading: {name: Jump Trading, ats: greenhouse, token: jumptrading}  # 106
+  justworks:    {name: Justworks,    ats: greenhouse, token: Justworks}    # 99
+  peloton:      {name: Peloton,      ats: greenhouse, token: peloton}      # 49
+  doubleverify: {name: DoubleVerify, ats: greenhouse, token: DoubleVerify} # 36
+  betterment:   {name: Betterment,   ats: greenhouse, token: betterment}   # 32
+
+  etsy:
+    name: Etsy
+    ats: workday
+    host: etsy.wd5.myworkdayjobs.com
+    tenant: etsy
+    site: Etsy_Careers
+
+  # Not found — Bloomberg, Two Sigma, Citadel, Capital One and Rokt all run
+  # custom or locked-down boards with no public JSON. Ask if you want one
+  # badly enough to justify a single-site scraper.
+
+  # ------------------------------------------------- CPG
+  # P&G's careers site (pgcareers.com) is a Phenom front-end, but every apply
+  # link points back at its own Workday tenant, so we read that directly —
+  # no HTML parsing, 713 reqs global. Site id is literally "1000".
+  # Most of its intern/co-op reqs are international; the US ones concentrate
+  # in Cincinnati (HQ), Mason and Boston. The location gate handles that, and
+  # filters.py had to learn those city names — see US_CITIES there.
+  pg:
+    name: Procter & Gamble
+    ats: workday
+    host: pg.wd5.myworkdayjobs.com
+    tenant: pg
+    site: '1000'
+
 # ---------------------------------------------------------------------------
 # NOT INCLUDED — no public JSON board found. These run custom or locked-down
 # career sites (Taleo/iCIMS/heavy JS). Adding one means writing a scraper for
