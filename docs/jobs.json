@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29 23:07 UTC",
- "count": 692,
+ "updated": "2026-11-29 23:09 UTC",
+ "count": 536,
  "jobs": [
   {
    "title": "Machine Learning Engineer Intern - PhD",
@@ -2433,15 +2433,6 @@
    "phd": false
   },
   {
-   "title": "Machine Learning Engineer Intern - E-Commerce User Growth",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7694354937320868149",
-   "posted": "2026-10-09",
-   "found": "2026-10-09",
-   "phd": false
-  },
-  {
    "title": "Software Engineer Intern - Software Engineer - Infotainment Platforms Validation",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -2512,69 +2503,6 @@
    "posted": "2026-10-08",
    "found": "2026-10-08",
    "phd": true
-  },
-  {
-   "title": "Machine Learning Engineer Intern",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7694045969844209973",
-   "posted": "2026-10-08",
-   "found": "2026-10-08",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Video",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7694040502082521397",
-   "posted": "2026-10-08",
-   "found": "2026-10-08",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7694044547207268661",
-   "posted": "2026-10-08",
-   "found": "2026-10-08",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7694045967754889477",
-   "posted": "2026-10-08",
-   "found": "2026-10-08",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7694045969156426037",
-   "posted": "2026-10-08",
-   "found": "2026-10-08",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7694048048843147573",
-   "posted": "2026-10-08",
-   "found": "2026-10-08",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern - Monetization Technology - Ads Core Global",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7687630614472149301",
-   "posted": "2026-10-08",
-   "found": "2026-10-08",
-   "phd": false
   },
   {
    "title": "Data Analyst Intern - People Products",
@@ -3405,15 +3333,6 @@
    "phd": true
   },
   {
-   "title": "Data Engineer Intern - Data Platform - TikTok BP",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7681783406632782085",
-   "posted": "2026-09-22",
-   "found": "2026-09-23",
-   "phd": false
-  },
-  {
    "title": "Residential Energy Device Software Engineer Intern - Energy Engineering",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -3537,15 +3456,6 @@
    "url": "https://campus-americas.icims.com/jobs/26268/machine-learning-intern%2c-2027-summer-u.s./job",
    "posted": "2026-09-21",
    "found": "2026-09-21",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Mall",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7686283601340369205",
-   "posted": "2026-09-18",
-   "found": "2026-09-18",
    "phd": false
   },
   {
@@ -3699,15 +3609,6 @@
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5236599007?gh_jid=5236599007",
    "posted": "2026-09-15",
    "found": "2026-09-15",
-   "phd": false
-  },
-  {
-   "title": "Client Solutions Manager Intern - GBS-LATAM",
-   "company": "TikTok",
-   "location": "Miami, FL",
-   "url": "https://lifeattiktok.com/search/7684612598114240821",
-   "posted": "2026-09-14",
-   "found": "2026-10-23",
    "phd": false
   },
   {
@@ -3927,15 +3828,6 @@
    "phd": false
   },
   {
-   "title": "Global Customer Experience Business Analytics Intern",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7681633701767612677",
-   "posted": "2026-09-09",
-   "found": "2026-09-09",
-   "phd": false
-  },
-  {
    "title": "Software Engineer Intern - IT Apps",
    "company": "Tesla",
    "location": "Fremont, CA",
@@ -4125,15 +4017,6 @@
    "phd": false
   },
   {
-   "title": "Ecosystem Analyst Intern - TikTok LIVE",
-   "company": "TikTok",
-   "location": "LA",
-   "url": "https://lifeattiktok.com/search/7678985103851407669",
-   "posted": "2026-09-02",
-   "found": "2026-09-02",
-   "phd": false
-  },
-  {
    "title": "Vehicle Software Engineer Intern - Diagnostic User Interface",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -4149,24 +4032,6 @@
    "url": "https://www.tesla.com/careers/search/job/281462",
    "posted": "2026-09-01",
    "found": "2026-09-01",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern - E-Commerce Knowledge Graph",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7676652813409552645",
-   "posted": "2026-08-31",
-   "found": "2026-08-31",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern - E-Commerce Knowledge Graph",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7676650607912601861",
-   "posted": "2026-08-31",
-   "found": "2026-08-31",
    "phd": false
   },
   {
@@ -4242,15 +4107,6 @@
    "phd": false
   },
   {
-   "title": "AI Infrastructure Engineer Intern - Recommendation & LLM",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7672671220798818613",
-   "posted": "2026-08-26",
-   "found": "2026-08-26",
-   "phd": false
-  },
-  {
    "title": "AI Hardware Physical Design Engineer Intern - AI Hardware",
    "company": "Tesla",
    "location": "Palo Alto, CA | Austin, TX | Fort Collins, CO",
@@ -4266,33 +4122,6 @@
    "url": "https://www.tesla.com/careers/search/job/281099",
    "posted": "2026-08-26",
    "found": "2026-08-26",
-   "phd": false
-  },
-  {
-   "title": "Client Solutions Intern - Global Business Solutions",
-   "company": "TikTok",
-   "location": "NYC",
-   "url": "https://lifeattiktok.com/search/7677467375486765317",
-   "posted": "2026-08-24",
-   "found": "2026-08-25",
-   "phd": false
-  },
-  {
-   "title": "Client Solutions Intern - Global Business Solutions",
-   "company": "TikTok",
-   "location": "LA",
-   "url": "https://lifeattiktok.com/search/7677467375487486213",
-   "posted": "2026-08-24",
-   "found": "2026-08-25",
-   "phd": false
-  },
-  {
-   "title": "Client Solutions Intern",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7677467052537776437",
-   "posted": "2026-08-24",
-   "found": "2026-08-25",
    "phd": false
   },
   {
@@ -4350,129 +4179,12 @@
    "phd": true
   },
   {
-   "title": "Software Engineer Intern",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7676276048527214901",
-   "posted": "2026-08-22",
-   "found": "2026-08-22",
-   "phd": false
-  },
-  {
-   "title": "Data Engineer Intern - E-commerce",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7676250516494436661",
-   "posted": "2026-08-21",
-   "found": "2026-08-21",
-   "phd": false
-  },
-  {
-   "title": "Software Engineer Intern - Recommendation Infra - Performance Efficiency",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7675159726676101381",
-   "posted": "2026-08-20",
-   "found": "2026-08-20",
-   "phd": false
-  },
-  {
-   "title": "Software Engineer Intern - Recommendation Architecture - Feeds Infrastructure",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7672926068681951493",
-   "posted": "2026-08-20",
-   "found": "2026-08-20",
-   "phd": false
-  },
-  {
-   "title": "Software Engineer Intern - Recommendation Architecture - Feeds Infrastructure",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7672934842451577141",
-   "posted": "2026-08-20",
-   "found": "2026-08-20",
-   "phd": false
-  },
-  {
-   "title": "Software Engineer Intern - Recommendation Architecture - Feeds Infrastructure",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7672930401597671733",
-   "posted": "2026-08-20",
-   "found": "2026-08-20",
-   "phd": false
-  },
-  {
-   "title": "Software Engineer Intern - Recommendation Architecture - Feeds Infrastructure",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7674029284224092421",
-   "posted": "2026-08-20",
-   "found": "2026-08-20",
-   "phd": false
-  },
-  {
-   "title": "Software Engineer Intern - TikTok Search Architecture",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7675517686256863541",
-   "posted": "2026-08-20",
-   "found": "2026-08-20",
-   "phd": false
-  },
-  {
-   "title": "Software Engineer Intern - TikTok Search Architecture",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7675524738811218229",
-   "posted": "2026-08-20",
-   "found": "2026-08-20",
-   "phd": false
-  },
-  {
-   "title": "Software Engineer Intern - Recommendation Infra - Performance Efficiency",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7675163472469444917",
-   "posted": "2026-08-20",
-   "found": "2026-08-20",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7675847556668295429",
-   "posted": "2026-08-20",
-   "found": "2026-08-20",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern - E-Commerce Supply Chain & Logistics-LLM/Agent - PhD",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7675845333947812149",
-   "posted": "2026-08-20",
-   "found": "2026-08-20",
-   "phd": true
-  },
-  {
    "title": "Internship - Fullstack Engineer - Applications Engineering - Winter/Spring 2027",
    "company": "Tesla",
    "location": "Fremont, CA",
    "url": "https://www.tesla.com/careers/search/job/280820",
    "posted": "2026-08-20",
    "found": "2026-08-20",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning MLOps Intern - Global Site Reliability Engineering",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7670875283026053381",
-   "posted": "2026-08-19",
-   "found": "2026-08-19",
    "phd": false
   },
   {
@@ -4521,66 +4233,12 @@
    "phd": false
   },
   {
-   "title": "Data Science Project Intern - Advertisement Team",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7675080308216154373",
-   "posted": "2026-08-18",
-   "found": "2026-08-18",
-   "phd": false
-  },
-  {
-   "title": "Software Engineer Intern - TikTok Search Data Infrastructure",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7675129440242010421",
-   "posted": "2026-08-18",
-   "found": "2026-08-18",
-   "phd": false
-  },
-  {
-   "title": "Software Engineer Intern - TikTok Search Data Infra",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7675128776856029445",
-   "posted": "2026-08-18",
-   "found": "2026-08-18",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern - E-Commerce Governance",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7674029136531015941",
-   "posted": "2026-08-17",
-   "found": "2026-08-17",
-   "phd": false
-  },
-  {
-   "title": "Data Engineer Intern - Data Platform Global Live",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7674032146438162693",
-   "posted": "2026-08-17",
-   "found": "2026-08-17",
-   "phd": false
-  },
-  {
    "title": "Software Engineer Intern (Summer 2027)",
    "company": "Notion",
    "location": "San Francisco, California | New York, New York | United States | Remote",
    "url": "https://jobs.ashbyhq.com/notion/3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c",
    "posted": "2026-08-14",
    "found": "2026-08-14",
-   "phd": false
-  },
-  {
-   "title": "Data Science Intern - Advertisement Team",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7673226686054107445",
-   "posted": "2026-08-13",
-   "found": "2026-08-13",
    "phd": false
   },
   {
@@ -4593,849 +4251,12 @@
    "phd": false
   },
   {
-   "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Foundation",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7672883129493948677",
-   "posted": "2026-08-12",
-   "found": "2026-08-12",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Mall",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7672920375646488885",
-   "posted": "2026-08-12",
-   "found": "2026-08-12",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Foundation",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7672881840860940597",
-   "posted": "2026-08-12",
-   "found": "2026-08-12",
-   "phd": false
-  },
-  {
-   "title": "Data Engineer Intern - Monetization Data",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7671232204182276405",
-   "posted": "2026-08-10",
-   "found": "2026-08-10",
-   "phd": false
-  },
-  {
-   "title": "Software Engineer Intern - Global E-commerce-Search",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7670839727059339525",
-   "posted": "2026-08-10",
-   "found": "2026-08-10",
-   "phd": false
-  },
-  {
-   "title": "Software Engineer Intern - Global E-commerce-Search",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7670839752644233525",
-   "posted": "2026-08-10",
-   "found": "2026-08-10",
-   "phd": false
-  },
-  {
    "title": "Software Engineer Intern - Engineering Automation - Vehicle Engineering",
    "company": "Tesla",
    "location": "Palo Alto, CA",
    "url": "https://www.tesla.com/careers/search/job/279763",
    "posted": "2026-08-10",
    "found": "2026-08-10",
-   "phd": false
-  },
-  {
-   "title": "Software Engineer Intern - Global E-Commerce Search Infrastructure",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7662594807715072261",
-   "posted": "2026-08-07",
-   "found": "2026-08-07",
-   "phd": false
-  },
-  {
-   "title": "Fullstack Software Engineer Intern - Global E-Commerce - 2027 Summer",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7670738362521520437",
-   "posted": "2026-08-07",
-   "found": "2026-08-07",
-   "phd": false
-  },
-  {
-   "title": "Frontend Engineer Intern - Ads Interface",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7671211313289398581",
-   "posted": "2026-08-07",
-   "found": "2026-08-07",
-   "phd": false
-  },
-  {
-   "title": "Search Safety Operations Intern - Platform Responsibility - Search",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7670420117406452021",
-   "posted": "2026-08-07",
-   "found": "2026-08-07",
-   "phd": false
-  },
-  {
-   "title": "AI/ML Infrastructure Engineer Intern - Data-Arch-Tiktok Live",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7670876223732762933",
-   "posted": "2026-08-07",
-   "found": "2026-09-04",
-   "phd": false
-  },
-  {
-   "title": "LLM Post-training Engineer Intern - Research & Product",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7670285031018432773",
-   "posted": "2026-08-06",
-   "found": "2026-08-06",
-   "phd": false
-  },
-  {
-   "title": "Software Engineer Intern - Media Engine",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7670295535077427509",
-   "posted": "2026-08-06",
-   "found": "2026-08-06",
-   "phd": false
-  },
-  {
-   "title": "Software Engineer Intern - Foundation Platform",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7670281449668905269",
-   "posted": "2026-08-06",
-   "found": "2026-08-06",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern - E-Commerce Recommendation/Search Alliance",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7670247810111768837",
-   "posted": "2026-08-06",
-   "found": "2026-08-06",
-   "phd": false
-  },
-  {
-   "title": "Data Science Intern - Advertisement Team - 2026 Start - PhD",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7602395891774802181",
-   "posted": "2026-08-06",
-   "found": "2026-08-06",
-   "phd": true
-  },
-  {
-   "title": "Data Science Intern - TikTok Product",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7669683639101884725",
-   "posted": "2026-08-05",
-   "found": "2026-08-05",
-   "phd": false
-  },
-  {
-   "title": "Data Scientist Intern - VOD Data",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7670287013157095733",
-   "posted": "2026-08-05",
-   "found": "2026-08-05",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern - Search",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7668396597746862341",
-   "posted": "2026-08-05",
-   "found": "2026-08-05",
-   "phd": false
-  },
-  {
-   "title": "Backend Software Engineer Intern - Creation Platform",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7670289874020993285",
-   "posted": "2026-08-05",
-   "found": "2026-08-05",
-   "phd": false
-  },
-  {
-   "title": "Data Engineer Intern - Ads Targeting",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7668533140146817333",
-   "posted": "2026-08-05",
-   "found": "2026-08-05",
-   "phd": false
-  },
-  {
-   "title": "AI Infrastructure Engineer Intern - Algorithm Infrastructure",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7670120579999385861",
-   "posted": "2026-08-05",
-   "found": "2026-09-04",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern - Data Search Local Service",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7668381860191734021",
-   "posted": "2026-08-04",
-   "found": "2026-08-04",
-   "phd": false
-  },
-  {
-   "title": "Software Engineer Intern - Global CRM",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7669711844487399685",
-   "posted": "2026-08-04",
-   "found": "2026-08-04",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7668379675467761925",
-   "posted": "2026-08-04",
-   "found": "2026-08-04",
-   "phd": false
-  },
-  {
-   "title": "Software Engineer Intern - Effects Performance",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7668725183121000757",
-   "posted": "2026-08-04",
-   "found": "2026-08-04",
-   "phd": false
-  },
-  {
-   "title": "Backend Software Engineer Intern - Product Infrastructure",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7667935633764370741",
-   "posted": "2026-08-04",
-   "found": "2026-08-04",
-   "phd": false
-  },
-  {
-   "title": "Backend Software Engineer Intern - Global E-Commerce",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7668834837268138293",
-   "posted": "2026-08-04",
-   "found": "2026-08-04",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern - Commercial AI-CRM and Transaction",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7669702702763018501",
-   "posted": "2026-08-04",
-   "found": "2026-08-04",
-   "phd": false
-  },
-  {
-   "title": "Software Engineer Intern - Ads Interface",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7669705785962727733",
-   "posted": "2026-08-04",
-   "found": "2026-08-04",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern - Ads Signal & Measurement",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7669700361976809733",
-   "posted": "2026-08-04",
-   "found": "2026-08-04",
-   "phd": false
-  },
-  {
-   "title": "Software Engineer Intern",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7668921505254410549",
-   "posted": "2026-08-04",
-   "found": "2026-08-04",
-   "phd": false
-  },
-  {
-   "title": "Backend Software Engineer Intern - Global E-Commerce",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7668834837268416821",
-   "posted": "2026-08-04",
-   "found": "2026-08-04",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern - Performance Monetization",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7669693163422845237",
-   "posted": "2026-08-04",
-   "found": "2026-08-04",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern - Lead Ads",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7669707492914727221",
-   "posted": "2026-08-04",
-   "found": "2026-08-04",
-   "phd": false
-  },
-  {
-   "title": "Research Engineer Intern - Agentic Systems & AI Infrastructure - Tiktok-Generalized Arch",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7667935568626043141",
-   "posted": "2026-08-04",
-   "found": "2026-08-04",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern - Commerce Ads - Summer 2027",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7669711968043092229",
-   "posted": "2026-08-04",
-   "found": "2026-08-04",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern - Search Ads",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7669698648817305909",
-   "posted": "2026-08-04",
-   "found": "2026-08-04",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern - Brand Ads",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7668654528822954245",
-   "posted": "2026-08-04",
-   "found": "2026-08-04",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern - Performance Monetization",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7669693205558561077",
-   "posted": "2026-08-04",
-   "found": "2026-08-04",
-   "phd": false
-  },
-  {
-   "title": "Backend Software Engineer Intern - LIVE Foundation Governance Engineering",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7667935150530840837",
-   "posted": "2026-08-04",
-   "found": "2026-08-04",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern - App Ads and Gaming",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7669709472078170373",
-   "posted": "2026-08-04",
-   "found": "2026-08-04",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern - Data Search Recommendation Global E-Commerce",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7668383643375257909",
-   "posted": "2026-08-04",
-   "found": "2026-08-04",
-   "phd": false
-  },
-  {
-   "title": "Frontend Engineer Intern - Global CRM",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7669711026846058757",
-   "posted": "2026-08-04",
-   "found": "2026-08-04",
-   "phd": false
-  },
-  {
-   "title": "Software Engineer Intern - Transaction Platform",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7669943120351906053",
-   "posted": "2026-08-04",
-   "found": "2026-08-04",
-   "phd": false
-  },
-  {
-   "title": "Software Engineer Intern - Intelligent Creation-Camera",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7668862422178318597",
-   "posted": "2026-08-04",
-   "found": "2026-08-04",
-   "phd": false
-  },
-  {
-   "title": "Software Engineer Intern",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7669712589169117445",
-   "posted": "2026-08-04",
-   "found": "2026-08-04",
-   "phd": false
-  },
-  {
-   "title": "Data Science Intern - Integrity and Safety",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7669682935444900149",
-   "posted": "2026-08-04",
-   "found": "2026-08-04",
-   "phd": false
-  },
-  {
-   "title": "Data Science Intern - TikTok Live",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7669700822370945333",
-   "posted": "2026-08-04",
-   "found": "2026-08-04",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Infrastructure Engineer Intern - Ads Infrastructure",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7668881813744191749",
-   "posted": "2026-08-04",
-   "found": "2026-09-03",
-   "phd": false
-  },
-  {
-   "title": "Research Scientist Intern - Trust and Safety",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7662672903447988485",
-   "posted": "2026-08-03",
-   "found": "2026-08-03",
-   "phd": false
-  },
-  {
-   "title": "Research Scientist Intern - Content Intelligence",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7662662842545539381",
-   "posted": "2026-08-03",
-   "found": "2026-08-03",
-   "phd": false
-  },
-  {
-   "title": "Research Scientist Intern - Foundations & Intelligence Service",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7662677746436524293",
-   "posted": "2026-08-03",
-   "found": "2026-08-03",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern - Basic Ranking",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7667339583362025781",
-   "posted": "2026-08-03",
-   "found": "2026-08-03",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern - Recommendation",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7662653087863081221",
-   "posted": "2026-08-03",
-   "found": "2026-08-03",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Scientist Intern - Recommendation",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7662657855099357493",
-   "posted": "2026-08-03",
-   "found": "2026-08-03",
-   "phd": false
-  },
-  {
-   "title": "Software Engineer Intern - Creative Intelligence and Brand Innovation",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7668642761473902901",
-   "posted": "2026-08-03",
-   "found": "2026-08-03",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7667338938890930437",
-   "posted": "2026-08-03",
-   "found": "2026-08-03",
-   "phd": false
-  },
-  {
-   "title": "Software Engineer Intern - Trust and Safety Engineering",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7662684280234232117",
-   "posted": "2026-08-03",
-   "found": "2026-08-03",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern - Data Search Search Quality",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7665475888805611781",
-   "posted": "2026-08-03",
-   "found": "2026-08-03",
-   "phd": false
-  },
-  {
-   "title": "Software Engineer Intern",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7668581636242016565",
-   "posted": "2026-08-03",
-   "found": "2026-08-03",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern - Trust and Safety",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7662672554084059445",
-   "posted": "2026-08-03",
-   "found": "2026-08-03",
-   "phd": false
-  },
-  {
-   "title": "Software Engineer Intern",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7662700594251958581",
-   "posted": "2026-08-03",
-   "found": "2026-08-03",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern - Search Quality",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7665475460339665157",
-   "posted": "2026-08-03",
-   "found": "2026-08-03",
-   "phd": false
-  },
-  {
-   "title": "Research Scientist Intern - Neural Graphics and World Models",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7667935738840090933",
-   "posted": "2026-08-03",
-   "found": "2026-08-03",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7667350291952765237",
-   "posted": "2026-08-03",
-   "found": "2026-08-03",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern - Data Search - Visual Search",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7667349591727278341",
-   "posted": "2026-08-03",
-   "found": "2026-08-03",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Scientist Intern - Content Ecology - LLM Application",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7667933770625599749",
-   "posted": "2026-08-03",
-   "found": "2026-08-03",
-   "phd": false
-  },
-  {
-   "title": "Backend Software Engineer Intern",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7667934635573692725",
-   "posted": "2026-08-03",
-   "found": "2026-08-03",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7667346576033777925",
-   "posted": "2026-08-03",
-   "found": "2026-08-03",
-   "phd": false
-  },
-  {
-   "title": "Software Engineer Intern - Ads Measurement Signal and Privacy",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7668582031916435717",
-   "posted": "2026-08-03",
-   "found": "2026-08-03",
-   "phd": false
-  },
-  {
-   "title": "Backend Software Engineer Intern - Innovative Growth",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7667934860750063925",
-   "posted": "2026-08-03",
-   "found": "2026-08-03",
-   "phd": false
-  },
-  {
-   "title": "Backend Software Engineer Intern - Digital Content Center",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7667934302872537397",
-   "posted": "2026-08-03",
-   "found": "2026-08-03",
-   "phd": false
-  },
-  {
-   "title": "Software Engineer Intern - Social Friending",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7667935399050692917",
-   "posted": "2026-08-03",
-   "found": "2026-08-03",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Scientist Intern",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7667934169444485429",
-   "posted": "2026-08-03",
-   "found": "2026-08-03",
-   "phd": false
-  },
-  {
-   "title": "Software Engineer Intern - Data Architecture - E-commerce",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7668582146236631349",
-   "posted": "2026-08-03",
-   "found": "2026-08-03",
-   "phd": false
-  },
-  {
-   "title": "Backend Software Engineer Intern",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7667933335084124469",
-   "posted": "2026-08-03",
-   "found": "2026-08-03",
-   "phd": false
-  },
-  {
-   "title": "Research Scientist Intern - Trust and Safety",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7662674242861074741",
-   "posted": "2026-08-03",
-   "found": "2026-08-03",
-   "phd": false
-  },
-  {
-   "title": "Frontend Engineer Intern - Open Platform",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7667935739300792629",
-   "posted": "2026-08-03",
-   "found": "2026-08-03",
-   "phd": false
-  },
-  {
-   "title": "Software Engineer Intern - Agentic Creation-Effect Platform",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7668445566565321013",
-   "posted": "2026-08-03",
-   "found": "2026-08-03",
-   "phd": false
-  },
-  {
-   "title": "Software Engineer Intern",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7668675500744837381",
-   "posted": "2026-08-03",
-   "found": "2026-08-03",
-   "phd": false
-  },
-  {
-   "title": "Software Engineer Intern",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7668582086899763461",
-   "posted": "2026-08-03",
-   "found": "2026-08-03",
-   "phd": false
-  },
-  {
-   "title": "Backend Software Engineer Intern",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7667935739300317493",
-   "posted": "2026-08-03",
-   "found": "2026-08-03",
-   "phd": false
-  },
-  {
-   "title": "Software Engineer Intern - ML Infra",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7668696895234197813",
-   "posted": "2026-08-03",
-   "found": "2026-08-03",
-   "phd": false
-  },
-  {
-   "title": "Frontend Software Engineer Intern - Ads Measurement Signal and Privacy",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7668584161852229893",
-   "posted": "2026-08-03",
-   "found": "2026-08-03",
-   "phd": false
-  },
-  {
-   "title": "Software Engineer Intern - Business Integrity",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7668584916620527925",
-   "posted": "2026-08-03",
-   "found": "2026-08-03",
-   "phd": false
-  },
-  {
-   "title": "Research Scientist Intern - Recommendation",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7662661203281447221",
-   "posted": "2026-08-03",
-   "found": "2026-08-03",
-   "phd": false
-  },
-  {
-   "title": "Generative AI Researcher Intern - Intelligent Creation-Vision and Graphics",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7668183035989281029",
-   "posted": "2026-08-03",
-   "found": "2026-08-03",
-   "phd": false
-  },
-  {
-   "title": "Research Engineer Intern - Monetization Technology - Business Integrity",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7668204394458466565",
-   "posted": "2026-08-03",
-   "found": "2026-08-03",
-   "phd": false
-  },
-  {
-   "title": "Research Scientist Intern - Monetization Technology - Business Integrity",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7668204438271969589",
-   "posted": "2026-08-03",
-   "found": "2026-08-03",
-   "phd": false
-  },
-  {
-   "title": "Research Engineer Intern - Monetization Technology - Business Integrity",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7668202602270951733",
-   "posted": "2026-08-03",
-   "found": "2026-08-03",
-   "phd": false
-  },
-  {
-   "title": "Research Scientist Intern - Monetization Technology - Business Integrity",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7668202600147552517",
-   "posted": "2026-08-03",
-   "found": "2026-08-03",
-   "phd": false
-  },
-  {
-   "title": "Research Engineer Intern - Agentic Systems & AI Infrastructure - Generalized Architecture",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7667934792727906565",
-   "posted": "2026-08-03",
-   "found": "2026-08-04",
    "phd": false
   },
   {
@@ -5511,24 +4332,6 @@
    "phd": false
   },
   {
-   "title": "Data Scientist Project Intern - Integrity and Safety",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7610543185362372917",
-   "posted": "2026-07-22",
-   "found": "2026-11-26",
-   "phd": false
-  },
-  {
-   "title": "Leave of Absence Analyst Project Intern",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7662343067223263541",
-   "posted": "2026-07-15",
-   "found": "2026-10-04",
-   "phd": false
-  },
-  {
    "title": "Campus AI Research Engineer - Deep Learning (Intern)",
    "company": "Jump Trading",
    "location": "Chicago; New York",
@@ -5583,15 +4386,6 @@
    "phd": false
   },
   {
-   "title": "Applied Scientist Intern - Recommendation AI Lab",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7659527183984019765",
-   "posted": "2026-07-07",
-   "found": "2026-11-26",
-   "phd": false
-  },
-  {
    "title": "RL Engineer Intern - RL Engineer - Tesla AI",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -5628,137 +4422,11 @@
    "phd": false
   },
   {
-   "title": "Data Scientist Intern - TikTok Shop User Product DS",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7532254890627696903",
-   "posted": "2026-06-15",
-   "found": "2026-11-26",
-   "phd": false
-  },
-  {
-   "title": "Software Engineer Project Intern - Platform efficiency",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7530513185797359880",
-   "posted": "2026-06-15",
-   "found": "2026-09-03",
-   "phd": false
-  },
-  {
-   "title": "General Hire \u2013 Research Scientist Intern - Monetization Technology - 2026 Start - PhD",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7559026733786548488",
-   "posted": "2026-06-15",
-   "found": "2026-09-03",
-   "phd": true
-  },
-  {
-   "title": "Research Engineer Intern - Ads ML Infra - 2026 Start - PhD",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7559986947671673095",
-   "posted": "2026-06-15",
-   "found": "2026-09-03",
-   "phd": true
-  },
-  {
-   "title": "Applied Scientist Intern - Multiple Teams",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7633668456744503557",
-   "posted": "2026-06-15",
-   "found": "2026-09-03",
-   "phd": false
-  },
-  {
-   "title": "Applied Scientist Intern - Monetization Technology - Global Frontier Tech Recruitment Program",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7629248119245261061",
-   "posted": "2026-06-15",
-   "found": "2026-09-03",
-   "phd": false
-  },
-  {
-   "title": "Frontend Engineer Project Intern - Tiktok Multimedia Arch - 2026 - BS/MS",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7595733632086591797",
-   "posted": "2026-06-15",
-   "found": "2026-09-03",
-   "phd": false
-  },
-  {
-   "title": "AI Agent Development Project Intern",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7540063663148747026",
-   "posted": "2026-06-15",
-   "found": "2026-10-23",
-   "phd": false
-  },
-  {
-   "title": "Researcher Intern - Vision and Graphics",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7528196025854380306",
-   "posted": "2026-06-15",
-   "found": "2026-10-23",
-   "phd": false
-  },
-  {
-   "title": "Software Engineer Project Intern - Lead Ads",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7584179082162653445",
-   "posted": "2026-06-15",
-   "found": "2026-10-23",
-   "phd": false
-  },
-  {
-   "title": "Software Engineer Project Intern - Content AI Infrastructure",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7621299118434961669",
-   "posted": "2026-06-15",
-   "found": "2026-09-03",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Scientist Intern - Global E-Commerce Content Recommendation",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7525650208522193159",
-   "posted": "2026-06-15",
-   "found": "2026-09-03",
-   "phd": false
-  },
-  {
-   "title": "Software Engineer Project Intern - Model Infrastructure",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7624284785283746053",
-   "posted": "2026-06-15",
-   "found": "2026-09-03",
-   "phd": false
-  },
-  {
    "title": "2027 Software Engineer Intern",
    "company": "Anduril",
    "location": "Atlanta, Georgia, United States; Boston, Massachusetts, United States; Broomfield, Colorado, United States; Colorado Springs, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Irvine, California, United States; Reston, Virginia, United States; Seattle, Washington, United States",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5148079007?gh_jid=5148079007",
    "posted": "2026-06-10",
-   "found": "2026-11-26",
-   "phd": false
-  },
-  {
-   "title": "AI Software Engineer Intern - Transaction Platform",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7646621925436131637",
-   "posted": "2026-06-09",
    "found": "2026-11-26",
    "phd": false
   },
@@ -5777,15 +4445,6 @@
    "location": "SF",
    "url": "https://ats.rippling.com/rippling/jobs/82c13e8f-ae96-4c60-a872-c0ddf9eb0781",
    "posted": "2026-06-05",
-   "found": "2026-11-26",
-   "phd": false
-  },
-  {
-   "title": "Data Science Intern - Tiktok Shop-Supply Chain & Logistics",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7644719084681234741",
-   "posted": "2026-05-28",
    "found": "2026-11-26",
    "phd": false
   },
@@ -5907,24 +4566,6 @@
    "phd": false
   },
   {
-   "title": "Research Scientist Intern - Nextgen LLM",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7633668061979543813",
-   "posted": "2026-04-29",
-   "found": "2026-11-26",
-   "phd": false
-  },
-  {
-   "title": "Applied Scientist Intern - Multiple Teams",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7633670871815670069",
-   "posted": "2026-04-29",
-   "found": "2026-09-03",
-   "phd": false
-  },
-  {
    "title": "Video Algorithms Intern, Video Coding (Gaussian Splatting), Fall 2026",
    "company": "Netflix",
    "location": "Los Gatos,California,United States of America",
@@ -5939,51 +4580,6 @@
    "location": "Washington, D.C. | United States",
    "url": "https://jobs.lever.co/palantir/5c4c65c5-77da-4d36-856c-4ade87631019",
    "posted": "2026-04-23",
-   "found": "2026-11-26",
-   "phd": false
-  },
-  {
-   "title": "Applied Scientist Intern - Business Integrity - Global Frontier Tech Recruitment Program",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7631063087262419205",
-   "posted": "2026-04-22",
-   "found": "2026-09-03",
-   "phd": false
-  },
-  {
-   "title": "Software Engineer Project Intern - Recommendation Infrastructure",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7629500062003218741",
-   "posted": "2026-04-20",
-   "found": "2026-10-23",
-   "phd": false
-  },
-  {
-   "title": "Research Scientist Intern - E-commerce Recommendation - Multiple Teams",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7629188397976586501",
-   "posted": "2026-04-17",
-   "found": "2026-11-26",
-   "phd": false
-  },
-  {
-   "title": "Research Scientist Intern - E-commerce Recommendation - LLM Applications",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7629187524074342709",
-   "posted": "2026-04-17",
-   "found": "2026-11-28",
-   "phd": false
-  },
-  {
-   "title": "Research Scientist Intern - TikTok Search / Generative AI - LLM",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7629250876813642037",
-   "posted": "2026-04-17",
    "found": "2026-11-26",
    "phd": false
   },
