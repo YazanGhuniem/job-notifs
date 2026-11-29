@@ -266,3 +266,11 @@ exclude_phd: false
 # Max individual Telegram messages per run; the rest are rolled up into a
 # single "...and N more" summary so a bulk repost can't flood you.
 max_alerts_per_run: 15
+
+# Per-company cap on matches, for employers that would otherwise drown out
+# everyone else. Keeps the newest N by posted date; the rest are dropped from
+# both alerts and the published page, and marked seen so an older one can't
+# alert later when a newer one closes. Names are matched case-insensitively
+# against the company as the provider reports it.
+company_caps:
+  TikTok: 30      # was 186 of ~650 matches, Nov 2026

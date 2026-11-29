@@ -122,6 +122,14 @@ def main() -> int:
 
     print(f"{len(matches)} match the CS/US internship filter")
 
+    # Per-company caps (config/filters.yaml: company_caps). Capped-out jobs
+    # are marked seen so they can't surface as "new" later on.
+    matches, capped = filters.apply_caps(matches)
+    for job, _ in capped:
+        state.mark_seen(job.uid)
+    if capped:
+        print(f"{len(capped)} dropped by company_caps")
+
     if args.show_rejected:
         print(f"\n--- rejected internships ({len(rejected)}) ---")
         for job, v in sorted(rejected, key=lambda x: x[1].reason):

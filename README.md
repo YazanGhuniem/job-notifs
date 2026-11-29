@@ -6,8 +6,8 @@ Polls each company's job board directly through its applicant-tracking system's
 public JSON API — no scraping, nothing to break when someone restyles a careers
 page. Runs on GitHub Actions every 30 minutes, so it works with your laptop shut.
 
-Currently watching **62 boards plus a 23-company aggregator feed / ~21,000 live
-postings**, of which ~720 match.
+Currently watching **59 boards plus a 25-company aggregator feed / ~20,000 live
+postings**, of which ~540 match (after capping TikTok).
 
 ---
 
@@ -175,7 +175,18 @@ Apple has an API that responds, but it rejects every documented search and
 filter form — you can only pull all ~6000 reqs, too heavy to poll every 30
 minutes.
 
-**Not covered at all:** Zoom, eBay, Yelp, Bloomberg, Two Sigma, Citadel,
+**Workday blocks GitHub Actions (Nov 2026).** Workday answers 429 to GitHub's
+shared runner IPs from the very first request, so NVIDIA, Procter & Gamble and
+Fifth Third are `enabled: false`. NVIDIA and P&G come through the aggregator
+instead; **Fifth Third isn't on it and is currently not covered.** Etsy is
+the one Workday board still enabled. The direct fetchers work fine from a home
+connection (`--company nvidia` after flipping `enabled`), so they're kept.
+
+**TikTok is capped** at its newest 30 matches (`company_caps` in
+[config/filters.yaml](config/filters.yaml)) — uncapped it was ~30% of every
+match.
+
+**Not covered at all:** Fifth Third (see above), Zoom, eBay, Yelp, Bloomberg, Two Sigma, Citadel,
 Capital One, Rokt. They run custom or locked-down sites and aren't on the
 aggregator allowlist; each would need its own scraper.
 

@@ -210,6 +210,22 @@ def test_assume_us_bypasses_location():
     assert F.evaluate(j, assume_us=True).ok
 
 
+def test_company_caps_keep_newest():
+    import copy
+    from src.filters import Verdict
+    cfg = copy.deepcopy(yaml.safe_load((ROOT / "config" / "filters.yaml").read_text()))
+    cfg["company_caps"] = {"tiktok": 2}
+    f = Filters(cfg)
+    mk = lambda co, jid, d: (Job(company=co, title="SWE Intern", url="",
+                                 job_id=jid, posted_at=d), Verdict(True))
+    matches = [mk("TikTok", "a", "2026-11-01"), mk("Meta", "m", "2026-01-01"),
+               mk("TikTok", "b", "2026-11-20"), mk("TikTok", "c", ""),
+               mk("TikTok", "d", "2026-11-10")]
+    kept, dropped = f.apply_caps(matches)
+    assert [j.job_id for j, _ in kept] == ["m", "b", "d"], kept
+    assert sorted(j.job_id for j, _ in dropped) == ["a", "c"]
+
+
 def test_uid_is_stable_across_title_edits():
     a = Job(company="X", title="SWE Intern", url="", job_id="99")
     b = Job(company="X", title="SWE Intern (Summer 2027)", url="", job_id="99")

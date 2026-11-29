@@ -176,6 +176,35 @@ class Filters:
         self.areas = self._expand_areas(loc.get("areas") or [])
         self.exclude_phd = cfg.get("exclude_phd", False)
         self.max_alerts = cfg.get("max_alerts_per_run", 15)
+        self.company_caps = {
+            str(k).strip().lower(): int(v)
+            for k, v in (cfg.get("company_caps") or {}).items()
+        }
+
+    def apply_caps(self, matches: list) -> tuple[list, list]:
+        """Trim companies in `company_caps` to their newest N matches.
+
+        Takes and returns (Job, Verdict) pairs: (kept, dropped). Order of the
+        kept list is preserved. Jobs with no parseable date sort as oldest.
+        """
+        if not self.company_caps:
+            return matches, []
+        from .site import parse_date  # local: site imports nothing from here
+
+        by_company: dict[str, list] = {}
+        for pair in matches:
+            key = pair[0].company.lower()
+            if key in self.company_caps:
+                by_company.setdefault(key, []).append(pair)
+
+        drop_ids = set()
+        for key, pairs in by_company.items():
+            pairs.sort(key=lambda p: parse_date(p[0].posted_at), reverse=True)
+            drop_ids.update(id(p) for p in pairs[self.company_caps[key]:])
+
+        kept = [p for p in matches if id(p) not in drop_ids]
+        dropped = [p for p in matches if id(p) in drop_ids]
+        return kept, dropped
 
     @staticmethod
     def _expand_areas(names: list[str]) -> list[tuple[str, ...]]:

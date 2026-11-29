@@ -87,6 +87,9 @@ companies:
   nvidia:
     name: NVIDIA          # 914 intern-matching reqs
     ats: workday
+    enabled: false
+    # DISABLED Nov 2026 — Workday 429s GitHub Actions' shared IPs from the
+    # first request, so this never succeeds in CI. Covered via the aggregator feed instead (~59 active).
     host: nvidia.wd5.myworkdayjobs.com
     tenant: nvidia
     site: NVIDIAExternalCareerSite
@@ -170,6 +173,9 @@ companies:
   fifththird:
     name: Fifth Third Bank   # 293 intern-matching reqs
     ats: workday
+    enabled: false
+    # DISABLED Nov 2026 — Workday 429s GitHub Actions' shared IPs from the
+    # first request, so this never succeeds in CI. Not on the aggregator either, so Fifth Third is uncovered for now.
     host: fifththird.wd5.myworkdayjobs.com
     tenant: fifththird
     site: 53careers
@@ -207,6 +213,9 @@ companies:
   pg:
     name: Procter & Gamble
     ats: workday
+    enabled: false
+    # DISABLED Nov 2026 — Workday 429s GitHub Actions' shared IPs from the
+    # first request, so this never succeeds in CI. Covered via the aggregator feed instead (far fewer reqs than direct).
     host: pg.wd5.myworkdayjobs.com
     tenant: pg
     site: '1000'
