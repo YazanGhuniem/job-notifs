@@ -5,47 +5,9 @@
   "fifththird"
  ],
  "failures": {
-  "affirm": 1,
-  "airbnb": 1,
-  "anduril": 1,
-  "anthropic": 1,
-  "asana": 1,
-  "block": 1,
-  "box": 1,
-  "brex": 1,
-  "chime": 1,
-  "cloudflare": 1,
-  "coinbase": 1,
-  "coursera": 1,
-  "databricks": 1,
-  "datadog": 1,
-  "discord": 1,
-  "doordash": 1,
-  "dropbox": 1,
-  "duolingo": 1,
-  "elastic": 1,
-  "fifththird": 42,
-  "figma": 1,
-  "figure": 1,
-  "gitlab": 1,
-  "instacart": 1,
-  "lyft": 1,
-  "mongodb": 1,
-  "nextdoor": 1,
-  "nvidia": 42,
-  "okta": 1,
-  "pinterest": 1,
-  "reddit": 1,
-  "robinhood": 1,
-  "roblox": 1,
-  "scale_ai": 1,
-  "spacex": 1,
-  "squarespace": 1,
-  "stripe": 1,
-  "twilio": 1,
-  "twitch": 1,
-  "uber": 18,
-  "waymo": 1
+  "fifththird": 43,
+  "nvidia": 43,
+  "uber": 18
  },
  "seen": {
   "01010ed050466b6b": "2026-10-09T06:51:23+00:00",
@@ -1024,5 +986,5 @@
   "ff6e7f33fefee10a": "2026-11-21T03:35:06+00:00",
   "ffbec46b18c6eb00": "2026-09-15T05:31:14+00:00"
  },
- "updated_at": "2026-11-29T12:22:06+00:00"
+ "updated_at": "2026-11-29T20:44:05+00:00"
 }

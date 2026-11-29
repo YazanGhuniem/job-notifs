@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29 12:22 UTC",
- "count": 537,
+ "updated": "2026-11-29 20:44 UTC",
+ "count": 649,
  "jobs": [
   {
    "title": "Research Intern - Distributed AI systems for agentic workflows",
@@ -79,6 +79,15 @@
    "company": "Microsoft",
    "location": "Mountain View, CA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557079445",
+   "posted": "2026-11-25",
+   "found": "2026-11-25",
+   "phd": false
+  },
+  {
+   "title": "Security Engineer Intern",
+   "company": "Coinbase",
+   "location": "Hybrid - New York, NY",
+   "url": "https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869",
    "posted": "2026-11-25",
    "found": "2026-11-25",
    "phd": false
@@ -210,6 +219,24 @@
    "phd": false
   },
   {
+   "title": "2027 Summer Intern, PhD, Agentic AI",
+   "company": "Waymo",
+   "location": "Mountain View, California, United States",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8401116",
+   "posted": "2026-11-19",
+   "found": "2026-11-20",
+   "phd": true
+  },
+  {
+   "title": "2027 - AI and People Transformation Intern, NYC",
+   "company": "MongoDB",
+   "location": "New York City",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8346138",
+   "posted": "2026-11-19",
+   "found": "2026-11-19",
+   "phd": false
+  },
+  {
    "title": "Research Intern - Machine Learning for Biology and Healthcare",
    "company": "Microsoft",
    "location": "Cambridge, UK",
@@ -309,6 +336,24 @@
    "phd": false
   },
   {
+   "title": "2027 Business Systems Engineer Intern",
+   "company": "Anduril",
+   "location": "Costa Mesa, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5300647007?gh_jid=5300647007",
+   "posted": "2026-11-18",
+   "found": "2026-11-19",
+   "phd": false
+  },
+  {
+   "title": "Software Engineering Intern (BS/MS)",
+   "company": "Airbnb",
+   "location": "San Francisco, California",
+   "url": "https://careers.airbnb.com/positions/8360478?gh_jid=8360478",
+   "posted": "2026-11-18",
+   "found": "2026-11-18",
+   "phd": false
+  },
+  {
    "title": "Research Scientist Intern - Privacy Innovation Lab",
    "company": "TikTok",
    "location": "San Jose, CA",
@@ -324,6 +369,15 @@
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557075074",
    "posted": "2026-11-17",
    "found": "2026-11-18",
+   "phd": false
+  },
+  {
+   "title": "2027 Machine Learning Engineer Intern",
+   "company": "Anduril",
+   "location": "Santa Ana, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5274037007?gh_jid=5274037007",
+   "posted": "2026-11-17",
+   "found": "2026-11-17",
    "phd": false
   },
   {
@@ -385,6 +439,15 @@
    "company": "LinkedIn",
    "location": "Mountain View, CA",
    "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000161930950",
+   "posted": "2026-11-16",
+   "found": "2026-11-17",
+   "phd": false
+  },
+  {
+   "title": "2027 Mission Operations Engineer Intern",
+   "company": "Anduril",
+   "location": "Honolulu, Hawaii, United States; Washington, District of Columbia, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5297134007?gh_jid=5297134007",
    "posted": "2026-11-16",
    "found": "2026-11-17",
    "phd": false
@@ -660,6 +723,33 @@
    "phd": false
   },
   {
+   "title": "2027 Summer Intern, BS/MS, Software Engineer, Multiverse",
+   "company": "Waymo",
+   "location": "San Francisco, California, USA",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8350832",
+   "posted": "2026-11-06",
+   "found": "2026-11-06",
+   "phd": false
+  },
+  {
+   "title": "2027 Summer Intern, Machine Learning, MS/PhD, Simulation Realism (World Model)",
+   "company": "Waymo",
+   "location": "Mountain View, California, United States",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8358262",
+   "posted": "2026-11-06",
+   "found": "2026-11-06",
+   "phd": true
+  },
+  {
+   "title": "2027 Summer Intern, PhD, Machine Learning - Generative World Models & Controllable Simulation",
+   "company": "Waymo",
+   "location": "Mountain View, California, United States",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8351210",
+   "posted": "2026-11-06",
+   "found": "2026-11-07",
+   "phd": true
+  },
+  {
    "title": "Software Engineer Intern - SI Reinforcement Learning",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -721,6 +811,15 @@
    "posted": "2026-11-06",
    "found": "2026-11-07",
    "phd": false
+  },
+  {
+   "title": "AI Research Intern (PhD)",
+   "company": "Duolingo",
+   "location": "New York, NY; Pittsburgh, PA",
+   "url": "https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002",
+   "posted": "2026-11-06",
+   "found": "2026-11-06",
+   "phd": true
   },
   {
    "title": "2027 Quantum Science Internship - Masters, Quantum Technologies team",
@@ -921,6 +1020,15 @@
    "phd": false
   },
   {
+   "title": "PhD Intern, Software Engineer - Interaction Design (2027)",
+   "company": "Figma",
+   "location": "San Francisco, CA \u2022 New York, NY",
+   "url": "https://boards.greenhouse.io/figma/jobs/6241542004?gh_jid=6241542004",
+   "posted": "2026-11-04",
+   "found": "2026-11-04",
+   "phd": true
+  },
+  {
    "title": "Machine Learning Engineer Intern",
    "company": "TikTok",
    "location": "San Jose, CA",
@@ -1018,6 +1126,33 @@
    "posted": "2026-10-31",
    "found": "2026-10-31",
    "phd": false
+  },
+  {
+   "title": "2027 Summer Intern, PhD, Research Scientist Intern",
+   "company": "Waymo",
+   "location": "Mountain View, CA, USA",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8337719",
+   "posted": "2026-10-30",
+   "found": "2026-10-30",
+   "phd": true
+  },
+  {
+   "title": "Master's Machine Learning Engineer, Intern",
+   "company": "Stripe",
+   "location": "San Francisco, New York City, Seattle",
+   "url": "https://stripe.com/jobs/search?gh_jid=8333074",
+   "posted": "2026-10-30",
+   "found": "2026-10-30",
+   "phd": false
+  },
+  {
+   "title": "PhD Machine Learning Engineer, Intern",
+   "company": "Stripe",
+   "location": "San Francisco, New York City, Seattle",
+   "url": "https://stripe.com/jobs/search?gh_jid=8328662",
+   "posted": "2026-10-30",
+   "found": "2026-10-30",
+   "phd": true
   },
   {
    "title": "Research Intern - Office of Applied Research",
@@ -1144,6 +1279,24 @@
    "posted": "2026-10-28",
    "found": "2026-10-28",
    "phd": false
+  },
+  {
+   "title": "PhD Intern, Security Engineer (2027)",
+   "company": "Figma",
+   "location": "San Francisco, CA \u2022 New York, NY",
+   "url": "https://boards.greenhouse.io/figma/jobs/6238015004?gh_jid=6238015004",
+   "posted": "2026-10-28",
+   "found": "2026-10-29",
+   "phd": true
+  },
+  {
+   "title": "2027 Summer Intern, MS/PhD, Sensor Performance Engineer Intern",
+   "company": "Waymo",
+   "location": "Mountain View, CA, USA ",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8319171",
+   "posted": "2026-10-27",
+   "found": "2026-10-27",
+   "phd": true
   },
   {
    "title": "Research Scientist Intern - Search",
@@ -1308,6 +1461,24 @@
    "phd": true
   },
   {
+   "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
+   "company": "Waymo",
+   "location": "San Francisco, CA, USA",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8304574",
+   "posted": "2026-10-23",
+   "found": "2026-10-24",
+   "phd": true
+  },
+  {
+   "title": "2027 Summer Intern, MS/PhD, Software Engineer, ML Frameworks and Efficiency",
+   "company": "Waymo",
+   "location": "Mountain View, CA, USA",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8287385",
+   "posted": "2026-10-23",
+   "found": "2026-10-23",
+   "phd": true
+  },
+  {
    "title": "Seller Content Project Intern",
    "company": "TikTok",
    "location": "LA",
@@ -1321,6 +1492,15 @@
    "company": "TikTok",
    "location": "NYC",
    "url": "https://lifeattiktok.com/search/7699388672743950645",
+   "posted": "2026-10-23",
+   "found": "2026-10-23",
+   "phd": false
+  },
+  {
+   "title": "2027 - Software Engineering Intern, AMER",
+   "company": "MongoDB",
+   "location": "Austin; New York City; San Francisco",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8209134",
    "posted": "2026-10-23",
    "found": "2026-10-23",
    "phd": false
@@ -1368,6 +1548,33 @@
    "url": "https://www.amazon.jobs/en/jobs/10587999/software-development-engineer-intern-amazon-leo-summer-2027-usa",
    "posted": "2026-10-23",
    "found": "2026-10-23",
+   "phd": false
+  },
+  {
+   "title": "2027 Summer Intern, PhD, AI Foundations - Recipes",
+   "company": "Waymo",
+   "location": "Mountain View, CA, USA",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8306841",
+   "posted": "2026-10-22",
+   "found": "2026-10-22",
+   "phd": true
+  },
+  {
+   "title": "Undergrad Software Engineering Intern (Grad Year: Spring 2028)",
+   "company": "Twitch",
+   "location": "San Francisco, CA",
+   "url": "https://job-boards.greenhouse.io/twitch/jobs/8886748002",
+   "posted": "2026-10-22",
+   "found": "2026-10-22",
+   "phd": false
+  },
+  {
+   "title": "Undergrad Software Engineering Intern (Grad Year: Winter 2027)",
+   "company": "Twitch",
+   "location": "San Francisco, CA",
+   "url": "https://job-boards.greenhouse.io/twitch/jobs/8886605002",
+   "posted": "2026-10-22",
+   "found": "2026-10-22",
    "phd": false
   },
   {
@@ -1524,6 +1731,15 @@
    "phd": false
   },
   {
+   "title": "2027 Product Sourcing Engineer Intern",
+   "company": "Anduril",
+   "location": "Costa Mesa, California, United States; Irvine, California, United States; Santa Ana, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5271285007?gh_jid=5271285007",
+   "posted": "2026-10-21",
+   "found": "2026-10-21",
+   "phd": false
+  },
+  {
    "title": "AI Research Intern",
    "company": "Salesforce",
    "location": "Palo Alto, CA",
@@ -1575,6 +1791,33 @@
    "url": "https://www.amazon.jobs/en/jobs/10584122/industrial-design-engineer-intern-summer-2027",
    "posted": "2026-10-20",
    "found": "2026-10-20",
+   "phd": false
+  },
+  {
+   "title": "2027 Summer Intern, PhD, Machine Learning - Simulation & Closed-Loop Training",
+   "company": "Waymo",
+   "location": "Mountain View, California, United States",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8283558",
+   "posted": "2026-10-19",
+   "found": "2026-10-19",
+   "phd": true
+  },
+  {
+   "title": "2027 Summer Intern, PhD, Research Scientist, Visual Reasoning",
+   "company": "Waymo",
+   "location": "Mountain View, CA, USA",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8292367",
+   "posted": "2026-10-19",
+   "found": "2026-10-19",
+   "phd": true
+  },
+  {
+   "title": "Machine Learning Research Intern (Summer 2027)",
+   "company": "Scale AI",
+   "location": "New York, NY; San Francisco, CA",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4735665005",
+   "posted": "2026-10-19",
+   "found": "2026-10-19",
    "phd": false
   },
   {
@@ -1668,6 +1911,42 @@
    "phd": true
   },
   {
+   "title": "Operations Research Intern (PhD), Summer 2027",
+   "company": "DoorDash",
+   "location": "Sunnyvale, CA",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8273965",
+   "posted": "2026-10-19",
+   "found": "2026-10-22",
+   "phd": true
+  },
+  {
+   "title": "2027 Field Test Engineer Intern",
+   "company": "Anduril",
+   "location": "Costa Mesa, California, United States; Quincy, Massachusetts, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5268689007?gh_jid=5268689007",
+   "posted": "2026-10-19",
+   "found": "2026-10-19",
+   "phd": false
+  },
+  {
+   "title": "2027 Guidance, Navigation, & Control Engineer Intern",
+   "company": "Anduril",
+   "location": "Costa Mesa, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5268736007?gh_jid=5268736007",
+   "posted": "2026-10-19",
+   "found": "2026-10-19",
+   "phd": false
+  },
+  {
+   "title": "2027 Low Observables Engineer Intern",
+   "company": "Anduril",
+   "location": "Costa Mesa, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5268752007?gh_jid=5268752007",
+   "posted": "2026-10-19",
+   "found": "2026-10-19",
+   "phd": false
+  },
+  {
    "title": "AI & Architecture Intern",
    "company": "Adobe",
    "location": "San Jose, CA",
@@ -1756,6 +2035,15 @@
    "posted": "2026-10-15",
    "found": "2026-10-16",
    "phd": false
+  },
+  {
+   "title": "Data Scientist, Intern (PhD)",
+   "company": "Duolingo",
+   "location": "New York, NY; Pittsburgh, PA",
+   "url": "https://careers.duolingo.com/jobs/8888848002?gh_jid=8888848002",
+   "posted": "2026-10-15",
+   "found": "2026-10-15",
+   "phd": true
   },
   {
    "title": "Machine Learning Engineer Intern - E-Commerce User Growth",
@@ -1864,6 +2152,33 @@
    "posted": "2026-10-14",
    "found": "2026-10-15",
    "phd": false
+  },
+  {
+   "title": "Embedded Software Engineering Intern [Winter 2027]",
+   "company": "Figure AI",
+   "location": "San Jose, CA",
+   "url": "https://job-boards.greenhouse.io/figureai/jobs/4722086006",
+   "posted": "2026-10-14",
+   "found": "2026-10-14",
+   "phd": false
+  },
+  {
+   "title": "2027 Flight Test Engineer Intern",
+   "company": "Anduril",
+   "location": "Costa Mesa, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5257709007?gh_jid=5257709007",
+   "posted": "2026-10-14",
+   "found": "2026-10-14",
+   "phd": false
+  },
+  {
+   "title": "2027 Summer Intern, MS/PhD, Machine Learning, Planning/Prediction",
+   "company": "Waymo",
+   "location": "Mountain View, CA, USA",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8279620",
+   "posted": "2026-10-13",
+   "found": "2026-10-14",
+   "phd": true
   },
   {
    "title": "Software Engineer Intern",
@@ -1992,6 +2307,24 @@
    "phd": false
   },
   {
+   "title": "PhD Intern, Software Engineer - Graphics (2027)",
+   "company": "Figma",
+   "location": "San Francisco, CA \u2022 New York, NY",
+   "url": "https://boards.greenhouse.io/figma/jobs/6219995004?gh_jid=6219995004",
+   "posted": "2026-10-13",
+   "found": "2026-10-13",
+   "phd": true
+  },
+  {
+   "title": "2027 Firmware Engineer Intern",
+   "company": "Anduril",
+   "location": "Costa Mesa, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5265158007?gh_jid=5265158007",
+   "posted": "2026-10-13",
+   "found": "2026-10-14",
+   "phd": false
+  },
+  {
    "title": "Research Scientist Intern - Robotics",
    "company": "Meta",
    "location": "Redmond, WA",
@@ -2062,6 +2395,33 @@
    "posted": "2026-10-09",
    "found": "2026-10-09",
    "phd": false
+  },
+  {
+   "title": "Forward Deployed Engineer Intern (HR Technology)",
+   "company": "Coinbase",
+   "location": "Hybrid - New York, NY",
+   "url": "https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510",
+   "posted": "2026-10-09",
+   "found": "2026-10-09",
+   "phd": false
+  },
+  {
+   "title": "IT Engineer Intern (Early Careers Summer 2027)",
+   "company": "Affirm",
+   "location": "San Francisco, California, United States",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8011375003",
+   "posted": "2026-10-09",
+   "found": "2026-10-09",
+   "phd": false
+  },
+  {
+   "title": "2027 Summer Intern, PhD, Machine Learning, Planning/Prediction",
+   "company": "Waymo",
+   "location": "Mountain View, CA, USA",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8262154",
+   "posted": "2026-10-08",
+   "found": "2026-10-08",
+   "phd": true
   },
   {
    "title": "Machine Learning Engineer Intern",
@@ -2136,6 +2496,33 @@
    "phd": false
   },
   {
+   "title": "[2027] Applied Scientist - PhD Intern",
+   "company": "Roblox",
+   "location": "San Mateo, CA, United States",
+   "url": "https://careers.roblox.com/jobs/8242621?gh_jid=8242621",
+   "posted": "2026-10-08",
+   "found": "2026-10-08",
+   "phd": true
+  },
+  {
+   "title": "[2027] Data Scientist - PhD Intern",
+   "company": "Roblox",
+   "location": "San Mateo, CA, United States",
+   "url": "https://careers.roblox.com/jobs/8242619?gh_jid=8242619",
+   "posted": "2026-10-08",
+   "found": "2026-10-08",
+   "phd": true
+  },
+  {
+   "title": "Solutions Engineer Intern 2027 (USA)",
+   "company": "Pinterest",
+   "location": "San Francisco, CA, US; Remote, US",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8214788",
+   "posted": "2026-10-08",
+   "found": "2026-10-08",
+   "phd": false
+  },
+  {
    "title": "Research Intern - Brain-Computer Interfaces",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -2151,6 +2538,15 @@
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557027326",
    "posted": "2026-10-08",
    "found": "2026-10-09",
+   "phd": false
+  },
+  {
+   "title": "Software Engineer, Intern - Labs (Summer 2027)",
+   "company": "DoorDash",
+   "location": " San Francisco, CA; Sunnyvale, CA",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8263774",
+   "posted": "2026-10-08",
+   "found": "2026-10-08",
    "phd": false
   },
   {
@@ -2226,6 +2622,33 @@
    "phd": false
   },
   {
+   "title": "PhD Machine Learning Software Engineer Intern (Summer 2027)",
+   "company": "Lyft",
+   "location": "San Francisco, CA",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8817974002?gh_jid=8817974002",
+   "posted": "2026-10-06",
+   "found": "2026-10-06",
+   "phd": true
+  },
+  {
+   "title": "2027 Summer Intern, BS/MS/PhD, Software Engineer, Eval Data Infra",
+   "company": "Waymo",
+   "location": "Mountain View, CA, USA",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8257205",
+   "posted": "2026-10-05",
+   "found": "2026-10-05",
+   "phd": true
+  },
+  {
+   "title": "2027 Summer Intern, MS/PhD, ML Systems & Behavior Discovery",
+   "company": "Waymo",
+   "location": "Mountain View, CA, USA",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8257159",
+   "posted": "2026-10-05",
+   "found": "2026-10-05",
+   "phd": true
+  },
+  {
    "title": "Embedded Software Engineer Intern - Thermal Systems",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -2235,10 +2658,64 @@
    "phd": false
   },
   {
+   "title": "PhD Intern, AI Applied Scientist (2027)",
+   "company": "Figma",
+   "location": "San Francisco, CA \u2022 New York, NY",
+   "url": "https://boards.greenhouse.io/figma/jobs/6207801004?gh_jid=6207801004",
+   "posted": "2026-10-05",
+   "found": "2026-10-05",
+   "phd": true
+  },
+  {
+   "title": "Software Engineer Intern (2027)",
+   "company": "Cloudflare",
+   "location": "In-Office",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8245197?gh_jid=8245197",
+   "posted": "2026-10-05",
+   "found": "2026-10-06",
+   "phd": false
+  },
+  {
+   "title": "Software Engineer Intern (2027) - London, UK",
+   "company": "Cloudflare",
+   "location": "In-Office",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8245211?gh_jid=8245211",
+   "posted": "2026-10-05",
+   "found": "2026-10-06",
+   "phd": false
+  },
+  {
    "title": "Data Engineer Intern",
    "company": "Atlassian",
    "location": "Seattle, WA",
    "url": "https://campus-americas.icims.com/jobs/26272/data-engineer-intern%2c-2027-summer-u.s./job",
+   "posted": "2026-10-05",
+   "found": "2026-10-06",
+   "phd": false
+  },
+  {
+   "title": "2027 Quality & Test Engineer Intern",
+   "company": "Anduril",
+   "location": "Ashville, Ohio, United States; Costa Mesa, California, United States; Irvine, California, United States; Quonset, Rhode Island, United States; Santa Ana, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5257674007?gh_jid=5257674007",
+   "posted": "2026-10-05",
+   "found": "2026-10-06",
+   "phd": false
+  },
+  {
+   "title": "2027 Reliability Engineer Intern",
+   "company": "Anduril",
+   "location": "Costa Mesa, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5257682007?gh_jid=5257682007",
+   "posted": "2026-10-05",
+   "found": "2026-10-06",
+   "phd": false
+  },
+  {
+   "title": "2027 Systems Engineer Intern",
+   "company": "Anduril",
+   "location": "Boston, Massachusetts, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Reston, Virginia, United States; Seattle, Washington, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5257690007?gh_jid=5257690007",
    "posted": "2026-10-05",
    "found": "2026-10-06",
    "phd": false
@@ -2262,6 +2739,15 @@
    "phd": false
   },
   {
+   "title": "2027 Industrial Engineer Intern",
+   "company": "Anduril",
+   "location": "Ashville, Ohio, United States; Costa Mesa, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5255593007?gh_jid=5255593007",
+   "posted": "2026-10-02",
+   "found": "2026-10-02",
+   "phd": false
+  },
+  {
    "title": "Software Development Engineer Intern (Embedded Systems) - Summer 2027 (USA)",
    "company": "Amazon",
    "location": "Seattle, Washington, USA",
@@ -2269,6 +2755,24 @@
    "posted": "2026-10-02",
    "found": "2026-10-02",
    "phd": false
+  },
+  {
+   "title": "Software Engineer Intern (Summer 2027)",
+   "company": "Affirm",
+   "location": "San Francisco, California, United States",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8011590003",
+   "posted": "2026-10-02",
+   "found": "2026-10-02",
+   "phd": false
+  },
+  {
+   "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
+   "company": "Waymo",
+   "location": "Mountain View, CA, USA",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8243556",
+   "posted": "2026-10-01",
+   "found": "2026-10-01",
+   "phd": true
   },
   {
    "title": "Commercial UI Software Engineer Intern",
@@ -2293,6 +2797,96 @@
    "company": "Tesla",
    "location": "Fremont, CA",
    "url": "https://www.tesla.com/careers/search/job/285291",
+   "posted": "2026-10-01",
+   "found": "2026-10-01",
+   "phd": false
+  },
+  {
+   "title": "Data Analyst, Intern",
+   "company": "Stripe",
+   "location": "New York, Seattle, South San Francisco HQ",
+   "url": "https://stripe.com/jobs/search?gh_jid=8194291",
+   "posted": "2026-10-01",
+   "found": "2026-10-01",
+   "phd": false
+  },
+  {
+   "title": "PhD Data Scientist, Intern",
+   "company": "Stripe",
+   "location": "New York, Seattle, South San Francisco HQ",
+   "url": "https://stripe.com/jobs/search?gh_jid=8194283",
+   "posted": "2026-10-01",
+   "found": "2026-10-01",
+   "phd": true
+  },
+  {
+   "title": "Machine Learning Intern 2027 (Toronto)",
+   "company": "Pinterest",
+   "location": "Toronto, ON, CA",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138080",
+   "posted": "2026-10-01",
+   "found": "2026-10-01",
+   "phd": false
+  },
+  {
+   "title": "Master's Data Science Internship 2027 (USA)",
+   "company": "Pinterest",
+   "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138097",
+   "posted": "2026-10-01",
+   "found": "2026-10-01",
+   "phd": false
+  },
+  {
+   "title": "Master's Machine Learning Internship 2027 (USA)",
+   "company": "Pinterest",
+   "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138090",
+   "posted": "2026-10-01",
+   "found": "2026-10-01",
+   "phd": false
+  },
+  {
+   "title": "PhD Data Science Internship 2027 (USA)",
+   "company": "Pinterest",
+   "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140169",
+   "posted": "2026-10-01",
+   "found": "2026-10-01",
+   "phd": true
+  },
+  {
+   "title": "PhD Machine Learning Internship 2027 (USA)",
+   "company": "Pinterest",
+   "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140140",
+   "posted": "2026-10-01",
+   "found": "2026-10-01",
+   "phd": true
+  },
+  {
+   "title": "Software Engineering Intern 2027 (Toronto)",
+   "company": "Pinterest",
+   "location": "Toronto, ON, CA",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138039",
+   "posted": "2026-10-01",
+   "found": "2026-10-01",
+   "phd": false
+  },
+  {
+   "title": "Software Engineer Intern 2027 (USA)",
+   "company": "Pinterest",
+   "location": "San Francisco, CA, US; Remote, US",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7838577",
+   "posted": "2026-10-01",
+   "found": "2026-10-01",
+   "phd": false
+  },
+  {
+   "title": "UX Quantitative Research Intern (USA)",
+   "company": "Pinterest",
+   "location": "Remote, US; San Francisco, CA, US; Seattle, WA, US; New York, NY, US",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140217",
    "posted": "2026-10-01",
    "found": "2026-10-01",
    "phd": false
@@ -2325,6 +2919,15 @@
    "phd": false
   },
   {
+   "title": "2027 Summer Intern, MS/PhD, Software Engineer, Onboard Developer Platform",
+   "company": "Waymo",
+   "location": "Mountain View, CA, USA",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8240198",
+   "posted": "2026-09-30",
+   "found": "2026-09-30",
+   "phd": true
+  },
+  {
    "title": "Embedded Software Engineer Intern - Silicon Development",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -2347,6 +2950,15 @@
    "company": "Tesla",
    "location": "Palo Alto, CA",
    "url": "https://www.tesla.com/careers/search/job/284924",
+   "posted": "2026-09-30",
+   "found": "2026-09-30",
+   "phd": false
+  },
+  {
+   "title": "High School Internship, Software Engineering (Summer 2027)",
+   "company": "Stripe",
+   "location": "Seattle, San Francisco",
+   "url": "https://stripe.com/jobs/search?gh_jid=8241260",
    "posted": "2026-09-30",
    "found": "2026-09-30",
    "phd": false
@@ -2406,6 +3018,15 @@
    "phd": true
   },
   {
+   "title": "2027 Summer Intern, PhD, Planner Machine Learning",
+   "company": "Waymo",
+   "location": "San Francisco, California",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8234876",
+   "posted": "2026-09-29",
+   "found": "2026-09-29",
+   "phd": true
+  },
+  {
    "title": "AI Hardware RTL Design Engineer Intern - AI Hardware",
    "company": "Tesla",
    "location": "Palo Alto, CA | Austin, TX",
@@ -2422,6 +3043,24 @@
    "posted": "2026-09-29",
    "found": "2026-09-29",
    "phd": false
+  },
+  {
+   "title": "2027 Summer Intern, PhD, Machine Learning Research, Planning/Prediction",
+   "company": "Waymo",
+   "location": "Mountain View, CA, USA",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8237997",
+   "posted": "2026-09-28",
+   "found": "2026-09-28",
+   "phd": true
+  },
+  {
+   "title": "Applied Scientist Intern, PhD (Summer 2027)",
+   "company": "Lyft",
+   "location": "San Francisco, CA",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8843341002?gh_jid=8843341002",
+   "posted": "2026-09-28",
+   "found": "2026-09-28",
+   "phd": true
   },
   {
    "title": "Mobile Application Software Engineer Intern - Energy Engineering",
@@ -2442,6 +3081,51 @@
    "phd": false
   },
   {
+   "title": "2027 Summer Intern, MS/PhD, Perception, Machine Learning",
+   "company": "Waymo",
+   "location": "Mountain View, CA, USA",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8227411",
+   "posted": "2026-09-25",
+   "found": "2026-09-25",
+   "phd": true
+  },
+  {
+   "title": "2027 Summer Intern, MS/PhD, Software Engineering, Onboard Software Integrity",
+   "company": "Waymo",
+   "location": "Mountain View, CA, USA",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8234161",
+   "posted": "2026-09-25",
+   "found": "2026-09-25",
+   "phd": true
+  },
+  {
+   "title": "2027 Summer Intern, MS/PhD, Software Engineer, Sys Intel & Machine Learning",
+   "company": "Waymo",
+   "location": "Mountain View, CA, USA",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8233746",
+   "posted": "2026-09-25",
+   "found": "2026-09-25",
+   "phd": true
+  },
+  {
+   "title": "2027 Summer Intern, MS/PhD, Systems Engineer, Autonomous Vehicle Networks & Diagnostics",
+   "company": "Waymo",
+   "location": "Mountain View, CA, USA ",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8231711",
+   "posted": "2026-09-25",
+   "found": "2026-09-25",
+   "phd": true
+  },
+  {
+   "title": "Machine Learning Intern (PhD) - Summer 2027",
+   "company": "DoorDash",
+   "location": "San Francisco, CA;  Sunnyvale, CA ; New York City, NY; Seattle, WA",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8233953",
+   "posted": "2026-09-25",
+   "found": "2026-09-25",
+   "phd": true
+  },
+  {
    "title": "Data Scientist Intern",
    "company": "Atlassian",
    "location": "Seattle, WA",
@@ -2449,6 +3133,15 @@
    "posted": "2026-09-25",
    "found": "2026-09-25",
    "phd": false
+  },
+  {
+   "title": "2027 Summer Intern, PhD, Research Scientist, Foundation Models",
+   "company": "Waymo",
+   "location": "Mountain View, CA, USA",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8227640",
+   "posted": "2026-09-24",
+   "found": "2026-09-24",
+   "phd": true
   },
   {
    "title": "Software Engineer Industrial Firmware Intern - Energy Engineering",
@@ -2503,6 +3196,51 @@
    "posted": "2026-09-24",
    "found": "2026-09-24",
    "phd": false
+  },
+  {
+   "title": "2027 Summer Intern, MS/PhD, Software Engineer",
+   "company": "Waymo",
+   "location": "Mountain View, California",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8224729",
+   "posted": "2026-09-23",
+   "found": "2026-09-23",
+   "phd": true
+  },
+  {
+   "title": "Data Engineer Intern (2027)",
+   "company": "Figma",
+   "location": "San Francisco, CA \u2022 New York, NY",
+   "url": "https://boards.greenhouse.io/figma/jobs/6178851004?gh_jid=6178851004",
+   "posted": "2026-09-23",
+   "found": "2026-09-23",
+   "phd": false
+  },
+  {
+   "title": "Machine Learning Intern (Masters) - Summer 2027",
+   "company": "DoorDash",
+   "location": "San Francisco, CA;  Sunnyvale, CA ; New York City, NY; Seattle, WA",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8204111",
+   "posted": "2026-09-23",
+   "found": "2026-09-25",
+   "phd": false
+  },
+  {
+   "title": "2027 Summer Intern, MS/PhD, Machine Learning Engineer",
+   "company": "Waymo",
+   "location": "San Francisco, CA, USA",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8223735",
+   "posted": "2026-09-22",
+   "found": "2026-09-22",
+   "phd": true
+  },
+  {
+   "title": "2027 Summer Intern, PhD, Data Science",
+   "company": "Waymo",
+   "location": "Mountain View, CA, USA; San Francisco, CA, USA",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8221956",
+   "posted": "2026-09-22",
+   "found": "2026-09-22",
+   "phd": true
   },
   {
    "title": "Data Engineer Intern - Data Platform - TikTok BP",
@@ -2586,6 +3324,33 @@
    "phd": true
   },
   {
+   "title": "2027 Summer Intern, MS/PhD, Software Engineer, Simulation Evaluation ML Model",
+   "company": "Waymo",
+   "location": "Mountain View, California, USA",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8221795",
+   "posted": "2026-09-21",
+   "found": "2026-09-21",
+   "phd": true
+  },
+  {
+   "title": "2027 Summer Intern, MS/PhD, Software/ML Engineer, Simulation",
+   "company": "Waymo",
+   "location": "Mountain View, California, USA",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8221851",
+   "posted": "2026-09-21",
+   "found": "2026-09-21",
+   "phd": true
+  },
+  {
+   "title": "PhD Intern, Data Science (2027)",
+   "company": "Figma",
+   "location": "San Francisco, CA \u2022 New York, NY",
+   "url": "https://boards.greenhouse.io/figma/jobs/6200626004?gh_jid=6200626004",
+   "posted": "2026-09-21",
+   "found": "2026-09-21",
+   "phd": true
+  },
+  {
    "title": "Machine Learning Intern",
    "company": "Atlassian",
    "location": "Seattle, WA | SF",
@@ -2658,6 +3423,15 @@
    "phd": false
   },
   {
+   "title": "Software Engineer Intern (2027) - Austin, TX",
+   "company": "Cloudflare",
+   "location": "In-Office",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8199958?gh_jid=8199958",
+   "posted": "2026-09-16",
+   "found": "2026-09-29",
+   "phd": false
+  },
+  {
    "title": "Internship - Software Integration Engineer - Factory Firmware Team - Winter/Spring 2027",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -2673,6 +3447,33 @@
    "url": "https://jobs.ashbyhq.com/ramp/b39ceb08-a0a7-4f8b-a760-2fb88e209956",
    "posted": "2026-09-15",
    "found": "2026-09-30",
+   "phd": false
+  },
+  {
+   "title": "2027 Flight Software Engineer Intern",
+   "company": "Anduril",
+   "location": "Costa Mesa, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5239083007?gh_jid=5239083007",
+   "posted": "2026-09-15",
+   "found": "2026-09-15",
+   "phd": false
+  },
+  {
+   "title": "Winter 2027 Software Engineer Co-op",
+   "company": "Anduril",
+   "location": "Quincy, Massachusetts, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5236563007?gh_jid=5236563007",
+   "posted": "2026-09-15",
+   "found": "2026-09-15",
+   "phd": false
+  },
+  {
+   "title": "Winter 2027 Systems Engineer Co-op",
+   "company": "Anduril",
+   "location": "Quincy, Massachusetts, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5236599007?gh_jid=5236599007",
+   "posted": "2026-09-15",
+   "found": "2026-09-15",
    "phd": false
   },
   {
@@ -2784,6 +3585,24 @@
    "phd": true
   },
   {
+   "title": "Software Engineer Intern (Summer 2027)",
+   "company": "Figma",
+   "location": "San Francisco, CA \u2022 New York, NY",
+   "url": "https://boards.greenhouse.io/figma/jobs/6143238004?gh_jid=6143238004",
+   "posted": "2026-09-14",
+   "found": "2026-09-14",
+   "phd": false
+  },
+  {
+   "title": "Software Engineer, Intern (Summer 2027) - US",
+   "company": "DoorDash",
+   "location": "New York, NY; San Francisco, CA; Sunnyvale, CA; Los Angeles, CA; Seattle, WA",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8171041",
+   "posted": "2026-09-14",
+   "found": "2026-09-15",
+   "phd": false
+  },
+  {
    "title": "Software Engineer Intern - Data Platforms",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -2838,6 +3657,33 @@
    "phd": false
   },
   {
+   "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
+   "company": "Lyft",
+   "location": "San Francisco, CA",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
+   "posted": "2026-09-11",
+   "found": "2026-09-11",
+   "phd": false
+  },
+  {
+   "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
+   "company": "Lyft",
+   "location": "New York, NY",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
+   "posted": "2026-09-11",
+   "found": "2026-09-11",
+   "phd": false
+  },
+  {
+   "title": "Software Engineer Intern, Backend (Summer 2027 - SF)",
+   "company": "Lyft",
+   "location": "San Francisco, CA",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8767726002?gh_jid=8767726002",
+   "posted": "2026-09-11",
+   "found": "2026-09-11",
+   "phd": false
+  },
+  {
    "title": "Global Customer Experience Business Analytics Intern",
    "company": "TikTok",
    "location": "San Jose, CA",
@@ -2874,12 +3720,48 @@
    "phd": false
   },
   {
+   "title": "Analytics Engineer Intern",
+   "company": "Coinbase",
+   "location": "Hybrid - New York, NY",
+   "url": "https://www.coinbase.com/careers/positions/8175471?gh_jid=8175471",
+   "posted": "2026-09-08",
+   "found": "2026-09-08",
+   "phd": false
+  },
+  {
+   "title": "Machine Learning Engineer Intern",
+   "company": "Coinbase",
+   "location": "Hybrid - San Francisco, CA",
+   "url": "https://www.coinbase.com/careers/positions/8175441?gh_jid=8175441",
+   "posted": "2026-09-08",
+   "found": "2026-09-08",
+   "phd": false
+  },
+  {
+   "title": "Software Engineer Intern",
+   "company": "Coinbase",
+   "location": "Hybrid - San Francisco, CA",
+   "url": "https://www.coinbase.com/careers/positions/8168315?gh_jid=8168315",
+   "posted": "2026-09-08",
+   "found": "2026-09-08",
+   "phd": false
+  },
+  {
    "title": "Software Engineer Intern - Code Hardening & Framework Resilience - Robotaxi",
    "company": "Tesla",
    "location": "Palo Alto, CA",
    "url": "https://www.tesla.com/careers/search/job/282598",
    "posted": "2026-09-05",
    "found": "2026-09-05",
+   "phd": false
+  },
+  {
+   "title": "Software Engineering Intern (Summer 2027)",
+   "company": "Scale AI",
+   "location": "San Francisco, CA",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730845005",
+   "posted": "2026-09-04",
+   "found": "2026-09-04",
    "phd": false
   },
   {
@@ -3042,6 +3924,15 @@
    "url": "https://lifeattiktok.com/search/7676650607912601861",
    "posted": "2026-08-31",
    "found": "2026-08-31",
+   "phd": false
+  },
+  {
+   "title": "Software Engineer, Intern (Summer)",
+   "company": "Stripe",
+   "location": "San Francisco, Seattle, New York City",
+   "url": "https://stripe.com/jobs/search?gh_jid=8128745",
+   "posted": "2026-08-31",
+   "found": "2026-09-01",
    "phd": false
   },
   {
@@ -4224,6 +5115,60 @@
    "phd": false
   },
   {
+   "title": "Spring 2027 Engineering Internship/Co-op",
+   "company": "SpaceX",
+   "location": "Flexible - Any SpaceX Site",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8616338002?gh_jid=8616338002",
+   "posted": "2026-08-03",
+   "found": "2026-08-03",
+   "phd": false
+  },
+  {
+   "title": "Spring 2027 Graduate Engineer Internship/Co-op",
+   "company": "SpaceX",
+   "location": "Flexible - Any SpaceX Site",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8621749002?gh_jid=8621749002",
+   "posted": "2026-08-03",
+   "found": "2026-08-03",
+   "phd": false
+  },
+  {
+   "title": "Spring 2027 Software Engineering Internship/Co-op",
+   "company": "SpaceX",
+   "location": "Flexible - Any SpaceX Site",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8621756002?gh_jid=8621756002",
+   "posted": "2026-08-03",
+   "found": "2026-08-03",
+   "phd": false
+  },
+  {
+   "title": "Summer 2027 Engineering Internship/Co-op",
+   "company": "SpaceX",
+   "location": "Flexible - Any SpaceX Site",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8621740002?gh_jid=8621740002",
+   "posted": "2026-08-03",
+   "found": "2026-08-03",
+   "phd": false
+  },
+  {
+   "title": "Summer 2027 Graduate Engineer Internship/Co-op",
+   "company": "SpaceX",
+   "location": "Flexible - Any SpaceX Site",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8621753002?gh_jid=8621753002",
+   "posted": "2026-08-03",
+   "found": "2026-08-03",
+   "phd": false
+  },
+  {
+   "title": "Summer 2027 Software Engineering Internship/Co-op",
+   "company": "SpaceX",
+   "location": "Flexible - Any SpaceX Site",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8621757002?gh_jid=8621757002",
+   "posted": "2026-08-03",
+   "found": "2026-08-03",
+   "phd": false
+  },
+  {
    "title": "Software Engineer Intern - Software Engineer - AI Infrastructure",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -4413,6 +5358,15 @@
    "phd": false
   },
   {
+   "title": "2027 Software Engineer Intern",
+   "company": "Anduril",
+   "location": "Atlanta, Georgia, United States; Boston, Massachusetts, United States; Broomfield, Colorado, United States; Colorado Springs, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Irvine, California, United States; Reston, Virginia, United States; Seattle, Washington, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5148079007?gh_jid=5148079007",
+   "posted": "2026-06-10",
+   "found": "2026-11-26",
+   "phd": false
+  },
+  {
    "title": "AI Software Engineer Intern - Transaction Platform",
    "company": "TikTok",
    "location": "San Jose, CA",
@@ -4420,6 +5374,15 @@
    "posted": "2026-06-09",
    "found": "2026-11-26",
    "phd": false
+  },
+  {
+   "title": "Applied Research Intern, Proactive Intelligence & Customer World Models (PhD / Graduate Co-op)",
+   "company": "Block",
+   "location": "Bay Area, CA, United States of America",
+   "url": "http://block.xyz/careers/jobs/5108007008?gh_jid=5108007008",
+   "posted": "2026-06-09",
+   "found": "2026-11-26",
+   "phd": true
   },
   {
    "title": "Machine Learning Software Engineer Intern",
@@ -4692,6 +5655,24 @@
    "phd": false
   },
   {
+   "title": "Validation Engineering Intern [Winter 2027]",
+   "company": "Figure AI",
+   "location": "San Jose, CA",
+   "url": "https://job-boards.greenhouse.io/figureai/jobs/4606072006",
+   "posted": "2025-10-01",
+   "found": "2026-11-26",
+   "phd": false
+  },
+  {
+   "title": "Firmware Engineering Intern [Winter 2027]",
+   "company": "Figure AI",
+   "location": "San Jose, CA",
+   "url": "https://job-boards.greenhouse.io/figureai/jobs/4601309006",
+   "posted": "2025-09-12",
+   "found": "2026-10-06",
+   "phd": false
+  },
+  {
    "title": "Software Engineer, Internship - Infrastructure",
    "company": "Palantir",
    "location": "Palo Alto, CA | United States",
@@ -4770,6 +5751,33 @@
    "url": "https://jobs.lever.co/palantir/f17e98d0-046a-4e6e-9d65-ed0b12dd0ff7",
    "posted": "2024-08-05",
    "found": "2026-11-26",
+   "phd": false
+  },
+  {
+   "title": "PhD GenAI Research Scientist Intern",
+   "company": "Databricks",
+   "location": "San Francisco, California",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7011263002",
+   "posted": "2023-11-07",
+   "found": "2026-11-26",
+   "phd": true
+  },
+  {
+   "title": "Data Science Intern (2027 Start)",
+   "company": "Databricks",
+   "location": "Mountain View, California; San Francisco, California",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6866538002",
+   "posted": "2023-08-17",
+   "found": "2026-10-22",
+   "phd": false
+  },
+  {
+   "title": "Software Engineering Intern (2027)",
+   "company": "Databricks",
+   "location": "Bellevue, Washington; Mountain View, California; San Francisco, California; Vancouver, Canada",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002",
+   "posted": "2023-08-04",
+   "found": "2026-10-12",
    "phd": false
   },
   {
