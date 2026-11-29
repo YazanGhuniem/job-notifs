@@ -1,16 +1,7 @@
 {
- "updated": "2026-11-29 20:44 UTC",
- "count": 649,
+ "updated": "2026-11-29 22:47 UTC",
+ "count": 647,
  "jobs": [
-  {
-   "title": "Research Intern - Distributed AI systems for agentic workflows",
-   "company": "Microsoft",
-   "location": "Cambridge, UK",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557106762",
-   "posted": "2026-11-27",
-   "found": "2026-11-28",
-   "phd": false
-  },
   {
    "title": "Machine Learning Engineer Intern - PhD",
    "company": "TikTok",
@@ -201,15 +192,6 @@
    "phd": false
   },
   {
-   "title": "Software Engineer Intern - App Intelligence Experience",
-   "company": "Apple",
-   "location": "Cambridge, UK",
-   "url": "https://jobs.apple.com/en-us/details/200696199",
-   "posted": "2026-11-20",
-   "found": "2026-11-21",
-   "phd": false
-  },
-  {
    "title": "Front-End Engineer Internship \u2013 2027 (US)",
    "company": "Amazon",
    "location": "Seattle, Washington, USA",
@@ -232,15 +214,6 @@
    "company": "MongoDB",
    "location": "New York City",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8346138",
-   "posted": "2026-11-19",
-   "found": "2026-11-19",
-   "phd": false
-  },
-  {
-   "title": "Research Intern - Machine Learning for Biology and Healthcare",
-   "company": "Microsoft",
-   "location": "Cambridge, UK",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557075448",
    "posted": "2026-11-19",
    "found": "2026-11-19",
    "phd": false
@@ -543,24 +516,6 @@
    "phd": false
   },
   {
-   "title": "Research Scientist Intern - Audio",
-   "company": "Meta",
-   "location": "Cambridge, UK",
-   "url": "https://www.metacareers.com/jobs/1382697917119311",
-   "posted": "2026-11-12",
-   "found": "2026-11-12",
-   "phd": false
-  },
-  {
-   "title": "Camera Software Intern",
-   "company": "Apple",
-   "location": "Cambridge, UK",
-   "url": "https://jobs.apple.com/en-us/details/200694477",
-   "posted": "2026-11-12",
-   "found": "2026-11-12",
-   "phd": false
-  },
-  {
    "title": "Platform Campaign Project Intern",
    "company": "TikTok",
    "location": "Seattle, WA",
@@ -576,15 +531,6 @@
    "url": "https://lifeattiktok.com/search/7706693387932633397",
    "posted": "2026-11-11",
    "found": "2026-11-11",
-   "phd": false
-  },
-  {
-   "title": "AI Security Research Intern",
-   "company": "Microsoft",
-   "location": "Cambridge, UK",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557070382",
-   "posted": "2026-11-11",
-   "found": "2026-11-12",
    "phd": false
   },
   {
@@ -646,15 +592,6 @@
    "company": "Meta",
    "location": "Redmond, WA",
    "url": "https://www.metacareers.com/jobs/1560905132724186",
-   "posted": "2026-11-10",
-   "found": "2026-11-10",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern - Personal Agentic Search",
-   "company": "Apple",
-   "location": "Cambridge, UK",
-   "url": "https://jobs.apple.com/en-us/details/200694037",
    "posted": "2026-11-10",
    "found": "2026-11-10",
    "phd": false
@@ -1695,15 +1632,6 @@
    "phd": false
   },
   {
-   "title": "Research Scientist Intern - Audio - Machine Learning and Computer Vision",
-   "company": "Meta",
-   "location": "Cambridge, UK",
-   "url": "https://www.metacareers.com/jobs/2288012098648243",
-   "posted": "2026-10-21",
-   "found": "2026-10-21",
-   "phd": false
-  },
-  {
    "title": "Research Scientist Intern - Multimodal Learning for Robotics - PhD",
    "company": "Meta",
    "location": "Burlingame, CA",
@@ -1719,15 +1647,6 @@
    "url": "https://www.metacareers.com/jobs/1445807477756644",
    "posted": "2026-10-21",
    "found": "2026-10-22",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Research Intern - Speech-to-Speech Translation",
-   "company": "Apple",
-   "location": "Cambridge, UK",
-   "url": "https://jobs.apple.com/en-us/details/200690125",
-   "posted": "2026-10-21",
-   "found": "2026-10-21",
    "phd": false
   },
   {
@@ -1918,6 +1837,15 @@
    "posted": "2026-10-19",
    "found": "2026-10-22",
    "phd": true
+  },
+  {
+   "title": "Intern, Software Engineering",
+   "company": "Braze",
+   "location": "New York City",
+   "url": "https://job-boards.greenhouse.io/braze/jobs/8301086",
+   "posted": "2026-10-19",
+   "found": "2026-11-29",
+   "phd": false
   },
   {
    "title": "2027 Field Test Engineer Intern",
@@ -3659,8 +3587,8 @@
   {
    "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
    "company": "Lyft",
-   "location": "San Francisco, CA",
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
+   "location": "New York, NY",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
    "posted": "2026-09-11",
    "found": "2026-09-11",
    "phd": false
@@ -3668,8 +3596,8 @@
   {
    "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
    "company": "Lyft",
-   "location": "New York, NY",
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
+   "location": "San Francisco, CA",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
    "posted": "2026-09-11",
    "found": "2026-09-11",
    "phd": false
@@ -5202,6 +5130,60 @@
    "url": "https://lifeattiktok.com/search/7662343067223263541",
    "posted": "2026-07-15",
    "found": "2026-10-04",
+   "phd": false
+  },
+  {
+   "title": "Campus AI Research Engineer - Deep Learning (Intern)",
+   "company": "Jump Trading",
+   "location": "Chicago; New York",
+   "url": "https://www.jumptrading.com/hr/job?gh_jid=8052338",
+   "posted": "2026-07-08",
+   "found": "2026-11-29",
+   "phd": false
+  },
+  {
+   "title": "Campus AI Research Engineer (Intern)",
+   "company": "Jump Trading",
+   "location": "Chicago; New York",
+   "url": "https://www.jumptrading.com/hr/job?gh_jid=8052281",
+   "posted": "2026-07-08",
+   "found": "2026-11-29",
+   "phd": false
+  },
+  {
+   "title": "Campus AI Research Engineer \u2013 Research Automation (Intern)",
+   "company": "Jump Trading",
+   "location": "Chicago; New York",
+   "url": "https://www.jumptrading.com/hr/job?gh_jid=8052351",
+   "posted": "2026-07-08",
+   "found": "2026-11-29",
+   "phd": false
+  },
+  {
+   "title": "Campus Data Engineer (Intern)",
+   "company": "Jump Trading",
+   "location": "Chicago",
+   "url": "https://www.jumptrading.com/hr/job?gh_jid=8002998",
+   "posted": "2026-07-08",
+   "found": "2026-11-29",
+   "phd": false
+  },
+  {
+   "title": "Campus Systems Engineer (Intern)",
+   "company": "Jump Trading",
+   "location": "Chicago",
+   "url": "https://www.jumptrading.com/hr/job?gh_jid=8007788",
+   "posted": "2026-07-08",
+   "found": "2026-11-29",
+   "phd": false
+  },
+  {
+   "title": "Campus UI Software Engineer (Intern)",
+   "company": "Jump Trading",
+   "location": "Chicago",
+   "url": "https://www.jumptrading.com/hr/job?gh_jid=8003019",
+   "posted": "2026-07-08",
+   "found": "2026-11-29",
    "phd": false
   },
   {
