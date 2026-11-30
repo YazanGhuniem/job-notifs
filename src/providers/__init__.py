@@ -4,11 +4,13 @@ from . import (
     eightfold,
     google,
     greenhouse,
+    hackernews,
     lever,
     microsoft,
     simplify,
     smartrecruiters,
     workday,
+    yc,
 )
 
 REGISTRY = {
@@ -22,6 +24,8 @@ REGISTRY = {
     "microsoft": microsoft.fetch,
     "google": google.fetch,
     "simplify": simplify.fetch,
+    "hackernews": hackernews.fetch,
+    "yc": yc.fetch,
 }
 
 __all__ = ["REGISTRY"]

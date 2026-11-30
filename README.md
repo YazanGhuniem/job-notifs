@@ -6,8 +6,45 @@ Polls each company's job board directly through its applicant-tracking system's
 public JSON API — no scraping, nothing to break when someone restyles a careers
 page. Runs on GitHub Actions every 30 minutes, so it works with your laptop shut.
 
-Currently watching **59 boards plus a 25-company aggregator feed / ~20,000 live
-postings**, of which ~540 match (after capping TikTok).
+Currently watching **116 boards (incl. 54 NYC/California startups, YC's job
+board and HN "Who is hiring") plus a 25-company aggregator feed / ~25,000 live
+postings**, of which ~750 match (after capping TikTok).
+
+---
+
+## The application loop (v2)
+
+```
+new posting ──▶ fit score + ⭐ NYC/California badge ──▶ Telegram alert
+                                                       [📝 Tailor resume] [✖ Skip]
+   tap 📝 (or reply with a note, or paste any job link)
+        ──▶ tailored one-page PDF in Telegram within ~10-30 min
+                                                       [✅ Applied] [✖ Not applying]
+        ──▶ 🎤 Interview / 🎉 Offer / ❌ Rejected   ──▶ tracker on the site + weekly recap
+```
+
+- **Fit score (1-10)** with one strength and one gap on every alert. Jobs
+  below `fit.digest_below` (config/ai.yaml) skip the ping and arrive in one
+  **daily digest** instead, with tap-to-tailor buttons. So does overflow
+  beyond `max_alerts_per_run`.
+- **Priority areas** (`priority_areas` in config/filters.yaml): NYC and
+  California jobs get ⭐, are sent first and float to the top of the site.
+- **Resumes** are built only from `profile/experience.md`, your master
+  experience file. It's gitignored and reaches CI through the `PROFILE_MD`
+  secret (`tools/push_profile.sh`). The method is isolated in
+  `src/resume.py` (`tailor()` + `render()`), so it can be swapped.
+- **Bot commands:** `/status`, `/recap`, `/digest`, `/help`.
+- **Privacy:** the repo and site are public, so everything personal (fit
+  scores, statuses, resumes) is AES-encrypted with `SITE_PASSPHRASE`. The site
+  decrypts it in your browser after you click **Unlock**.
+- **Timing:** `check.yml` scrapes every 30 min. `respond.yml` runs every 10 min,
+  exits in seconds unless you've tapped or sent something, and otherwise
+  handles it, including building resumes.
+
+Secrets: `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` (required);
+`ANTHROPIC_API_KEY` (fit + resumes), `PROFILE_MD`, `SITE_PASSPHRASE` (optional,
+and each feature switches off cleanly without its secret). Locally, `.env` is
+read automatically, and with no API key the `claude` CLI is used instead.
 
 ---
 
@@ -72,8 +109,12 @@ python -m src.main --dry-run --show-rejected   # see near-misses and why they fa
 python -m src.main --company anthropic    # test one board
 python -m src.main --test-notify          # check Telegram wiring
 python -m src.main --bootstrap            # re-baseline without alerting
+python -m src.main --dry-run --score      # + AI fit scores
+python -m src.main --tailor <job-url>     # one tailored resume into out/
+python -m src.main --respond              # only handle Telegram / resumes
+tools/push_profile.sh                     # upload profile/experience.md to CI
 
-python -m tests.test_filters              # filter regression tests
+pytest tests/                             # all tests
 python tools/discover.py "Company Name"   # find a company's ATS
 ```
 

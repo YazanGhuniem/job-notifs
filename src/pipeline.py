@@ -1,0 +1,493 @@
+"""The application loop on top of the scraper.
+
+  alert ──tap 📝──▶ approved ──(next run)──▶ resume PDF in Telegram (ready)
+    │                                              │
+    └─tap ✖─▶ skipped               ✅ Applied ◀───┘──▶ ✖ Not applying (passed)
+                                         │
+                              🎤 Interview / ❌ Rejected / 🎉 Offer
+
+Everything here talks to Telegram through notify.Telegram and keeps its state
+in vault.PrivateStore (encrypted). Each step is best-effort: a failure is
+reported to you in Telegram and never takes down the scraping run.
+"""
+
+from __future__ import annotations
+
+import hashlib
+import html
+import json
+import re
+import time
+from datetime import datetime, timezone
+from pathlib import Path
+
+from . import resume as resume_mod
+from .describe import get_description
+from .fit import score_job
+from .vault import ACTIVE, PrivateStore, encrypt, job_info
+
+SITE_URL = "https://yazanghuniem.github.io/job-notifs/"
+
+STATUS_LABEL = {
+    "new": "New", "skipped": "Skipped", "approved": "Resume queued",
+    "ready": "Resume ready", "applied": "Applied", "interview": "Interviewing",
+    "offer": "Offer", "rejected": "Rejected", "passed": "Not applying",
+}
+# Callback code -> new status. Codes are 1 char to stay well under
+# Telegram's 64-byte callback_data limit.
+CODES = {"t": "approved", "s": "skipped", "n": "new", "a": "applied",
+         "x": "passed", "y": "ready", "i": "interview", "o": "offer",
+         "r": "rejected"}
+
+HELP = (
+    "🤖 <b>What I understand</b>\n"
+    "• Tap <b>📝 Tailor resume</b> on an alert. The PDF arrives within ~30 min.\n"
+    "• <b>Reply</b> to an alert with a note (\"lean on the ML work\"). That "
+    "approves it and passes the note to the resume. Reply to a resume to "
+    "rebuild it with changes.\n"
+    "• <b>Paste any job link</b> and I'll tailor a resume for it.\n"
+    "• /status: your pipeline · /recap: weekly summary now · "
+    "/digest: send the low-fit digest now\n"
+    f"• Everything is on the site: {SITE_URL}"
+)
+
+
+def _esc(s) -> str:
+    return html.escape(str(s or ""), quote=False)
+
+
+def _now() -> datetime:
+    return datetime.now(timezone.utc)
+
+
+def _today() -> str:
+    return _now().strftime("%Y-%m-%d")
+
+
+# ---------------------------------------------------------------------------
+# Buttons
+# ---------------------------------------------------------------------------
+def alert_buttons(uid: str, status: str) -> list:
+    if status in ("new", ""):
+        return [[("📝 Tailor resume", f"t:{uid}"), ("✖ Skip", f"s:{uid}")]]
+    if status == "skipped":
+        return [[("✖ Skipped · ↩ Undo", f"n:{uid}")]]
+    if status == "approved":
+        return [[("⏳ Resume queued", "noop"), ("↩ Cancel", f"n:{uid}")]]
+    return [[(f"📄 {STATUS_LABEL.get(status, status)}", "noop")]]
+
+
+def resume_buttons(uid: str, status: str) -> list:
+    if status == "ready":
+        return [[("✅ Applied", f"a:{uid}"), ("✖ Not applying", f"x:{uid}")]]
+    if status == "applied":
+        return [[("🎤 Interview", f"i:{uid}"), ("❌ Rejected", f"r:{uid}")]]
+    if status == "interview":
+        return [[("🎉 Offer", f"o:{uid}"), ("❌ Rejected", f"r:{uid}")]]
+    if status == "passed":
+        return [[("✖ Not applying · ↩ Undo", f"y:{uid}")]]
+    if status == "rejected":
+        return [[("❌ Rejected · ↩ Undo", f"a:{uid}")]]
+    if status == "offer":
+        return [[("🎉 Offer!", "noop")]]
+    return []
+
+
+def refresh_buttons(tg, rec: dict, uid: str) -> None:
+    st = rec.get("status", "new")
+    if rec.get("alert_msg"):
+        tg.edit_buttons(rec["alert_msg"], alert_buttons(uid, st))
+    if rec.get("resume_msg"):
+        tg.edit_buttons(rec["resume_msg"], resume_buttons(uid, st))
+
+
+# ---------------------------------------------------------------------------
+# Alerts
+# ---------------------------------------------------------------------------
+def format_alert(job, is_phd: bool, fit: dict | None, priority: str | None) -> str:
+    tags = ""
+    if priority:
+        tags += f"  ⭐ {_esc(priority)}"
+    if is_phd:
+        tags += "  <b>[PhD]</b>"
+    lines = [f"🚨 <b>{_esc(job.company)}</b>{tags}", f"<b>{_esc(job.title)}</b>"]
+    if job.location:
+        loc = job.location if len(job.location) <= 90 else job.location[:87] + "…"
+        lines.append(f"📍 {_esc(loc)}")
+    if job.department:
+        lines.append(f"🏷 {_esc(job.department[:80])}")
+    if fit:
+        lines.append(f"🎯 <b>Fit {fit['s']}/10</b> · {_esc(fit.get('st'))}")
+        gap = (fit.get("g") or "").strip()
+        if gap and not gap.lower().startswith("none"):
+            lines.append(f"⚠️ {_esc(gap)}")
+        if not fit.get("d"):
+            lines.append("<i>(scored from the title only)</i>")
+    lines.append(f'\n<a href="{_esc(job.url)}">Open posting →</a>')
+    return "\n".join(lines)
+
+
+def score_new(new: list, store: PrivateStore, llm, profile: str, session,
+              cfg: dict) -> int:
+    """Fit-score new jobs that aren't scored yet. Returns how many scored."""
+    fcfg = cfg.get("fit") or {}
+    if not (fcfg.get("enabled", True) and llm.available and profile):
+        return 0
+    budget, done = int(fcfg.get("max_per_run", 40)), 0
+    for job, _v, _prio in new:
+        if done >= budget:
+            break
+        if job.uid in store.fit:
+            continue
+        desc = get_description(session, job)
+        res = score_job(llm, profile, job, desc, model=fcfg.get("model"),
+                        effort=fcfg.get("effort", "low"))
+        if res:
+            store.fit[job.uid] = {"s": res["score"], "st": res["strength"],
+                                  "g": res["gap"], "d": res["had_description"],
+                                  "at": _now().isoformat(timespec="seconds")}
+            done += 1
+        elif llm.backend == "none":
+            break
+    return done
+
+
+def send_alerts(tg, new: list, store: PrivateStore, max_alerts: int,
+                digest_below: int) -> tuple[int, int]:
+    """Send new jobs: strong/unscored ones as instant alerts with buttons,
+    low-fit and overflow ones into the daily digest queue.
+
+    new: [(Job, Verdict, priority_label)], already sorted best-first.
+    Returns (alerts_sent, queued_for_digest).
+    """
+    sent = queued = 0
+    for job, verdict, prio in new:
+        store.remember(job.uid, job_info(job, prio))
+        fit = store.fit.get(job.uid)
+        low = bool(fit and digest_below and fit["s"] < digest_below)
+        if low or sent >= max_alerts:
+            if job.uid not in store.data["digest_queue"]:
+                store.data["digest_queue"].append(job.uid)
+            queued += 1
+            continue
+        mid = tg.send(format_alert(job, verdict.is_phd, fit, prio),
+                      buttons=alert_buttons(job.uid, "new"))
+        if mid:
+            sent += 1
+            store.link_message(mid, job.uid)
+            store.recent[job.uid]["alert_msg"] = mid
+        time.sleep(0.6)  # stay under Telegram's ~20 msg/min per-chat cap
+    return sent, queued
+
+
+def send_digest_queue(tg, store: PrivateStore, force: bool = False,
+                      hour_utc: int = 13) -> int:
+    """Once a day, the lower-fit and overflow jobs, with tap-to-tailor."""
+    q = [u for u in store.data["digest_queue"] if store.lookup(u)]
+    due = force or (_now().hour >= hour_utc
+                    and store.data["last_digest"] != _today())
+    if not q or not due:
+        if due and not q:
+            store.data["last_digest"] = _today()
+        return 0
+
+    def sort_key(u):
+        f = store.fit.get(u, {})
+        r = store.lookup(u) or {}
+        return (0 if r.get("priority") else 1, -(f.get("s") or 0))
+    q.sort(key=sort_key)
+
+    msgs = 0
+    for start in range(0, len(q), 10):
+        chunk = q[start:start + 10]
+        head = (f"🗞 <b>Daily digest</b>: {len(q)} lower-priority matches\n"
+                if start == 0 else "")
+        lines, btns = [head], []
+        for n, uid in enumerate(chunk, start + 1):
+            r = store.lookup(uid) or {}
+            f = store.fit.get(uid)
+            score = f"{f['s']}/10 · " if f else ""
+            star = "⭐ " if r.get("priority") else ""
+            lines.append(f'{n}. {star}{score}<b>{_esc(r.get("company"))}</b>: '
+                         f'<a href="{_esc(r.get("url"))}">{_esc((r.get("title") or "")[:70])}</a>')
+            btns.append((f"📝 {n}", f"t:{uid}"))
+        rows = [btns[i:i + 5] for i in range(0, len(btns), 5)]
+        if tg.send("\n".join(lines) + "\n\n<i>Tap a number to tailor a resume.</i>",
+                   buttons=rows):
+            msgs += 1
+        time.sleep(0.6)
+    store.data["digest_queue"] = []
+    store.data["last_digest"] = _today()
+    return msgs
+
+
+# ---------------------------------------------------------------------------
+# Incoming: button taps, replies, links, commands
+# ---------------------------------------------------------------------------
+URL_RE = re.compile(r"https?://\S+")
+
+
+def _approve(tg, store: PrivateStore, uid: str, info: dict | None,
+             note: str = "", redo: bool = False) -> str:
+    if info is None:
+        return "I can't find that job any more."
+    rec = store.track(uid, info)
+    if note:
+        rec["note"] = note[:500]
+    if rec.get("status") in ("ready", "applied", "interview", "offer") and not redo:
+        return "A resume was already sent for this one."
+    rec.pop("attempts", None)
+    if not rec.get("alert_msg") and info.get("alert_msg"):
+        rec["alert_msg"] = info["alert_msg"]
+    store.set_status(uid, "approved")
+    refresh_buttons(tg, rec, uid)
+    return "📝 Queued. Your resume arrives within ~30 min."
+
+
+def handle_callback(tg, store: PrivateStore, cq: dict, by_uid: dict) -> None:
+    data = cq.get("data") or ""
+    if data == "noop" or ":" not in data:
+        tg.answer_callback(cq["id"])
+        return
+    code, uid = data.split(":", 1)
+    status = CODES.get(code)
+    info = store.lookup(uid) or (
+        job_info(*by_uid[uid]) if uid in by_uid else None)
+    msg_id = (cq.get("message") or {}).get("message_id")
+    # Digest messages hold many jobs; only a job's own alert gets its buttons
+    # rewritten.
+    own_alert = msg_id if store.uid_for_message(msg_id) == uid else None
+    if status == "approved":
+        if info is not None and own_alert and not info.get("alert_msg"):
+            info = dict(info, alert_msg=own_alert)
+        tg.answer_callback(cq["id"], _approve(tg, store, uid, info))
+        return
+    if info is None:
+        tg.answer_callback(cq["id"], "I can't find that job any more.")
+        return
+    rec = store.track(uid, info)
+    if own_alert and not rec.get("alert_msg") and own_alert != rec.get("resume_msg"):
+        rec["alert_msg"] = own_alert
+    store.set_status(uid, status)
+    refresh_buttons(tg, rec, uid)
+    tg.answer_callback(cq["id"], f"Marked: {STATUS_LABEL.get(status, status)}")
+
+
+def _link_job(url: str) -> tuple[str, dict]:
+    uid = hashlib.sha1(url.encode()).hexdigest()[:16]
+    return uid, {"company": "", "title": "", "url": url, "location": "",
+                 "ats": "link", "board": "", "job_id": url, "priority": "",
+                 "at": _now().isoformat(timespec="seconds")}
+
+
+def handle_message(tg, store: PrivateStore, msg: dict, ai_cfg: dict) -> None:
+    text = (msg.get("text") or "").strip()
+    if not text:
+        return
+    cmd = text.split()[0].lower().split("@")[0]
+    if cmd in ("/start", "/help"):
+        tg.send(HELP)
+        return
+    if cmd == "/status":
+        tg.send(status_text(store))
+        return
+    if cmd == "/recap":
+        tg.send(recap_text(store))
+        return
+    if cmd == "/digest":
+        if not send_digest_queue(tg, store, force=True):
+            tg.send("Digest queue is empty.")
+        return
+
+    reply_to = (msg.get("reply_to_message") or {}).get("message_id")
+    uid = store.uid_for_message(reply_to) if reply_to else None
+    if uid:
+        rec = store.jobs.get(uid) or {}
+        redo = reply_to == rec.get("resume_msg")
+        out = _approve(tg, store, uid, store.lookup(uid), note=text, redo=redo)
+        if redo:
+            out = "🔁 Rebuilding the resume with your note (~30 min)."
+        tg.send(f"{out}\n<i>Note: {_esc(text[:200])}</i>",
+                reply_to=msg.get("message_id"))
+        return
+
+    m = URL_RE.search(text)
+    if m:
+        url = m.group(0).rstrip(").,>")
+        uid, info = _link_job(url)
+        note = (text[:m.start()] + text[m.end():]).strip()
+        out = _approve(tg, store, uid, info, note=note)
+        tg.send(out, reply_to=msg.get("message_id"))
+        return
+
+    tg.send(HELP)
+
+
+def process_updates(tg, store: PrivateStore, by_uid: dict, ai_cfg: dict) -> int:
+    """Read everything you tapped/sent since the last run. Returns count."""
+    offset = int(store.data.get("tg_offset") or 0)
+    updates = tg.get_updates(offset)
+    for u in updates:
+        store.data["tg_offset"] = u["update_id"] + 1
+        try:
+            if "callback_query" in u:
+                cq = u["callback_query"]
+                chat = ((cq.get("message") or {}).get("chat") or {}).get("id")
+                if str(chat) == str(tg.chat_id):
+                    handle_callback(tg, store, cq, by_uid)
+            elif "message" in u:
+                msg = u["message"]
+                if str((msg.get("chat") or {}).get("id")) == str(tg.chat_id):
+                    handle_message(tg, store, msg, ai_cfg)
+        except Exception as e:  # noqa: BLE001 - one bad update mustn't block the rest
+            print(f"  ! update {u.get('update_id')}: {type(e).__name__}: {e}")
+    if updates:
+        # Acknowledge, so Telegram drops them even if this run dies later.
+        tg.get_updates(store.data["tg_offset"])
+    return len(updates)
+
+
+# ---------------------------------------------------------------------------
+# Resumes
+# ---------------------------------------------------------------------------
+def build_resumes(tg, store: PrivateStore, llm, profile: str, session,
+                  ai_cfg: dict, by_uid: dict, docs: Path, out_dir: Path | None) -> int:
+    rcfg = ai_cfg.get("resume") or {}
+    pending = [u for u, r in store.jobs.items() if r.get("status") == "approved"]
+    if not pending:
+        return 0
+    if not (rcfg.get("enabled", True) and llm.available and profile):
+        if not store.data["warned"].get("resume_unavailable"):
+            why = "no AI credentials" if not llm.available else "no profile"
+            tg.send(f"⚠️ {len(pending)} resume(s) queued, but resume generation "
+                    f"is off ({why}). Add the ANTHROPIC_API_KEY / PROFILE_MD "
+                    "secrets on GitHub. They'll build on the next run after that.")
+            store.data["warned"]["resume_unavailable"] = _today()
+        return 0
+    store.data["warned"].pop("resume_unavailable", None)
+
+    built = 0
+    for uid in pending[: int(rcfg.get("max_per_run", 4))]:
+        rec = store.jobs[uid]
+        src = by_uid[uid][0] if uid in by_uid else rec
+        desc = get_description(session, src)
+        if not desc and rec.get("ats") == "link":
+            tg.send(f"⚠️ I couldn't read that page: {_esc(rec.get('url'))}\n"
+                    "Paste the job description as a message instead.")
+            store.set_status(uid, "new")
+            continue
+        data = resume_mod.tailor(
+            llm, profile, company=rec.get("company"), title=rec.get("title"),
+            description=desc, note=rec.get("note", ""),
+            model=rcfg.get("model"), effort=rcfg.get("effort", "high"))
+        if not data:
+            rec["attempts"] = rec.get("attempts", 0) + 1
+            if rec["attempts"] >= 3:
+                store.set_status(uid, "new")
+                tg.send(f"⚠️ Resume for <b>{_esc(rec.get('company'))}</b> failed "
+                        f"3 times ({_esc(llm.error)}). Tap 📝 again to retry.")
+                refresh_buttons(tg, rec, uid)
+            continue
+        try:
+            pdf, pages = resume_mod.render(data)
+        except Exception as e:  # noqa: BLE001
+            tg.send(f"⚠️ Couldn't render the PDF for {_esc(rec.get('company'))}: "
+                    f"{_esc(e)}")
+            continue
+
+        rec["company"] = rec.get("company") or data.get("company", "")
+        rec["title"] = rec.get("title") or data.get("job_title", "")
+        fname = resume_mod.filename(data, rec["company"])
+        caption = (f"📄 <b>{_esc(rec['company'])}</b>: {_esc(rec['title'])}\n"
+                   f'<a href="{_esc(rec.get("url"))}">Open posting →</a>\n\n'
+                   f"<i>{_esc((data.get('notes') or '')[:600])}</i>")
+        if pages > 1:
+            caption += f"\n⚠️ Runs to {pages} pages. Trim before sending."
+        store.set_status(uid, "ready")
+        mid = tg.send_document(pdf, fname, caption,
+                               buttons=resume_buttons(uid, "ready"),
+                               reply_to=rec.get("alert_msg"))
+        rec["resume_msg"] = mid
+        rec["resume_file"] = f"r/{uid}.json"
+        rec["resume_name"] = fname
+        rec["resume_at"] = _now().isoformat(timespec="seconds")
+        store.link_message(mid, uid)
+        refresh_buttons(tg, rec, uid)
+        if store.persistent:
+            (docs / "r").mkdir(parents=True, exist_ok=True)
+            (docs / "r" / f"{uid}.json").write_text(
+                json.dumps(encrypt(pdf, store.passphrase)))
+        if out_dir:
+            out_dir.mkdir(parents=True, exist_ok=True)
+            (out_dir / fname).write_bytes(pdf)
+        built += 1
+    return built
+
+
+# ---------------------------------------------------------------------------
+# Status / recap
+# ---------------------------------------------------------------------------
+def _since(rec: dict, status: str, days: int) -> bool:
+    cutoff = (_now().timestamp() - days * 86400)
+    for ts, st in rec.get("history") or []:
+        if st == status:
+            try:
+                if datetime.fromisoformat(ts).timestamp() >= cutoff:
+                    return True
+            except ValueError:
+                pass
+    return False
+
+
+def status_text(store: PrivateStore) -> str:
+    counts: dict[str, int] = {}
+    for r in store.jobs.values():
+        counts[r.get("status")] = counts.get(r.get("status"), 0) + 1
+    order = ["approved", "ready", "applied", "interview", "offer", "rejected",
+             "passed", "skipped"]
+    parts = [f"{STATUS_LABEL[s]}: <b>{counts[s]}</b>" for s in order if counts.get(s)]
+    lines = ["📊 <b>Your pipeline</b>", " · ".join(parts) or "Nothing tracked yet."]
+    active = [r for r in store.jobs.values() if r.get("status") in ACTIVE]
+    for r in sorted(active, key=lambda r: r.get("status")):
+        lines.append(f"• {STATUS_LABEL[r['status']]}: <b>{_esc(r['company'])}</b>, "
+                     f'<a href="{_esc(r["url"])}">{_esc(r["title"][:60])}</a>')
+    lines.append(f"\n{SITE_URL}")
+    return "\n".join(lines[:40])
+
+
+def recap_text(store: PrivateStore) -> str:
+    jobs = store.jobs.values()
+    applied = [r for r in jobs if _since(r, "applied", 7)]
+    interviews = [r for r in jobs if _since(r, "interview", 7)]
+    offers = [r for r in jobs if _since(r, "offer", 7)]
+    stale = [r for r in jobs if r.get("status") == "ready"
+             and not _since(r, "ready", 2)]
+    waiting = [r for r in jobs if r.get("status") == "applied"]
+    fits = [f for f in store.fit.values()
+            if (_now().timestamp() - datetime.fromisoformat(f["at"]).timestamp())
+            < 7 * 86400]
+    lines = [
+        "📅 <b>Weekly recap</b>",
+        f"New matches scored: <b>{len(fits)}</b>"
+        + (f" (avg fit {sum(f['s'] for f in fits) / len(fits):.1f})" if fits else ""),
+        f"Applied this week: <b>{len(applied)}</b> · Interviews: "
+        f"<b>{len(interviews)}</b> · Offers: <b>{len(offers)}</b>",
+        f"Waiting to hear back: <b>{len(waiting)}</b>",
+    ]
+    if stale:
+        lines.append("\n⏰ <b>Resume ready but not applied:</b>")
+        lines += [f'• <a href="{_esc(r["url"])}">{_esc(r["company"])}: '
+                  f'{_esc(r["title"][:60])}</a>' for r in stale[:10]]
+    lines.append(f"\n{SITE_URL}")
+    return "\n".join(lines)
+
+
+def maybe_recap(tg, store: PrivateStore, cfg: dict) -> bool:
+    rc = cfg.get("recap") or {}
+    now = _now()
+    if (now.weekday() == int(rc.get("weekday", 6))
+            and now.hour >= int(rc.get("hour_utc", 14))
+            and store.data["last_recap"] != _today()):
+        store.data["last_recap"] = _today()
+        return bool(tg.send(recap_text(store)))
+    return False

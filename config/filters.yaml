@@ -274,3 +274,11 @@ max_alerts_per_run: 15
 # against the company as the provider reports it.
 company_caps:
   TikTok: 30      # was 186 of ~650 matches, Nov 2026
+
+# Priority locations. Matching postings get a ⭐ badge, are sent before
+# everything else, and float to the top of the website. Nothing is dropped —
+# a great role in Seattle still comes through. Area names use the same metro
+# table as location.areas (METRO_ALIASES in src/filters.py).
+priority_areas:
+  NYC: [new york]
+  California: [california]

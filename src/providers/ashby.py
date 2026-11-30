@@ -35,6 +35,7 @@ def fetch(session, company: str, cfg: dict) -> list[Job]:
                 location=" | ".join(dict.fromkeys(p for p in locs if p)),
                 department=j.get("department") or j.get("team") or "",
                 posted_at=j.get("publishedAt", ""),
+                description=j.get("descriptionPlain") or "",
             )
         )
     return jobs

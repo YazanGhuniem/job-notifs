@@ -17,9 +17,10 @@ permissions:
 jobs:
   check:
     runs-on: ubuntu-latest
-    # Normal runs take a few minutes (Workday is paced). Without a cap a hung
-    # request would hold the concurrency group and block every later run.
-    timeout-minutes: 20
+    # Normal runs take a few minutes (more when AI scores jobs or builds
+    # resumes). Without a cap a hung request would hold the concurrency group
+    # and block every later run.
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
 
@@ -34,13 +35,17 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          # Optional — each feature switches off cleanly without its secret.
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # fit + resumes
+          PROFILE_MD: ${{ secrets.PROFILE_MD }}                 # experience file
+          SITE_PASSPHRASE: ${{ secrets.SITE_PASSPHRASE }}       # tracker encryption
         run: python -m src.main
 
       - name: Commit updated state and published page
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state/seen.json docs/
+          git add state/ docs/
           # No-op cleanly when nothing changed. [skip ci] stops this commit
           # from triggering other workflows; the commit itself is also what
           # keeps GitHub from disabling the cron after 60 days of inactivity.

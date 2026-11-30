@@ -1,0 +1,67 @@
+name: respond
+
+# Answers you between scrapes: button taps, replies, pasted links and resume
+# builds. Shares the scraper's concurrency group so the two never race on the
+# state files.
+#
+# Most runs find nothing to do. The first step asks Telegram whether anything
+# is waiting and stops right there if not, so an idle run takes seconds and
+# barely holds the group.
+on:
+  schedule:
+    # Offset from the scraper (:00/:30) so they rarely collide.
+    - cron: '5-59/10 * * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: check-internships
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  respond:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Anything waiting in Telegram?
+        id: peek
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: |
+          n=$(curl -s "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/getUpdates?limit=1&timeout=0" \
+              | python3 -c "import sys,json; print(len(json.load(sys.stdin).get('result', [])))" 2>/dev/null || echo 0)
+          echo "pending=$n" >> "$GITHUB_OUTPUT"
+          echo "pending updates: $n"
+
+      - uses: actions/checkout@v4
+        if: steps.peek.outputs.pending != '0'
+
+      - uses: actions/setup-python@v5
+        if: steps.peek.outputs.pending != '0'
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - if: steps.peek.outputs.pending != '0'
+        run: pip install -r requirements.txt
+
+      - name: Handle taps, replies and resumes
+        if: steps.peek.outputs.pending != '0'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          PROFILE_MD: ${{ secrets.PROFILE_MD }}
+          SITE_PASSPHRASE: ${{ secrets.SITE_PASSPHRASE }}
+        run: python -m src.main --respond
+
+      - name: Commit updated state
+        if: steps.peek.outputs.pending != '0'
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/ docs/
+          git diff --staged --quiet || git commit -m "respond: $(date -u +%FT%TZ) [skip ci]"
+          git push

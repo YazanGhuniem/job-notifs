@@ -7,7 +7,7 @@
 # To pause one:       add `enabled: false`
 #
 # ats types: greenhouse | ashby | lever | workday | smartrecruiters
-#            | amazon | eightfold | microsoft
+#            | amazon | eightfold | microsoft | simplify | hackernews | yc
 
 companies:
 
@@ -220,6 +220,227 @@ companies:
     tenant: pg
     site: '1000'
 
+  # ---------------------------------------- NYC / California startups (Nov 2026)
+  # Found with tools/discover.py to widen coverage where you want to be.
+  # NYC
+  clay:
+    name: Clay
+    ats: ashby
+    token: claylabs
+  modal:
+    name: Modal
+    ats: ashby
+    token: modal
+  hex:
+    name: Hex
+    ats: ashby
+    token: hex
+  vanta:
+    name: Vanta
+    ats: ashby
+    token: Vanta
+  harvey:
+    name: Harvey
+    ats: ashby
+    token: harvey
+  abnormal:
+    name: Abnormal Security
+    ats: greenhouse
+    token: abnormalsecurity
+  zocdoc:
+    name: Zocdoc
+    ats: greenhouse
+    token: Zocdoc
+  paxos:
+    name: Paxos
+    ats: ashby
+    token: paxos
+  pinecone:
+    name: Pinecone
+    ats: ashby
+    token: pinecone
+  cockroach:
+    name: Cockroach Labs
+    ats: greenhouse
+    token: cockroachlabs
+  sigma:
+    name: Sigma Computing
+    ats: greenhouse
+    token: sigmacomputing
+  coreweave:
+    name: CoreWeave
+    ats: greenhouse
+    token: coreweave
+  headway:
+    name: Headway
+    ats: ashby
+    token: Headway
+  writer:
+    name: Writer
+    ats: ashby
+    token: writer
+  abridge:
+    name: Abridge
+    ats: ashby
+    token: abridge
+  ironclad:
+    name: Ironclad
+    ats: ashby
+    token: ironcladhq
+  # California
+  mercury:
+    name: Mercury
+    ats: greenhouse
+    token: mercury
+  sierra:
+    name: Sierra
+    ats: ashby
+    token: sierra
+  samsara:
+    name: Samsara
+    ats: greenhouse
+    token: samsara
+  verkada:
+    name: Verkada
+    ats: greenhouse
+    token: verkada
+  airtable:
+    name: Airtable
+    ats: greenhouse
+    token: Airtable
+  benchling:
+    name: Benchling
+    ats: ashby
+    token: Benchling
+  faire:
+    name: Faire
+    ats: greenhouse
+    token: faire
+  gusto:
+    name: Gusto
+    ats: greenhouse
+    token: Gusto
+  flexport:
+    name: Flexport
+    ats: greenhouse
+    token: Flexport
+  zoox:
+    name: Zoox
+    ats: lever
+    token: zoox
+  nuro:
+    name: Nuro
+    ats: greenhouse
+    token: nuro
+  cognition:
+    name: Cognition
+    ats: ashby
+    token: Cognition
+  replit:
+    name: Replit
+    ats: ashby
+    token: replit
+  watershed:
+    name: Watershed
+    ats: ashby
+    token: watershed
+  sentry:
+    name: Sentry
+    ats: ashby
+    token: sentry
+  launchdarkly:
+    name: LaunchDarkly
+    ats: greenhouse
+    token: launchdarkly
+  persona:
+    name: Persona
+    ats: ashby
+    token: persona
+  fivetran:
+    name: Fivetran
+    ats: greenhouse
+    token: fivetran
+  anyscale:
+    name: Anyscale
+    ats: ashby
+    token: anyscale
+  together:
+    name: Together AI
+    ats: greenhouse
+    token: togetherai
+  fireworks:
+    name: Fireworks AI
+    ats: ashby
+    token: fireworks
+  baseten:
+    name: Baseten
+    ats: ashby
+    token: baseten
+  decagon:
+    name: Decagon
+    ats: ashby
+    token: decagon
+  skydio:
+    name: Skydio
+    ats: ashby
+    token: Skydio
+  riot:
+    name: Riot Games
+    ats: greenhouse
+    token: riotgames
+  webflow:
+    name: Webflow
+    ats: ashby
+    token: webflow
+  temporal:
+    name: Temporal
+    ats: ashby
+    token: temporal
+  posthog:
+    name: PostHog
+    ats: ashby
+    token: posthog
+  mixpanel:
+    name: Mixpanel
+    ats: greenhouse
+    token: Mixpanel
+  amplitude:
+    name: Amplitude
+    ats: ashby
+    token: amplitude
+  patreon:
+    name: Patreon
+    ats: ashby
+    token: patreon
+  wealthfront:
+    name: Wealthfront
+    ats: lever
+    token: wealthfront
+  snorkel:
+    name: Snorkel AI
+    ats: greenhouse
+    token: snorkelai
+  hightouch:
+    name: Hightouch
+    ats: ashby
+    token: hightouch-inc
+  suno:
+    name: Suno
+    ats: ashby
+    token: Suno
+  elevenlabs:
+    name: ElevenLabs
+    ats: ashby
+    token: elevenlabs
+  lambda:
+    name: Lambda
+    ats: ashby
+    token: Lambda
+  gem:
+    name: Gem
+    ats: lever
+    token: gemcareers
+
 # ---------------------------------------------------------------------------
 # NOT INCLUDED — no public JSON board found. These run custom or locked-down
 # career sites (Taleo/iCIMS/heavy JS). Adding one means writing a scraper for
@@ -232,3 +453,16 @@ companies:
 # search/filter form — you can only pull all 6000 reqs, which is too heavy to
 # poll every 30 minutes.
 # ---------------------------------------------------------------------------
+
+  # ------------------------------------------------ startup boards (Nov 2026)
+  # Startup-heavy sources, weighted toward NYC and California. startup.jobs
+  # and Wellfound were evaluated and left out: both sit behind bot
+  # protection that returns 403 to any script, GitHub's runners included.
+  hn_whos_hiring:
+    name: HN Who's Hiring
+    ats: hackernews       # monthly "Ask HN: Who is hiring?" thread
+    months: 2
+
+  yc_jobs:
+    name: YC Jobs
+    ats: yc               # ycombinator.com/jobs — internships + SF/NYC/LA eng
