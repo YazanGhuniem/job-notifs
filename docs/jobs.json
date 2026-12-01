@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-01 00:37 UTC",
- "count": 536,
+ "updated": "2026-12-01 16:47 UTC",
+ "count": 533,
  "jobs": [
+  {
+   "title": "AI Agent Research Engineer Project Intern - TikTok Generalized Arch",
+   "company": "TikTok",
+   "location": "San Jose, CA",
+   "url": "https://lifeattiktok.com/search/7712474541516687621",
+   "posted": "2026-12-01",
+   "found": "2026-12-01",
+   "phd": false
+  },
+  {
+   "title": "AI Agent Research Engineer Intern",
+   "company": "TikTok",
+   "location": "San Jose, CA",
+   "url": "https://lifeattiktok.com/search/7712474642816764213",
+   "posted": "2026-12-01",
+   "found": "2026-12-01",
+   "phd": false
+  },
+  {
+   "title": "Software Engineering Intern, iOS (Summer 2027)",
+   "company": "Robinhood",
+   "location": "Menlo Park, CA",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735",
+   "posted": "2026-12-01",
+   "found": "2026-12-01",
+   "phd": false
+  },
+  {
+   "title": "UX Engineer Intern",
+   "company": "Microsoft",
+   "location": "Redmond, WA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557078228",
+   "posted": "2026-12-01",
+   "found": "2026-12-01",
+   "phd": false
+  },
+  {
+   "title": "Research Scientist Intern - Multimodal Agentic Post-Training",
+   "company": "Meta",
+   "location": "Menlo Park, CA | NYC",
+   "url": "https://www.metacareers.com/jobs/4748097332169551",
+   "posted": "2026-12-01",
+   "found": "2026-12-01",
+   "phd": false
+  },
   {
    "title": "2027 Summer Intern, PhD, Generative Sensor Simulation",
    "company": "Waymo",
@@ -19,6 +64,15 @@
    "posted": "2026-11-30",
    "found": "2026-12-01",
    "phd": true
+  },
+  {
+   "title": "Hardware Applications Engineer Intern - Physical AI",
+   "company": "NVIDIA",
+   "location": "Santa Clara, CA",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120",
+   "posted": "2026-11-30",
+   "found": "2026-12-01",
+   "phd": false
   },
   {
    "title": "Research Scientist Intern - AI Core Machine Learning",
@@ -61,24 +115,6 @@
    "company": "Microsoft",
    "location": "Redmond, WA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557097217",
-   "posted": "2026-11-26",
-   "found": "2026-11-26",
-   "phd": false
-  },
-  {
-   "title": "Student Researcher, PhD, Fall 2026",
-   "company": "Google",
-   "location": "Mountain View, CA, USA | Ann Arbor, MI, USA",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/83535564552184518-student-researcher-phd-fall-2026",
-   "posted": "2026-11-26",
-   "found": "2026-11-26",
-   "phd": true
-  },
-  {
-   "title": "Student Researcher, BS/MS, Fall 2026",
-   "company": "Google",
-   "location": "Mountain View, CA, USA | Ann Arbor, MI, USA",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/132362676918461126-student-researcher-bsms-fall-2026",
    "posted": "2026-11-26",
    "found": "2026-11-26",
    "phd": false
@@ -588,15 +624,6 @@
    "phd": false
   },
   {
-   "title": "Platform Campaign Project Intern",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7706422460086159669",
-   "posted": "2026-11-11",
-   "found": "2026-11-11",
-   "phd": false
-  },
-  {
    "title": "Machine Learning Engineer Intern",
    "company": "TikTok",
    "location": "San Jose, CA",
@@ -1029,15 +1056,6 @@
    "phd": false
   },
   {
-   "title": "Research Scientist Intern - Foundation Model Optimization - PhD",
-   "company": "Meta",
-   "location": "Bellevue, WA",
-   "url": "https://www.metacareers.com/jobs/2111078129773109",
-   "posted": "2026-11-05",
-   "found": "2026-11-05",
-   "phd": true
-  },
-  {
    "title": "Talent Analytics & Assessment Science Intern",
    "company": "Procter & Gamble",
    "location": "Cincinnati, OH",
@@ -1089,15 +1107,6 @@
    "url": "https://lifeattiktok.com/search/7703899923206867205",
    "posted": "2026-11-03",
    "found": "2026-11-03",
-   "phd": false
-  },
-  {
-   "title": "Software Engineer Intern",
-   "company": "Microsoft",
-   "location": "Redmond, WA",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557037859",
-   "posted": "2026-11-03",
-   "found": "2026-11-04",
    "phd": false
   },
   {
@@ -1263,15 +1272,6 @@
    "phd": false
   },
   {
-   "title": "Research Scientist Intern - Multiple Teams",
-   "company": "Meta",
-   "location": "Menlo Park, CA",
-   "url": "https://www.metacareers.com/jobs/1155292783739299",
-   "posted": "2026-10-30",
-   "found": "2026-10-31",
-   "phd": false
-  },
-  {
    "title": "Software Development Engineer Intern, Machine Learning/Automated Reasoning- Summer 2027",
    "company": "Amazon",
    "location": "Seattle, Washington, USA",
@@ -1315,15 +1315,6 @@
    "posted": "2026-10-29",
    "found": "2026-10-29",
    "phd": true
-  },
-  {
-   "title": "Applied Scientist Intern",
-   "company": "Microsoft",
-   "location": "Redmond, WA",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557050150",
-   "posted": "2026-10-29",
-   "found": "2026-10-29",
-   "phd": false
   },
   {
    "title": "Research Scientist Intern - Multiple Teams",
@@ -1470,15 +1461,6 @@
    "phd": false
   },
   {
-   "title": "Research Intern - Embedded AI on Wearables - PhD",
-   "company": "Meta",
-   "location": "Redmond, WA",
-   "url": "https://www.metacareers.com/jobs/4070678619908522",
-   "posted": "2026-10-26",
-   "found": "2026-10-26",
-   "phd": true
-  },
-  {
    "title": "Research Scientist Intern - Generative Recommendation Systems",
    "company": "Meta",
    "location": "Menlo Park, CA",
@@ -1542,15 +1524,6 @@
    "phd": false
   },
   {
-   "title": "Research Scientist Intern - Policy Learning for Robotics - PhD",
-   "company": "Meta",
-   "location": "Redmond, WA",
-   "url": "https://www.metacareers.com/jobs/2554989011673624",
-   "posted": "2026-10-24",
-   "found": "2026-10-24",
-   "phd": true
-  },
-  {
    "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
    "company": "Waymo",
    "location": "San Francisco, CA, USA",
@@ -1567,24 +1540,6 @@
    "posted": "2026-10-23",
    "found": "2026-10-23",
    "phd": true
-  },
-  {
-   "title": "Seller Content Project Intern",
-   "company": "TikTok",
-   "location": "LA",
-   "url": "https://lifeattiktok.com/search/7699387964317600053",
-   "posted": "2026-10-23",
-   "found": "2026-10-23",
-   "phd": false
-  },
-  {
-   "title": "Seller Content Project Intern",
-   "company": "TikTok",
-   "location": "NYC",
-   "url": "https://lifeattiktok.com/search/7699388672743950645",
-   "posted": "2026-10-23",
-   "found": "2026-10-23",
-   "phd": false
   },
   {
    "title": "2027 - Software Engineering Intern, AMER",
@@ -2433,15 +2388,6 @@
    "phd": false
   },
   {
-   "title": "Differentiable Simulation Research Intern",
-   "company": "NVIDIA",
-   "location": "Santa Clara, CA",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Differentiable-Simulation-Research-Intern---Summer-2027_JR2027561",
-   "posted": "2026-10-12",
-   "found": "2026-11-29",
-   "phd": false
-  },
-  {
    "title": "Research Scientist Intern - Robotics",
    "company": "Meta",
    "location": "Redmond, WA",
@@ -2464,6 +2410,15 @@
    "company": "TikTok",
    "location": "Seattle, WA",
    "url": "https://lifeattiktok.com/search/7694356134081972533",
+   "posted": "2026-10-09",
+   "found": "2026-10-09",
+   "phd": false
+  },
+  {
+   "title": "Machine Learning Engineer Intern - E-Commerce User Growth",
+   "company": "TikTok",
+   "location": "San Jose, CA",
+   "url": "https://lifeattiktok.com/search/7694354937320868149",
    "posted": "2026-10-09",
    "found": "2026-10-09",
    "phd": false
@@ -3830,8 +3785,8 @@
   {
    "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
    "company": "Lyft",
-   "location": "New York, NY",
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
+   "location": "San Francisco, CA",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
    "posted": "2026-09-11",
    "found": "2026-09-11",
    "phd": false
@@ -3839,8 +3794,8 @@
   {
    "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
    "company": "Lyft",
-   "location": "San Francisco, CA",
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
+   "location": "New York, NY",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
    "posted": "2026-09-11",
    "found": "2026-09-11",
    "phd": false
@@ -4006,15 +3961,6 @@
    "posted": "2026-09-03",
    "found": "2026-10-16",
    "phd": false
-  },
-  {
-   "title": "Applied Science Intern - PhD",
-   "company": "Microsoft",
-   "location": "Redmond, WA | Mountain View, CA",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556986140",
-   "posted": "2026-09-03",
-   "found": "2026-09-03",
-   "phd": true
   },
   {
    "title": "Software Engineer Intern",
@@ -4257,6 +4203,33 @@
    "url": "https://www.amazon.jobs/en/jobs/10501526/automation-engineer-intern-nationwide-summer-2027",
    "posted": "2026-08-13",
    "found": "2026-08-13",
+   "phd": false
+  },
+  {
+   "title": "Software Engineer: AI/ML & LLM Intern",
+   "company": "Microsoft",
+   "location": "Redmond, WA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393556922929",
+   "posted": "2026-08-04",
+   "found": "2026-08-04",
+   "phd": false
+  },
+  {
+   "title": "Full-Stack Product Engineer Intern - Web + Services",
+   "company": "Microsoft",
+   "location": "Redmond, WA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393556922922",
+   "posted": "2026-08-04",
+   "found": "2026-08-04",
+   "phd": false
+  },
+  {
+   "title": "Software Engineer Intern - Cloud & Distributed Backend",
+   "company": "Microsoft",
+   "location": "Redmond, WA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393556922923",
+   "posted": "2026-08-04",
+   "found": "2026-08-04",
    "phd": false
   },
   {
