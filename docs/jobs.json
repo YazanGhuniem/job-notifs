@@ -1,23 +1,140 @@
 {
- "updated": "2026-12-01 16:47 UTC",
- "count": 533,
+ "updated": "2026-12-04 18:13 UTC",
+ "count": 509,
  "jobs": [
   {
-   "title": "AI Agent Research Engineer Project Intern - TikTok Generalized Arch",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7712474541516687621",
-   "posted": "2026-12-01",
-   "found": "2026-12-01",
+   "title": "Software Engineer Intern - Robotaxi",
+   "company": "Tesla",
+   "location": "Austin, TX",
+   "url": "https://www.tesla.com/careers/search/job/291830",
+   "posted": "2026-12-04",
+   "found": "2026-12-04",
    "phd": false
   },
   {
-   "title": "AI Agent Research Engineer Intern",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7712474642816764213",
+   "title": "Software Engineering Intern",
+   "company": "Amazon",
+   "location": "San Francisco, California, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern",
+   "posted": "2026-12-04",
+   "found": "2026-12-04",
+   "phd": false
+  },
+  {
+   "title": "PhD Research Intern - User Simulation and Advanced Synthetic Data Generation",
+   "company": "NVIDIA",
+   "location": "Canada | Santa Clara, CA | United States",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--User-Simulation-and-Advanced-Synthetic-Data-Generation---Summer-2027_JR2030933",
+   "posted": "2026-12-03",
+   "found": "2026-12-04",
+   "phd": true
+  },
+  {
+   "title": "Research Intern - AI for Digital Fabrication: Models, Materials and Machines",
+   "company": "Microsoft",
+   "location": "Redmond, WA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114605",
+   "posted": "2026-12-03",
+   "found": "2026-12-04",
+   "phd": false
+  },
+  {
+   "title": "Research Scientist Intern - Agentic Robot Policy",
+   "company": "Meta",
+   "location": "Redmond, WA",
+   "url": "https://www.metacareers.com/jobs/2145755106044175",
+   "posted": "2026-12-03",
+   "found": "2026-12-04",
+   "phd": false
+  },
+  {
+   "title": "Research Scientist Intern - Robotics Sim-to-Real Learning",
+   "company": "Meta",
+   "location": "Redmond, WA",
+   "url": "https://www.metacareers.com/jobs/2080894872740181",
+   "posted": "2026-12-03",
+   "found": "2026-12-04",
+   "phd": false
+  },
+  {
+   "title": "Robotics - System Admin Engineer Intern 2027",
+   "company": "Amazon",
+   "location": "Austin, Texas, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10620592/robotics-system-admin-engineer-intern-2027",
+   "posted": "2026-12-03",
+   "found": "2026-12-04",
+   "phd": false
+  },
+  {
+   "title": "Hardware Validation Engineer Intern - Optimus",
+   "company": "Tesla",
+   "location": "Palo Alto, CA",
+   "url": "https://www.tesla.com/careers/search/job/291556",
+   "posted": "2026-12-02",
+   "found": "2026-12-04",
+   "phd": false
+  },
+  {
+   "title": "Hardware Validation Engineer Intern",
+   "company": "Tesla",
+   "location": "Palo Alto, CA",
+   "url": "https://www.tesla.com/careers/search/job/291638",
+   "posted": "2026-12-02",
+   "found": "2026-12-04",
+   "phd": false
+  },
+  {
+   "title": "Test Engineer Intern - Vehicle Engineering",
+   "company": "Tesla",
+   "location": "Palo Alto, CA | Fremont, CA | California",
+   "url": "https://www.tesla.com/careers/search/job/291555",
+   "posted": "2026-12-02",
+   "found": "2026-12-04",
+   "phd": false
+  },
+  {
+   "title": "CAE Engineer Intern - Drive Systems",
+   "company": "Tesla",
+   "location": "Palo Alto, CA",
+   "url": "https://www.tesla.com/careers/search/job/291767",
+   "posted": "2026-12-02",
+   "found": "2026-12-04",
+   "phd": false
+  },
+  {
+   "title": "Software Engineer Intern - AI Inference Systems",
+   "company": "NVIDIA",
+   "location": "Canada | Remote in Canada",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447",
+   "posted": "2026-12-02",
+   "found": "2026-12-04",
+   "phd": false
+  },
+  {
+   "title": "Research Intern - Crypto Agility for Hardware Root of Trust",
+   "company": "Microsoft",
+   "location": "Redmond, WA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557113294",
+   "posted": "2026-12-02",
+   "found": "2026-12-04",
+   "phd": false
+  },
+  {
+   "title": "Financial Data Analyst Intern",
+   "company": "Atlassian",
+   "location": "SF",
+   "url": "https://careers-americas.icims.com/jobs/27403/financial-data-analyst-intern%2c-2027-summer-u.s./job",
+   "posted": "2026-12-02",
+   "found": "2026-12-04",
+   "phd": false
+  },
+  {
+   "title": "Manufacturing Test and Engineering Software Intern - Manufacturing Test Engineering - Software",
+   "company": "Tesla",
+   "location": "Palo Alto, CA | Houston, TX | Fremont, CA | Austin, TX | Reno, NV | Buffalo, NY",
+   "url": "https://www.tesla.com/careers/search/job/291706",
    "posted": "2026-12-01",
-   "found": "2026-12-01",
+   "found": "2026-12-04",
    "phd": false
   },
   {
@@ -30,6 +147,15 @@
    "phd": false
   },
   {
+   "title": "Deep Learning Software Engineer Intern",
+   "company": "NVIDIA",
+   "location": "Toronto, ON, Canada | Canada | Remote in Canada",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1",
+   "posted": "2026-12-01",
+   "found": "2026-12-04",
+   "phd": false
+  },
+  {
    "title": "UX Engineer Intern",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -39,12 +165,30 @@
    "phd": false
   },
   {
+   "title": "Research Intern - Mind Gliders",
+   "company": "Microsoft",
+   "location": "Cambridge, MA | Redmond, WA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557109739",
+   "posted": "2026-12-01",
+   "found": "2026-12-04",
+   "phd": false
+  },
+  {
    "title": "Research Scientist Intern - Multimodal Agentic Post-Training",
    "company": "Meta",
    "location": "Menlo Park, CA | NYC",
    "url": "https://www.metacareers.com/jobs/4748097332169551",
    "posted": "2026-12-01",
    "found": "2026-12-01",
+   "phd": false
+  },
+  {
+   "title": "Research Scientist Intern - Applied Perception Science",
+   "company": "Meta",
+   "location": "Redmond, WA",
+   "url": "https://www.metacareers.com/jobs/1416472113892601",
+   "posted": "2026-12-01",
+   "found": "2026-12-04",
    "phd": false
   },
   {
@@ -63,6 +207,24 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8418200",
    "posted": "2026-11-30",
    "found": "2026-12-01",
+   "phd": true
+  },
+  {
+   "title": "Machine Learning/AI Engineer Intern (Master's or PhD), Summer 2027",
+   "company": "Netflix",
+   "location": "Los Gatos,California,United States of America | Los Angeles,California,United States of America | New York,New York,United States of America",
+   "url": "https://explore.jobs.netflix.net/careers/job/790319819644",
+   "posted": "2026-11-30",
+   "found": "2026-12-04",
+   "phd": true
+  },
+  {
+   "title": "Machine Learning/AI Scientist Intern (PhD), Summer 2027",
+   "company": "Netflix",
+   "location": "Los Gatos,California,United States of America | Los Angeles,California,United States of America | New York,New York,United States of America",
+   "url": "https://explore.jobs.netflix.net/careers/job/790319819645",
+   "posted": "2026-11-30",
+   "found": "2026-12-04",
    "phd": true
   },
   {
@@ -99,15 +261,6 @@
    "url": "https://www.metacareers.com/jobs/1446699654285629",
    "posted": "2026-11-29",
    "found": "2026-11-30",
-   "phd": true
-  },
-  {
-   "title": "Machine Learning Engineer Intern - PhD",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7712192759532357893",
-   "posted": "2026-11-26",
-   "found": "2026-11-26",
    "phd": true
   },
   {
@@ -210,15 +363,6 @@
    "phd": false
   },
   {
-   "title": "Client Security & Data Foundation Software Engineer Intern - BRIC",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7705023349533346101",
-   "posted": "2026-11-23",
-   "found": "2026-11-23",
-   "phd": false
-  },
-  {
    "title": "Research Scientist Intern - Spatial-temporal Consistent 4D Generation",
    "company": "Meta",
    "location": "Redmond, WA",
@@ -241,15 +385,6 @@
    "company": "Tesla",
    "location": "Palo Alto, CA",
    "url": "https://www.tesla.com/careers/search/job/290756",
-   "posted": "2026-11-20",
-   "found": "2026-11-21",
-   "phd": false
-  },
-  {
-   "title": "Security Software Engineer Intern",
-   "company": "ServiceNow",
-   "location": "Kirkland, WA",
-   "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162827365",
    "posted": "2026-11-20",
    "found": "2026-11-21",
    "phd": false
@@ -426,24 +561,6 @@
    "phd": false
   },
   {
-   "title": "Software Engineering Intern (BS/MS)",
-   "company": "Airbnb",
-   "location": "San Francisco, California",
-   "url": "https://careers.airbnb.com/positions/8360478?gh_jid=8360478",
-   "posted": "2026-11-18",
-   "found": "2026-11-18",
-   "phd": false
-  },
-  {
-   "title": "Research Scientist Intern - Privacy Innovation Lab",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7703923326767483141",
-   "posted": "2026-11-17",
-   "found": "2026-11-17",
-   "phd": false
-  },
-  {
    "title": "Research Intern - Frontier Tuning",
    "company": "Microsoft",
    "location": "Boston, MA | SF | Redmond, WA | NYC | Sunnyvale, CA | Mountain View, CA | Baltimore, MD",
@@ -468,24 +585,6 @@
    "url": "https://www.amazon.jobs/en/jobs/10606968/software-development-engineer-intern-artificial-general-intelligence-summer-2027",
    "posted": "2026-11-17",
    "found": "2026-11-24",
-   "phd": false
-  },
-  {
-   "title": "Client Security & Data Foundation Machine Learning Engineer Intern",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7708750900450134325",
-   "posted": "2026-11-16",
-   "found": "2026-11-17",
-   "phd": false
-  },
-  {
-   "title": "Forward Deployed Solution Engineer Intern",
-   "company": "ServiceNow",
-   "location": "Santa Clara, CA | NYC",
-   "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161936020",
-   "posted": "2026-11-16",
-   "found": "2026-11-17",
    "phd": false
   },
   {
@@ -534,33 +633,6 @@
    "phd": false
   },
   {
-   "title": "Machine Learning Engineer Intern",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7698822572474583301",
-   "posted": "2026-11-13",
-   "found": "2026-11-13",
-   "phd": false
-  },
-  {
-   "title": "Research Scientist Intern - Content Ecology - Local Services",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7707222170826623285",
-   "posted": "2026-11-13",
-   "found": "2026-11-13",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Scientist Intern - Local Services",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7703925583541979445",
-   "posted": "2026-11-13",
-   "found": "2026-11-13",
-   "phd": false
-  },
-  {
    "title": "Software Engineer Intern - Energy Engineering",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -606,30 +678,12 @@
    "phd": false
   },
   {
-   "title": "Software Engineer Intern - TikTok Search",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7704696088079010053",
-   "posted": "2026-11-12",
-   "found": "2026-11-12",
-   "phd": false
-  },
-  {
    "title": "Research Scientist Intern",
    "company": "Meta",
    "location": "Menlo Park, CA",
    "url": "https://www.metacareers.com/jobs/2690374264750493",
    "posted": "2026-11-12",
    "found": "2026-11-12",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7706693387932633397",
-   "posted": "2026-11-11",
-   "found": "2026-11-11",
    "phd": false
   },
   {
@@ -705,15 +759,6 @@
    "phd": false
   },
   {
-   "title": "Research Engineer Intern",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7704986879082907909",
-   "posted": "2026-11-09",
-   "found": "2026-11-09",
-   "phd": false
-  },
-  {
    "title": "Systems Research Intern - Observability",
    "company": "NVIDIA",
    "location": "Canada | Santa Clara, CA | United States",
@@ -738,33 +783,6 @@
    "url": "https://www.metacareers.com/jobs/1670489511324528",
    "posted": "2026-11-09",
    "found": "2026-11-10",
-   "phd": false
-  },
-  {
-   "title": "Data Operations Intern",
-   "company": "TikTok",
-   "location": "LA",
-   "url": "https://lifeattiktok.com/search/7704912455690504453",
-   "posted": "2026-11-07",
-   "found": "2026-11-07",
-   "phd": false
-  },
-  {
-   "title": "Software Engineer Intern",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7705012688944810245",
-   "posted": "2026-11-07",
-   "found": "2026-11-07",
-   "phd": false
-  },
-  {
-   "title": "Research Engineer Intern",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7704981006856145205",
-   "posted": "2026-11-07",
-   "found": "2026-11-07",
    "phd": false
   },
   {
@@ -882,15 +900,6 @@
    "url": "https://www.amazon.jobs/en/jobs/10598841/2027-quantum-science-internship-masters-quantum-technologies-team",
    "posted": "2026-11-06",
    "found": "2026-11-06",
-   "phd": false
-  },
-  {
-   "title": "Research Scientist Intern - Monetization Technology - Ads Core",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7703777085291415813",
-   "posted": "2026-11-05",
-   "found": "2026-11-05",
    "phd": false
   },
   {
@@ -1101,15 +1110,6 @@
    "phd": true
   },
   {
-   "title": "Machine Learning Engineer Intern",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7703899923206867205",
-   "posted": "2026-11-03",
-   "found": "2026-11-03",
-   "phd": false
-  },
-  {
    "title": "Research Scientist Intern - PAR Safety Evals and Red Teaming",
    "company": "Meta",
    "location": "Menlo Park, CA | NYC",
@@ -1281,15 +1281,6 @@
    "phd": false
   },
   {
-   "title": "Data Engineer Intern - Energy",
-   "company": "Tesla",
-   "location": "Palo Alto, CA",
-   "url": "https://www.tesla.com/careers/search/job/287982",
-   "posted": "2026-10-29",
-   "found": "2026-10-29",
-   "phd": false
-  },
-  {
    "title": "Compiler Software Engineer Intern",
    "company": "NVIDIA",
    "location": "Redmond, WA",
@@ -1315,6 +1306,15 @@
    "posted": "2026-10-29",
    "found": "2026-10-29",
    "phd": true
+  },
+  {
+   "title": "Applied Scientist Intern",
+   "company": "Microsoft",
+   "location": "Redmond, WA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557050150",
+   "posted": "2026-10-29",
+   "found": "2026-10-29",
+   "phd": false
   },
   {
    "title": "Research Scientist Intern - Multiple Teams",
@@ -1405,15 +1405,6 @@
    "posted": "2026-10-27",
    "found": "2026-10-27",
    "phd": false
-  },
-  {
-   "title": "Research Scientist Intern - Youth Safety - PhD",
-   "company": "Meta",
-   "location": "Bellevue, WA",
-   "url": "https://www.metacareers.com/jobs/984204394727196",
-   "posted": "2026-10-27",
-   "found": "2026-10-27",
-   "phd": true
   },
   {
    "title": "Research Scientist Intern - Ranking & Recommendations",
@@ -1803,15 +1794,6 @@
    "phd": false
   },
   {
-   "title": "Data Science \u2013 Forward Deployed Engineer: PhD Intern",
-   "company": "Microsoft",
-   "location": "Redmond, WA",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557040991",
-   "posted": "2026-10-20",
-   "found": "2026-10-20",
-   "phd": true
-  },
-  {
    "title": "Research Scientist Intern - Artificial Intelligence-Driven Neural Interfaces",
    "company": "Meta",
    "location": "Burlingame, CA | Menlo Park, CA | NYC",
@@ -2010,15 +1992,6 @@
    "phd": false
   },
   {
-   "title": "Software Engineer Intern - Recommendation Performance Efficiency",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7673636206961641781",
-   "posted": "2026-10-16",
-   "found": "2026-10-16",
-   "phd": false
-  },
-  {
    "title": "Research Intern - Efficient AI Software Systems",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -2064,15 +2037,6 @@
    "phd": false
   },
   {
-   "title": "Research Engineer Intern - Video and Edge - Multimedia Lab",
-   "company": "TikTok",
-   "location": "San Diego, CA",
-   "url": "https://lifeattiktok.com/search/7696664743112788277",
-   "posted": "2026-10-15",
-   "found": "2026-10-15",
-   "phd": false
-  },
-  {
    "title": "Researcher Intern - Coreai",
    "company": "Microsoft",
    "location": "Redmond, WA | Mountain View, CA",
@@ -2098,78 +2062,6 @@
    "posted": "2026-10-15",
    "found": "2026-10-15",
    "phd": true
-  },
-  {
-   "title": "Machine Learning Engineer Intern - E-Commerce User Growth",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7694357619162532149",
-   "posted": "2026-10-14",
-   "found": "2026-10-14",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern - E-Commerce Recommendation/Search Alliance",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7694360101507762485",
-   "posted": "2026-10-14",
-   "found": "2026-10-15",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Video",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7694362230074673461",
-   "posted": "2026-10-14",
-   "found": "2026-10-15",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Live",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7694360097210861829",
-   "posted": "2026-10-14",
-   "found": "2026-10-15",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern - E-Commerce Knowledge Graph",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7679220954338494773",
-   "posted": "2026-10-14",
-   "found": "2026-10-15",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Mall",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7694362229701069109",
-   "posted": "2026-10-14",
-   "found": "2026-10-15",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern - E-Commerce Supply Chain & Logistics-LLM / Agent",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7694365861943953717",
-   "posted": "2026-10-14",
-   "found": "2026-10-15",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern - E-Commerce Governance",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7694366551807265029",
-   "posted": "2026-10-14",
-   "found": "2026-10-15",
-   "phd": false
   },
   {
    "title": "Generative Media Research Intern",
@@ -2233,24 +2125,6 @@
    "posted": "2026-10-13",
    "found": "2026-10-14",
    "phd": true
-  },
-  {
-   "title": "Software Engineer Intern",
-   "company": "ServiceNow",
-   "location": "Santa Clara, CA | West Palm Beach, FL | Kirkland, WA | San Diego, CA",
-   "url": "https://jobs.smartrecruiters.com/ServiceNow/744000155345689",
-   "posted": "2026-10-13",
-   "found": "2026-10-14",
-   "phd": false
-  },
-  {
-   "title": "AI Engineering Associate Software Engineer Intern",
-   "company": "ServiceNow",
-   "location": "Santa Clara, CA | West Palm Beach, FL | Kirkland, WA | San Diego, CA",
-   "url": "https://jobs.smartrecruiters.com/ServiceNow/744000155345889",
-   "posted": "2026-10-13",
-   "found": "2026-10-14",
-   "phd": false
   },
   {
    "title": "Software Engineer Intern - Summer 2027",
@@ -2397,33 +2271,6 @@
    "phd": false
   },
   {
-   "title": "Machine Learning Engineer Intern - Conversational AI",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7670689681491364101",
-   "posted": "2026-10-10",
-   "found": "2026-10-10",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7694356134081972533",
-   "posted": "2026-10-09",
-   "found": "2026-10-09",
-   "phd": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern - E-Commerce User Growth",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7694354937320868149",
-   "posted": "2026-10-09",
-   "found": "2026-10-09",
-   "phd": false
-  },
-  {
    "title": "Software Engineer Intern - Software Engineer - Infotainment Platforms Validation",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -2478,7 +2325,7 @@
    "phd": false
   },
   {
-   "title": "IT Engineer Intern (Early Careers Summer 2027)",
+   "title": "IT Engineer Intern (Summer 2027), Early Career",
    "company": "Affirm",
    "location": "San Francisco, California, United States",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8011375003",
@@ -2685,15 +2532,6 @@
    "phd": true
   },
   {
-   "title": "2027 Summer Intern, MS/PhD, ML Systems & Behavior Discovery",
-   "company": "Waymo",
-   "location": "Mountain View, CA, USA",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8257159",
-   "posted": "2026-10-05",
-   "found": "2026-10-05",
-   "phd": true
-  },
-  {
    "title": "Embedded Software Engineer Intern - Thermal Systems",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -2820,7 +2658,16 @@
    "phd": false
   },
   {
-   "title": "Software Engineer Intern (Summer 2027)",
+   "title": "Software Engineer Intern - Machine Learning (Summer 2027), Early Career",
+   "company": "Affirm",
+   "location": "San Francisco, California, United States",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8008645003",
+   "posted": "2026-10-02",
+   "found": "2026-10-02",
+   "phd": false
+  },
+  {
+   "title": "Software Engineer Intern (Summer 2027), Early Career",
    "company": "Affirm",
    "location": "San Francisco, California, United States",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8011590003",
@@ -2932,15 +2779,6 @@
    "company": "Pinterest",
    "location": "Toronto, ON, CA",
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138039",
-   "posted": "2026-10-01",
-   "found": "2026-10-01",
-   "phd": false
-  },
-  {
-   "title": "Software Engineer Intern 2027 (USA)",
-   "company": "Pinterest",
-   "location": "San Francisco, CA, US; Remote, US",
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7838577",
    "posted": "2026-10-01",
    "found": "2026-10-01",
    "phd": false
@@ -3441,15 +3279,6 @@
    "phd": false
   },
   {
-   "title": "Internship - Software Engineering - People Products - Winter/Spring 2027",
-   "company": "Tesla",
-   "location": "Palo Alto, CA",
-   "url": "https://www.tesla.com/careers/search/job/284003",
-   "posted": "2026-09-18",
-   "found": "2026-09-18",
-   "phd": false
-  },
-  {
    "title": "Software Engineer Intern - Energy Engineering",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -3564,15 +3393,6 @@
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--Fundamental-Generative-AI---2027_JR2025406",
    "posted": "2026-09-15",
    "found": "2026-11-29",
-   "phd": false
-  },
-  {
-   "title": "2027 Flight Software Engineer Intern",
-   "company": "Anduril",
-   "location": "Costa Mesa, California, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5239083007?gh_jid=5239083007",
-   "posted": "2026-09-15",
-   "found": "2026-09-15",
    "phd": false
   },
   {
@@ -3801,15 +3621,6 @@
    "phd": false
   },
   {
-   "title": "Software Engineer Intern, Backend (Summer 2027 - SF)",
-   "company": "Lyft",
-   "location": "San Francisco, CA",
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8767726002?gh_jid=8767726002",
-   "posted": "2026-09-11",
-   "found": "2026-09-11",
-   "phd": false
-  },
-  {
    "title": "Software Engineer Intern - Autonomy Systems Foundations",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -3972,19 +3783,19 @@
    "phd": false
   },
   {
-   "title": "Vehicle Software Engineer Intern - Diagnostic User Interface",
-   "company": "Tesla",
-   "location": "Palo Alto, CA",
-   "url": "https://www.tesla.com/careers/search/job/281921",
-   "posted": "2026-09-02",
-   "found": "2026-09-02",
-   "phd": false
-  },
-  {
    "title": "Software Engineer Intern - Fullstack Engineer - Infrastructure Engineering",
    "company": "Tesla",
    "location": "Fremont, CA",
    "url": "https://www.tesla.com/careers/search/job/281462",
+   "posted": "2026-09-01",
+   "found": "2026-09-01",
+   "phd": false
+  },
+  {
+   "title": "Data Scientist Intern",
+   "company": "Microsoft",
+   "location": "Redmond, WA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393556982928",
    "posted": "2026-09-01",
    "found": "2026-09-01",
    "phd": false
@@ -4066,15 +3877,6 @@
    "company": "Tesla",
    "location": "Palo Alto, CA | Austin, TX | Fort Collins, CO",
    "url": "https://www.tesla.com/careers/search/job/281233",
-   "posted": "2026-08-26",
-   "found": "2026-08-26",
-   "phd": false
-  },
-  {
-   "title": "Fullstack Software Engineer Intern - Fleetnet - Fullstack Software Engineering",
-   "company": "Tesla",
-   "location": "Palo Alto, CA",
-   "url": "https://www.tesla.com/careers/search/job/281099",
    "posted": "2026-08-26",
    "found": "2026-08-26",
    "phd": false
@@ -4350,15 +4152,6 @@
    "phd": false
   },
   {
-   "title": "Campus UI Software Engineer (Intern)",
-   "company": "Jump Trading",
-   "location": "Chicago",
-   "url": "https://www.jumptrading.com/hr/job?gh_jid=8003019",
-   "posted": "2026-07-08",
-   "found": "2026-11-29",
-   "phd": false
-  },
-  {
    "title": "RL Engineer Intern - RL Engineer - Tesla AI",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -4535,15 +4328,6 @@
    "location": "Canada | San Francisco | Europe | London | United States | United Kingdom | Toronto | Montreal | Remote",
    "url": "https://jobs.ashbyhq.com/cohere/73bd3e2b-6597-4124-b64b-1e5dbc32e785",
    "posted": "2026-05-01",
-   "found": "2026-11-26",
-   "phd": false
-  },
-  {
-   "title": "Video Algorithms Intern, Video Coding (Gaussian Splatting), Fall 2026",
-   "company": "Netflix",
-   "location": "Los Gatos,California,United States of America",
-   "url": "https://explore.jobs.netflix.net/careers/job/790315673635",
-   "posted": "2026-04-24",
    "found": "2026-11-26",
    "phd": false
   },
