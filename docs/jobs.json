@@ -1,8 +1,47 @@
 {
- "updated": "2026-12-06 00:21 UTC",
- "count": 547,
+ "updated": "2026-12-06 01:12 UTC",
+ "count": 615,
  "jobs": [
   {
+   "id": "debcb157b3ad0daa",
+   "pri": "California",
+   "src": "yc",
+   "title": "Software Engineer Intern (Fall 2025/Summer 2026)",
+   "company": "Reacher",
+   "location": "San Francisco, CA, US | Los Angeles, CA, US",
+   "url": "https://www.ycombinator.com/companies/reacher/jobs/HxPjZJm-software-engineer-intern-fall-2025-summer-2026",
+   "posted": "2026-12-06",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "9aae853e4529d5c0",
+   "pri": "California",
+   "src": "yc",
+   "title": "Summer Software Engineering Intern (now and Summer 2026)",
+   "company": "Browser Use",
+   "location": "San Francisco, CA, US",
+   "url": "https://www.ycombinator.com/companies/browser-use/jobs/JwGWpEP-summer-software-engineering-intern-now-and-summer-2026",
+   "posted": "2026-12-06",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "f81be0163aa7a828",
+   "pri": "NYC",
+   "src": "yc",
+   "title": "Software Engineering Intern",
+   "company": "Blacksmith",
+   "location": "New York City",
+   "url": "https://www.ycombinator.com/companies/blacksmith/jobs/3GkFxxJ-software-engineering-intern",
+   "posted": "2026-12-06",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "171a388ff16b6a55",
+   "pri": "California",
+   "src": "simplify",
    "title": "Eco & Social Creation Project Intern",
    "company": "TikTok",
    "location": "San Jose, CA",
@@ -12,6 +51,9 @@
    "phd": false
   },
   {
+   "id": "604c7805b2de895a",
+   "pri": "California",
+   "src": "simplify",
    "title": "Product Operations Project Intern - Search Model Data",
    "company": "TikTok",
    "location": "San Jose, CA",
@@ -21,6 +63,9 @@
    "phd": false
   },
   {
+   "id": "b3dd27de3883d420",
+   "pri": "",
+   "src": "simplify",
    "title": "Software Engineer Intern - Robotaxi",
    "company": "Tesla",
    "location": "Austin, TX",
@@ -30,6 +75,9 @@
    "phd": false
   },
   {
+   "id": "3f8bd6e93e50ca1f",
+   "pri": "NYC",
+   "src": "simplify",
    "title": "Research Scientist Intern - Content Platform",
    "company": "Spotify",
    "location": "NYC",
@@ -39,6 +87,9 @@
    "phd": false
   },
   {
+   "id": "d094fdb4d24c4c82",
+   "pri": "NYC",
+   "src": "simplify",
    "title": "Research Scientist Intern - Personalization",
    "company": "Spotify",
    "location": "NYC",
@@ -48,6 +99,9 @@
    "phd": false
   },
   {
+   "id": "63f9569cb5d15d0f",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Intern",
    "company": "Snap",
    "location": "Bellevue, WA",
@@ -57,6 +111,9 @@
    "phd": false
   },
   {
+   "id": "cc5918d6e48de8f4",
+   "pri": "California",
+   "src": "simplify",
    "title": "Agentic AI Engineer Intern - Summer 2027",
    "company": "NVIDIA",
    "location": "Canada | Santa Clara, CA | United States",
@@ -66,6 +123,9 @@
    "phd": false
   },
   {
+   "id": "8dce2cb75aebe9e5",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Intern - AI System Architecture Modeling and Performance",
    "company": "Microsoft",
    "location": "Redmond, WA | Hillsboro, OR",
@@ -75,6 +135,9 @@
    "phd": false
   },
   {
+   "id": "f57cb7a60f9068e8",
+   "pri": "California",
+   "src": "amazon",
    "title": "Software Engineering Intern",
    "company": "Amazon",
    "location": "San Francisco, California, USA",
@@ -84,6 +147,9 @@
    "phd": false
   },
   {
+   "id": "5b378e6491b537e0",
+   "pri": "California",
+   "src": "amazon",
    "title": "Software Engineering Intern",
    "company": "Amazon",
    "location": "San Francisco, California, USA",
@@ -93,6 +159,9 @@
    "phd": false
   },
   {
+   "id": "032f086f16867c3e",
+   "pri": "California",
+   "src": "amazon",
    "title": "Software Engineering Intern",
    "company": "Amazon",
    "location": "San Francisco, California, USA",
@@ -102,6 +171,9 @@
    "phd": false
   },
   {
+   "id": "3e4dca4056903029",
+   "pri": "California",
+   "src": "amazon",
    "title": "Software Engineering Intern",
    "company": "Amazon",
    "location": "San Francisco, California, USA",
@@ -111,6 +183,9 @@
    "phd": false
   },
   {
+   "id": "d6ccb160b8e013fc",
+   "pri": "California",
+   "src": "amazon",
    "title": "Software Engineering Intern",
    "company": "Amazon",
    "location": "San Francisco, California, USA",
@@ -120,6 +195,9 @@
    "phd": false
   },
   {
+   "id": "e478274563019927",
+   "pri": "California",
+   "src": "amazon",
    "title": "Software Engineering Intern",
    "company": "Amazon",
    "location": "San Francisco, California, USA",
@@ -129,6 +207,9 @@
    "phd": false
   },
   {
+   "id": "521d449c41e878f9",
+   "pri": "California",
+   "src": "amazon",
    "title": "Software Engineering Intern",
    "company": "Amazon",
    "location": "San Francisco, California, USA",
@@ -138,6 +219,9 @@
    "phd": false
   },
   {
+   "id": "22bc9438fe721771",
+   "pri": "California",
+   "src": "simplify",
    "title": "PhD Research Intern - User Simulation and Advanced Synthetic Data Generation",
    "company": "NVIDIA",
    "location": "Canada | Santa Clara, CA | United States",
@@ -147,6 +231,9 @@
    "phd": true
   },
   {
+   "id": "17148626355397a9",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Intern - AI for Digital Fabrication: Models, Materials and Machines",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -156,6 +243,9 @@
    "phd": false
   },
   {
+   "id": "9e479d64503f2a16",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Scientist Intern - Agentic Robot Policy",
    "company": "Meta",
    "location": "Redmond, WA",
@@ -165,6 +255,9 @@
    "phd": false
   },
   {
+   "id": "44746c06bb525dc1",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Scientist Intern - Robotics Sim-to-Real Learning",
    "company": "Meta",
    "location": "Redmond, WA",
@@ -174,6 +267,9 @@
    "phd": false
   },
   {
+   "id": "7978b50b8ffed563",
+   "pri": "",
+   "src": "amazon",
    "title": "Robotics - System Admin Engineer Intern 2027",
    "company": "Amazon",
    "location": "Austin, Texas, USA",
@@ -183,6 +279,9 @@
    "phd": false
   },
   {
+   "id": "944c996935e061f8",
+   "pri": "California",
+   "src": "simplify",
    "title": "Hardware Validation Engineer Intern - Optimus",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -192,6 +291,9 @@
    "phd": false
   },
   {
+   "id": "98122e6e40d0245e",
+   "pri": "California",
+   "src": "simplify",
    "title": "Hardware Validation Engineer Intern",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -201,6 +303,9 @@
    "phd": false
   },
   {
+   "id": "6bcc7118fea16a6b",
+   "pri": "California",
+   "src": "simplify",
    "title": "Test Engineer Intern - Vehicle Engineering",
    "company": "Tesla",
    "location": "Palo Alto, CA | Fremont, CA | California",
@@ -210,6 +315,9 @@
    "phd": false
   },
   {
+   "id": "6141411838032d41",
+   "pri": "California",
+   "src": "simplify",
    "title": "CAE Engineer Intern - Drive Systems",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -219,6 +327,33 @@
    "phd": false
   },
   {
+   "id": "719a2039cc0f6204",
+   "pri": "",
+   "src": "hackernews",
+   "title": "Software Engineering Intern",
+   "company": "Stellar Science",
+   "location": "Hybrid (USA) Albuquerque NM, Washington DC (Tysons VA), Dayton OH",
+   "url": "https://news.ycombinator.com/item?id=50736914",
+   "posted": "2026-12-02",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "3e1996a5b7a0478f",
+   "pri": "California",
+   "src": "hackernews",
+   "title": "Software Engineering Intern",
+   "company": "Robo OI",
+   "location": "San Francisco, CA | ONSITE",
+   "url": "https://news.ycombinator.com/item?id=50723980",
+   "posted": "2026-12-02",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "7c54be4d9b41c1c8",
+   "pri": "",
+   "src": "simplify",
    "title": "Software Engineer Intern - AI Inference Systems",
    "company": "NVIDIA",
    "location": "Canada | Remote in Canada",
@@ -228,6 +363,9 @@
    "phd": false
   },
   {
+   "id": "af02bf3212fb7571",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Intern - Crypto Agility for Hardware Root of Trust",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -237,6 +375,9 @@
    "phd": false
   },
   {
+   "id": "fae8d4ad99c608b4",
+   "pri": "",
+   "src": "simplify",
    "title": "Financial Data Analyst Intern",
    "company": "Atlassian",
    "location": "SF",
@@ -246,6 +387,21 @@
    "phd": false
   },
   {
+   "id": "76fa35e766eaf4b6",
+   "pri": "California",
+   "src": "greenhouse",
+   "title": "Embedded Software Engineer - University Graduate 2027",
+   "company": "Verkada",
+   "location": "San Mateo, CA United States",
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/5298961007",
+   "posted": "2026-12-01",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "0e50dea0bac64148",
+   "pri": "California",
+   "src": "simplify",
    "title": "AI Agent Research Engineer Project Intern - TikTok Generalized Arch",
    "company": "TikTok",
    "location": "San Jose, CA",
@@ -255,6 +411,9 @@
    "phd": false
   },
   {
+   "id": "49314928e22e3338",
+   "pri": "California",
+   "src": "simplify",
    "title": "AI Agent Research Engineer Intern",
    "company": "TikTok",
    "location": "San Jose, CA",
@@ -264,6 +423,9 @@
    "phd": false
   },
   {
+   "id": "0464e2eec8078c57",
+   "pri": "California",
+   "src": "simplify",
    "title": "Manufacturing Test and Engineering Software Intern - Manufacturing Test Engineering - Software",
    "company": "Tesla",
    "location": "Palo Alto, CA | Houston, TX | Fremont, CA | Austin, TX | Reno, NV | Buffalo, NY",
@@ -273,6 +435,57 @@
    "phd": false
   },
   {
+   "id": "ace6416fcd55a4e9",
+   "pri": "California",
+   "src": "hackernews",
+   "title": "Software Engineering Intern",
+   "company": "SwingVision",
+   "location": "Berkeley, CA",
+   "url": "https://news.ycombinator.com/item?id=50719309",
+   "posted": "2026-12-01",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "4ca3d508ea529c4e",
+   "pri": "California",
+   "src": "greenhouse",
+   "title": "Research Internship \u2014 Frontier Benchmarks & Environments",
+   "company": "Snorkel AI",
+   "location": "San Francisco, CA (Hybrid)",
+   "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275583004",
+   "posted": "2026-12-01",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "dbe987c985bb6573",
+   "pri": "California",
+   "src": "greenhouse",
+   "title": "Research Internship \u2014 RL",
+   "company": "Snorkel AI",
+   "location": "San Francisco, CA (Hybrid)",
+   "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6277005004",
+   "posted": "2026-12-01",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "d928eeca23e69dcd",
+   "pri": "California",
+   "src": "ashby",
+   "title": "Autonomy Engineer Intern, Autonomy Infrastructure, Systems and Tools, 2027 (HQ)",
+   "company": "Skydio",
+   "location": "San Mateo, California, United States | United States",
+   "url": "https://jobs.ashbyhq.com/skydio/ec82eb16-a5b4-46e7-827a-326b33d7d2cb",
+   "posted": "2026-12-01",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "e774c6d53591770a",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "Software Engineering Intern, iOS (Summer 2027)",
    "company": "Robinhood",
    "location": "Menlo Park, CA",
@@ -282,6 +495,21 @@
    "phd": false
   },
   {
+   "id": "888a535cb8e4e9c7",
+   "pri": "NYC",
+   "src": "hackernews",
+   "title": "Software Engineering Intern",
+   "company": "Prowork",
+   "location": "NYC/SF ONSITE",
+   "url": "https://news.ycombinator.com/item?id=50716855",
+   "posted": "2026-12-01",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "c97bb2ea32b9da22",
+   "pri": "",
+   "src": "simplify",
    "title": "Deep Learning Software Engineer Intern",
    "company": "NVIDIA",
    "location": "Toronto, ON, Canada | Canada | Remote in Canada",
@@ -291,6 +519,9 @@
    "phd": false
   },
   {
+   "id": "af6e8fe486cd6839",
+   "pri": "",
+   "src": "simplify",
    "title": "UX Engineer Intern",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -300,6 +531,9 @@
    "phd": false
   },
   {
+   "id": "542e5c31d919f141",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Intern - Mind Gliders",
    "company": "Microsoft",
    "location": "Cambridge, MA | Redmond, WA",
@@ -309,6 +543,9 @@
    "phd": false
   },
   {
+   "id": "ebc80b13cee11acb",
+   "pri": "NYC",
+   "src": "simplify",
    "title": "Research Scientist Intern - Multimodal Agentic Post-Training",
    "company": "Meta",
    "location": "Menlo Park, CA | NYC",
@@ -318,6 +555,9 @@
    "phd": false
   },
   {
+   "id": "c7c768dfa1510cdb",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Scientist Intern - Applied Perception Science",
    "company": "Meta",
    "location": "Redmond, WA",
@@ -327,6 +567,33 @@
    "phd": false
   },
   {
+   "id": "aeea008f387e2a16",
+   "pri": "California",
+   "src": "hackernews",
+   "title": "Software Engineer Intern",
+   "company": "Affitor",
+   "location": "San Francisco Bay Area | ONSITE (hybrid: remote most of the week, in person weekly) | https://affitor.com/careers/engineer-intern?utm_source=hn",
+   "url": "https://news.ycombinator.com/item?id=50716810",
+   "posted": "2026-12-01",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "924b108102c9029f",
+   "pri": "California",
+   "src": "lever",
+   "title": "PhD Data Scientist Intern [Summer 2027]",
+   "company": "Zoox",
+   "location": "Foster City, CA | Boston, MA | United States",
+   "url": "https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d",
+   "posted": "2026-11-30",
+   "found": "2026-12-06",
+   "phd": true
+  },
+  {
+   "id": "378f3880cfab9617",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "2027 Summer Intern, PhD, Generative Sensor Simulation",
    "company": "Waymo",
    "location": "Mountain View, California, United States",
@@ -336,6 +603,9 @@
    "phd": true
   },
   {
+   "id": "cf700545af009223",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "2027 Summer Intern, PhD, Research, Multimodal LLM",
    "company": "Waymo",
    "location": "Mountain View, CA, USA",
@@ -345,6 +615,33 @@
    "phd": true
   },
   {
+   "id": "d4edb2b855639fa7",
+   "pri": "California",
+   "src": "greenhouse",
+   "title": "Research Internship \u2014 Human AI Systems",
+   "company": "Snorkel AI",
+   "location": "San Francisco, CA (Hybrid)",
+   "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275141004",
+   "posted": "2026-11-30",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "fb7f9030cb57deea",
+   "pri": "California",
+   "src": "greenhouse",
+   "title": "Research Internship \u2014 Open Benchmarks Red Team",
+   "company": "Snorkel AI",
+   "location": "San Francisco, CA (Hybrid)",
+   "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275128004",
+   "posted": "2026-11-30",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "522d0a39872b08dd",
+   "pri": "NYC",
+   "src": "eightfold",
    "title": "Machine Learning/AI Engineer Intern (Master's or PhD), Summer 2027",
    "company": "Netflix",
    "location": "Los Gatos,California,United States of America | Los Angeles,California,United States of America | New York,New York,United States of America",
@@ -354,6 +651,9 @@
    "phd": true
   },
   {
+   "id": "5d2e38fdbe51cf97",
+   "pri": "NYC",
+   "src": "eightfold",
    "title": "Machine Learning/AI Scientist Intern (PhD), Summer 2027",
    "company": "Netflix",
    "location": "Los Gatos,California,United States of America | Los Angeles,California,United States of America | New York,New York,United States of America",
@@ -363,6 +663,9 @@
    "phd": true
   },
   {
+   "id": "567738881ef5f669",
+   "pri": "California",
+   "src": "simplify",
    "title": "Hardware Applications Engineer Intern - Physical AI",
    "company": "NVIDIA",
    "location": "Santa Clara, CA",
@@ -372,6 +675,9 @@
    "phd": false
   },
   {
+   "id": "8b5060f4471eff41",
+   "pri": "NYC",
+   "src": "simplify",
    "title": "Research Scientist Intern - AI Core Machine Learning",
    "company": "Meta",
    "location": "NYC",
@@ -381,6 +687,21 @@
    "phd": false
   },
   {
+   "id": "158d224188745459",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "Software Engineer Internship (Summer 2027)",
+   "company": "Gusto",
+   "location": "New York, NY - Hybrid; San Francisco, CA - Hybrid",
+   "url": "https://job-boards.greenhouse.io/gusto/jobs/8415853",
+   "posted": "2026-11-30",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "53e10f131dcf202e",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "2027 Business Systems Engineer Intern - AES",
    "company": "Anduril",
    "location": "Costa Mesa, California, United States",
@@ -390,6 +711,9 @@
    "phd": false
   },
   {
+   "id": "deb236309a31729a",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - PyTorch On-Device - PhD",
    "company": "Meta",
    "location": "Menlo Park, CA",
@@ -399,6 +723,9 @@
    "phd": true
   },
   {
+   "id": "938991ec410c7255",
+   "pri": "",
+   "src": "simplify",
    "title": "Machine Learning Engineer Intern - PhD",
    "company": "TikTok",
    "location": "Seattle, WA",
@@ -408,6 +735,9 @@
    "phd": true
   },
   {
+   "id": "5d0224d8c0f23c14",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Intern - Machine Learning for Biology and Healthcare",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -417,6 +747,9 @@
    "phd": false
   },
   {
+   "id": "ead34bb6135b52cc",
+   "pri": "California",
+   "src": "simplify",
    "title": "Robotics Audio DSP Engineer Intern",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -426,6 +759,9 @@
    "phd": false
   },
   {
+   "id": "055c992931fb5fb9",
+   "pri": "California",
+   "src": "simplify",
    "title": "Software Engineer Intern - Simulation Technology",
    "company": "NVIDIA",
    "location": "Canada | Santa Clara, CA | United States",
@@ -435,6 +771,9 @@
    "phd": false
   },
   {
+   "id": "34c46a9cc01d7184",
+   "pri": "California",
+   "src": "simplify",
    "title": "AI and Quant Devtech Engineering Intern",
    "company": "NVIDIA",
    "location": "Canada | Santa Clara, CA | United States",
@@ -444,6 +783,9 @@
    "phd": false
   },
   {
+   "id": "e32d51746a4ebe63",
+   "pri": "California",
+   "src": "simplify",
    "title": "Developer Technology Intern",
    "company": "NVIDIA",
    "location": "Canada | Santa Clara, CA | United States",
@@ -453,6 +795,9 @@
    "phd": false
   },
   {
+   "id": "fe46c7a26bb69c32",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Intern - Memory Pathfinding",
    "company": "Microsoft",
    "location": "Mountain View, CA",
@@ -462,6 +807,9 @@
    "phd": false
   },
   {
+   "id": "78bc42a0f60793a2",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Intern - AI Systems Architecture - Efficient LLM Inference",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -471,6 +819,9 @@
    "phd": false
   },
   {
+   "id": "d791b53c87ba2eca",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Intern - CXL Memory",
    "company": "Microsoft",
    "location": "Mountain View, CA",
@@ -480,6 +831,9 @@
    "phd": false
   },
   {
+   "id": "cc4fb936faaa090c",
+   "pri": "NYC",
+   "src": "greenhouse",
    "title": "Security Engineer Intern",
    "company": "Coinbase",
    "location": "Hybrid - New York, NY",
@@ -489,6 +843,9 @@
    "phd": false
   },
   {
+   "id": "ecdd81a0c08f9506",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Scientist Intern - Machine Learning for Robust 3D Perception",
    "company": "Meta",
    "location": "Redmond, WA",
@@ -498,6 +855,9 @@
    "phd": false
   },
   {
+   "id": "87ee08f25b5ec276",
+   "pri": "California",
+   "src": "simplify",
    "title": "Battery Engineer Intern - Battery Systems Engineering",
    "company": "Meta",
    "location": "Sunnyvale, CA",
@@ -507,6 +867,9 @@
    "phd": false
   },
   {
+   "id": "02fc287166d8f696",
+   "pri": "California",
+   "src": "simplify",
    "title": "Client Security & Data Foundation Software Engineer Intern - BRIC",
    "company": "TikTok",
    "location": "San Jose, CA",
@@ -516,6 +879,9 @@
    "phd": false
   },
   {
+   "id": "239ba6e35c5716f4",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Scientist Intern - Spatial-temporal Consistent 4D Generation",
    "company": "Meta",
    "location": "Redmond, WA",
@@ -525,6 +891,21 @@
    "phd": false
   },
   {
+   "id": "4c1d7789866b05ee",
+   "pri": "California",
+   "src": "ashby",
+   "title": "Software Engineer, Intern (Summer 2027)",
+   "company": "Benchling",
+   "location": "San Francisco, CA | United States | Remote",
+   "url": "https://jobs.ashbyhq.com/benchling/96370d1b-d35e-446b-8e26-dce088860099",
+   "posted": "2026-11-23",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "6efdbb5589c0ab10",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Intern - AI System Architecture Modeling and Performance",
    "company": "Microsoft",
    "location": "Hillsboro, OR",
@@ -534,6 +915,9 @@
    "phd": false
   },
   {
+   "id": "db811232f5097f2b",
+   "pri": "California",
+   "src": "simplify",
    "title": "Software Engineer Intern - SI Hardware Architecture Simulation",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -543,6 +927,9 @@
    "phd": false
   },
   {
+   "id": "c015ee210ab800ec",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Intern - Quantum Applications",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -552,6 +939,9 @@
    "phd": false
   },
   {
+   "id": "2fee5911128a78b1",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Intern - AI /Machine Learning Numerics & Efficiency",
    "company": "Microsoft",
    "location": "Redmond, WA | Mountain View, CA",
@@ -561,6 +951,9 @@
    "phd": false
   },
   {
+   "id": "e0203f1f4c8a9186",
+   "pri": "California",
+   "src": "simplify",
    "title": "AI/ML Engineer Intern - Generative AI",
    "company": "LinkedIn",
    "location": "Mountain View, CA",
@@ -570,6 +963,9 @@
    "phd": false
   },
   {
+   "id": "60d7b764ee9c0a83",
+   "pri": "California",
+   "src": "simplify",
    "title": "AI/ML Engineer Intern",
    "company": "LinkedIn",
    "location": "Mountain View, CA",
@@ -579,6 +975,9 @@
    "phd": false
   },
   {
+   "id": "517d4f16040df1f3",
+   "pri": "California",
+   "src": "simplify",
    "title": "Artificial Intelligence/Machine Learning Engineer Intern - Search and Recommender Systems",
    "company": "LinkedIn",
    "location": "Mountain View, CA",
@@ -588,6 +987,9 @@
    "phd": false
   },
   {
+   "id": "4b7b02c623a10e00",
+   "pri": "",
+   "src": "amazon",
    "title": "Front-End Engineer Internship \u2013 2027 (US)",
    "company": "Amazon",
    "location": "Seattle, Washington, USA",
@@ -597,6 +999,9 @@
    "phd": false
   },
   {
+   "id": "c741f57dcf54ef37",
+   "pri": "NYC",
+   "src": "greenhouse",
    "title": "2027 - AI and People Transformation Intern, NYC",
    "company": "MongoDB",
    "location": "New York City",
@@ -606,6 +1011,9 @@
    "phd": false
   },
   {
+   "id": "ae4168c66640c2a7",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Intern - Multiple Teams",
    "company": "Microsoft",
    "location": "Redmond, WA | Mountain View, CA",
@@ -615,6 +1023,9 @@
    "phd": false
   },
   {
+   "id": "333c2e0730b13388",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Intern - Deep Learning Group",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -624,6 +1035,9 @@
    "phd": false
   },
   {
+   "id": "214e2094b0573ef3",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Intern - AI /Machine Learning Numerics & Efficiency",
    "company": "Microsoft",
    "location": "Redmond, WA | Mountain View, CA",
@@ -633,6 +1047,9 @@
    "phd": false
   },
   {
+   "id": "f6c3f4a2d0633ad2",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Scientist Intern - Physics-Grounded Multimodal Robot Learning",
    "company": "Meta",
    "location": "Redmond, WA",
@@ -642,6 +1059,9 @@
    "phd": false
   },
   {
+   "id": "dc73dda20bee4c8a",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Scientist Intern - AI Agents for Autonomous Laboratories",
    "company": "Meta",
    "location": "Redmond, WA",
@@ -651,6 +1071,9 @@
    "phd": false
   },
   {
+   "id": "67e7416937962b8c",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - Machine Learning for Robotics - PhD",
    "company": "Meta",
    "location": "Burlingame, CA",
@@ -660,6 +1083,9 @@
    "phd": true
   },
   {
+   "id": "9f5cf6dc56d54269",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Intern - Firmware Security",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -669,6 +1095,9 @@
    "phd": false
   },
   {
+   "id": "8bde2d46213fd314",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Intern - AI Software Systems",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -678,6 +1107,9 @@
    "phd": false
   },
   {
+   "id": "c2afc6bec66a2c17",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Intern - Computer Vision and Deep Learning",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -687,6 +1119,9 @@
    "phd": false
   },
   {
+   "id": "fe742c89baad5876",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Intern - Self-Improving & Secure AI Agents",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -696,6 +1131,9 @@
    "phd": false
   },
   {
+   "id": "5e3f088e453edf40",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "2027 Business Systems Engineer Intern",
    "company": "Anduril",
    "location": "Costa Mesa, California, United States",
@@ -705,6 +1143,9 @@
    "phd": false
   },
   {
+   "id": "13e71eb7f272ac27",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - Privacy Innovation Lab",
    "company": "TikTok",
    "location": "San Jose, CA",
@@ -714,6 +1155,9 @@
    "phd": false
   },
   {
+   "id": "549f9cca1dcec1d8",
+   "pri": "NYC",
+   "src": "simplify",
    "title": "Research Intern - Frontier Tuning",
    "company": "Microsoft",
    "location": "Boston, MA | SF | Redmond, WA | NYC | Sunnyvale, CA | Mountain View, CA | Baltimore, MD",
@@ -723,6 +1167,9 @@
    "phd": false
   },
   {
+   "id": "2934414db296a5f5",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "2027 Machine Learning Engineer Intern",
    "company": "Anduril",
    "location": "Santa Ana, California, United States",
@@ -732,6 +1179,9 @@
    "phd": false
   },
   {
+   "id": "27642fc2a021ecd2",
+   "pri": "California",
+   "src": "amazon",
    "title": "Software Development Engineer Intern - Artificial General Intelligence (Summer 2027)",
    "company": "Amazon",
    "location": "Sunnyvale, California, USA",
@@ -741,6 +1191,9 @@
    "phd": false
   },
   {
+   "id": "ccd91ae012135f02",
+   "pri": "California",
+   "src": "simplify",
    "title": "Client Security & Data Foundation Machine Learning Engineer Intern",
    "company": "TikTok",
    "location": "San Jose, CA",
@@ -750,6 +1203,9 @@
    "phd": false
   },
   {
+   "id": "f85dfe627c5064e9",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Scientist Intern - Intelligent Camera Systems",
    "company": "Meta",
    "location": "Redmond, WA",
@@ -759,6 +1215,9 @@
    "phd": false
   },
   {
+   "id": "48432c5bb105ed07",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - Perception - Displays and Graphics",
    "company": "Meta",
    "location": "Sunnyvale, CA",
@@ -768,6 +1227,9 @@
    "phd": false
   },
   {
+   "id": "02ecff794dfea91d",
+   "pri": "NYC",
+   "src": "simplify",
    "title": "Visiting Researcher Intern - AI Mentorship Program",
    "company": "Meta",
    "location": "Seattle, WA | SF | Menlo Park, CA | NYC | Bellevue, WA",
@@ -777,6 +1239,9 @@
    "phd": false
   },
   {
+   "id": "d1c49d5921c58818",
+   "pri": "California",
+   "src": "simplify",
    "title": "Systems & Infrastructure Engineer Intern",
    "company": "LinkedIn",
    "location": "Mountain View, CA",
@@ -786,6 +1251,9 @@
    "phd": false
   },
   {
+   "id": "5fee9dc19b064841",
+   "pri": "",
+   "src": "greenhouse",
    "title": "2027 Mission Operations Engineer Intern",
    "company": "Anduril",
    "location": "Honolulu, Hawaii, United States; Washington, District of Columbia, United States",
@@ -795,6 +1263,9 @@
    "phd": false
   },
   {
+   "id": "7ac649d61d2d03dd",
+   "pri": "California",
+   "src": "simplify",
    "title": "Machine Learning Engineer Intern",
    "company": "TikTok",
    "location": "San Jose, CA",
@@ -804,6 +1275,9 @@
    "phd": false
   },
   {
+   "id": "409c7966c9ac0618",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - Content Ecology - Local Services",
    "company": "TikTok",
    "location": "San Jose, CA",
@@ -813,6 +1287,9 @@
    "phd": false
   },
   {
+   "id": "6b5b4e466f0594f3",
+   "pri": "California",
+   "src": "simplify",
    "title": "Machine Learning Scientist Intern - Local Services",
    "company": "TikTok",
    "location": "San Jose, CA",
@@ -822,6 +1299,9 @@
    "phd": false
   },
   {
+   "id": "3554663edb5e0f86",
+   "pri": "California",
+   "src": "simplify",
    "title": "Software Engineer Intern - Energy Engineering",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -831,6 +1311,9 @@
    "phd": false
   },
   {
+   "id": "126d4c9504f7f9ff",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Intern - Microsoft Research Software-Hardware Co-design",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -840,6 +1323,9 @@
    "phd": false
   },
   {
+   "id": "618ef93f0c9e6ee9",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Intern - AI Coding Agents",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -849,6 +1335,9 @@
    "phd": false
   },
   {
+   "id": "2bee3430550168ad",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Scientist Intern - Diffractive Optics",
    "company": "Meta",
    "location": "Redmond, WA",
@@ -858,6 +1347,21 @@
    "phd": false
   },
   {
+   "id": "f0297181b75b2c8d",
+   "pri": "California",
+   "src": "hackernews",
+   "title": "PD Data Sciences & Analytics (Intern)",
+   "company": "Genentech",
+   "location": "ONSITE (South San Francisco, CA USA)",
+   "url": "https://news.ycombinator.com/item?id=50477398",
+   "posted": "2026-11-13",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "50110245c740eef9",
+   "pri": "",
+   "src": "amazon",
    "title": "2027 Applied Science Internship - Robotics - United States",
    "company": "Amazon",
    "location": "North Reading, Massachusetts, USA",
@@ -867,6 +1371,33 @@
    "phd": false
   },
   {
+   "id": "9195fe1d47479bc7",
+   "pri": "California",
+   "src": "lever",
+   "title": "Data Scientist Intern [Summer 2027]",
+   "company": "Zoox",
+   "location": "Foster City, CA | United States",
+   "url": "https://jobs.lever.co/zoox/0f42ac76-3821-4805-8b59-446477d1e1db",
+   "posted": "2026-11-12",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "b79655ab3caa64b9",
+   "pri": "California",
+   "src": "lever",
+   "title": "Systems & Safety Engineering Intern [Summer 2027]",
+   "company": "Zoox",
+   "location": "Foster City, CA | United States",
+   "url": "https://jobs.lever.co/zoox/442845d1-33b0-4801-a553-7fd9b806e46f",
+   "posted": "2026-11-12",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "d14623a4e676fcb6",
+   "pri": "California",
+   "src": "simplify",
    "title": "Software Engineer Intern - TikTok Search",
    "company": "TikTok",
    "location": "San Jose, CA",
@@ -876,6 +1407,9 @@
    "phd": false
   },
   {
+   "id": "ba46327e9f5b1d05",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern",
    "company": "Meta",
    "location": "Menlo Park, CA",
@@ -885,6 +1419,9 @@
    "phd": false
   },
   {
+   "id": "e99d3d6f1489eb02",
+   "pri": "California",
+   "src": "simplify",
    "title": "Machine Learning Engineer Intern",
    "company": "TikTok",
    "location": "San Jose, CA",
@@ -894,6 +1431,33 @@
    "phd": false
   },
   {
+   "id": "ca7a9e1aa2ce324e",
+   "pri": "California",
+   "src": "greenhouse",
+   "title": "Anti-Cheat Engineering Intern (Masters/PhD) - Summer 2027",
+   "company": "Riot Games",
+   "location": "Los Angeles, USA",
+   "url": "https://www.riotgames.com/en/work-with-us/job/8356789?gh_jid=8356789",
+   "posted": "2026-11-11",
+   "found": "2026-12-06",
+   "phd": true
+  },
+  {
+   "id": "8f4c0acb94c5f4db",
+   "pri": "California",
+   "src": "greenhouse",
+   "title": "Machine Learning Engineering Intern (Masters/PhD) - Summer 2027",
+   "company": "Riot Games",
+   "location": "Los Angeles, USA",
+   "url": "https://www.riotgames.com/en/work-with-us/job/8356771?gh_jid=8356771",
+   "posted": "2026-11-11",
+   "found": "2026-12-06",
+   "phd": true
+  },
+  {
+   "id": "8f6192547b11b5df",
+   "pri": "NYC",
+   "src": "simplify",
    "title": "Research Scientist Intern - LLM Memory and Skills",
    "company": "Meta",
    "location": "Seattle, WA | NYC | Bellevue, WA",
@@ -903,6 +1467,9 @@
    "phd": false
   },
   {
+   "id": "57f956e1d1d9e1f8",
+   "pri": "California",
+   "src": "simplify",
    "title": "Mobile Application Developer Intern",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -912,6 +1479,45 @@
    "phd": false
   },
   {
+   "id": "f1e3318db96574d4",
+   "pri": "California",
+   "src": "ashby",
+   "title": "Hardware In Loop (HIL) Software Engineer Intern - Winter 2027",
+   "company": "Skydio",
+   "location": "San Mateo, California, United States | United States | Remote",
+   "url": "https://jobs.ashbyhq.com/skydio/add7fd86-78e6-483e-98cd-cdfc1029fded",
+   "posted": "2026-11-10",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "5ecd87908c7bffeb",
+   "pri": "California",
+   "src": "ashby",
+   "title": "Middleware Software Engineer Intern - Summer 2027",
+   "company": "Skydio",
+   "location": "San Mateo, California, United States | United States | Remote",
+   "url": "https://jobs.ashbyhq.com/skydio/c85af510-9fe4-4167-a914-c3ab344bef03",
+   "posted": "2026-11-10",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "a280d63e4377af80",
+   "pri": "California",
+   "src": "greenhouse",
+   "title": "Data Engineering Intern - Summer 2027",
+   "company": "Riot Games",
+   "location": "Los Angeles, USA",
+   "url": "https://www.riotgames.com/en/work-with-us/job/8356716?gh_jid=8356716",
+   "posted": "2026-11-10",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "fa3f5a248f801d68",
+   "pri": "",
+   "src": "lever",
    "title": "Software Engineer, Internship - Connectivity Platform and Product",
    "company": "Palantir",
    "location": "Denver, CO | United States",
@@ -921,6 +1527,9 @@
    "phd": false
   },
   {
+   "id": "ac871b3cebe7a918",
+   "pri": "California",
+   "src": "simplify",
    "title": "Performance Engineering Intern - Platform Performance and Power",
    "company": "NVIDIA",
    "location": "Canada | Santa Clara, CA | United States",
@@ -930,6 +1539,9 @@
    "phd": false
   },
   {
+   "id": "cbf12a797103ac54",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - AI Core Machine Learning",
    "company": "Meta",
    "location": "Menlo Park, CA | Sunnyvale, CA",
@@ -939,6 +1551,9 @@
    "phd": false
   },
   {
+   "id": "9a9ac4710fd9caa8",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - Foundation Model Optimization",
    "company": "Meta",
    "location": "Burlingame, CA | Menlo Park, CA | Sunnyvale, CA",
@@ -948,6 +1563,9 @@
    "phd": false
   },
   {
+   "id": "5bfd91a83a200e0d",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - Audio Systems",
    "company": "Meta",
    "location": "Sunnyvale, CA",
@@ -957,6 +1575,9 @@
    "phd": false
   },
   {
+   "id": "9c5f8e6a5c18c61f",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Intern - Neural Network Training and Hardware-Software Co-Design",
    "company": "Meta",
    "location": "Redmond, WA",
@@ -966,6 +1587,9 @@
    "phd": false
   },
   {
+   "id": "d6cbef6543d2e49d",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Engineer Intern",
    "company": "TikTok",
    "location": "San Jose, CA",
@@ -975,6 +1599,21 @@
    "phd": false
   },
   {
+   "id": "50a7e17b69167536",
+   "pri": "California",
+   "src": "ashby",
+   "title": "Systems Engineering Intern",
+   "company": "Skydio",
+   "location": "San Mateo, California, United States | United States | Remote",
+   "url": "https://jobs.ashbyhq.com/skydio/33f1f123-8cec-4e6a-b125-e8831603a62a",
+   "posted": "2026-11-09",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "c071288091ffe932",
+   "pri": "California",
+   "src": "simplify",
    "title": "Systems Research Intern - Observability",
    "company": "NVIDIA",
    "location": "Canada | Santa Clara, CA | United States",
@@ -984,6 +1623,9 @@
    "phd": false
   },
   {
+   "id": "51602cbd7cc3a3d4",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Intern - Next-Generation AI Agents",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -993,6 +1635,9 @@
    "phd": false
   },
   {
+   "id": "f0300ae363dad5e6",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Scientist Intern - Computational Photography & Computer Vision",
    "company": "Meta",
    "location": "Redmond, WA",
@@ -1002,6 +1647,9 @@
    "phd": false
   },
   {
+   "id": "f06b3ea3ca2f5dfa",
+   "pri": "",
+   "src": "simplify",
    "title": "Data Operations Intern",
    "company": "TikTok",
    "location": "LA",
@@ -1011,6 +1659,9 @@
    "phd": false
   },
   {
+   "id": "23b4c52f87e1cdce",
+   "pri": "California",
+   "src": "simplify",
    "title": "Software Engineer Intern",
    "company": "TikTok",
    "location": "San Jose, CA",
@@ -1020,6 +1671,9 @@
    "phd": false
   },
   {
+   "id": "2df344e78c1c31e5",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Engineer Intern",
    "company": "TikTok",
    "location": "San Jose, CA",
@@ -1029,6 +1683,9 @@
    "phd": false
   },
   {
+   "id": "158c57d8ef64db9e",
+   "pri": "California",
+   "src": "simplify",
    "title": "Software Engineer Intern - SI Reinforcement Learning",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -1038,6 +1695,21 @@
    "phd": false
   },
   {
+   "id": "fd90ba40e89ede31",
+   "pri": "California",
+   "src": "lever",
+   "title": "Data Science Intern [Summer 2027]",
+   "company": "Zoox",
+   "location": "Foster City, CA | Boston, MA | United States",
+   "url": "https://jobs.lever.co/zoox/85c6aec7-8da2-445d-9c4d-812365dbce97",
+   "posted": "2026-11-06",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "7ec55a24ce4de6a6",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "2027 Summer Intern, BS/MS, Software Engineer, Multiverse",
    "company": "Waymo",
    "location": "San Francisco, California, USA",
@@ -1047,6 +1719,9 @@
    "phd": false
   },
   {
+   "id": "42592fe4ab16a4b3",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "2027 Summer Intern, Machine Learning, MS/PhD, Simulation Realism (World Model)",
    "company": "Waymo",
    "location": "Mountain View, California, United States",
@@ -1056,6 +1731,9 @@
    "phd": true
   },
   {
+   "id": "1f8fe876c0299927",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "2027 Summer Intern, PhD, Machine Learning - Generative World Models & Controllable Simulation",
    "company": "Waymo",
    "location": "Mountain View, California, United States",
@@ -1065,6 +1743,9 @@
    "phd": true
   },
   {
+   "id": "e1818b76882a2d7d",
+   "pri": "California",
+   "src": "simplify",
    "title": "Software Engineer Intern - SI Reinforcement Learning",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -1074,6 +1755,21 @@
    "phd": false
   },
   {
+   "id": "c16fa737c399370f",
+   "pri": "California",
+   "src": "ashby",
+   "title": "UX Product Design Intern",
+   "company": "Skydio",
+   "location": "San Mateo, California, United States | United States | Remote",
+   "url": "https://jobs.ashbyhq.com/skydio/1f3826bd-12da-41c5-a8ad-7b4efc9483b1",
+   "posted": "2026-11-06",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "7155b31256b4ee4b",
+   "pri": "NYC",
+   "src": "ashby",
    "title": "Software Engineering Intern, Frontend (Summer 2027)",
    "company": "Notion",
    "location": "New York, New York | San Francisco, California | United States | Remote",
@@ -1083,6 +1779,9 @@
    "phd": false
   },
   {
+   "id": "2f6747f06415db7d",
+   "pri": "NYC",
+   "src": "ashby",
    "title": "Software Engineering Intern, iOS (Summer 2027)",
    "company": "Notion",
    "location": "New York, New York | United States",
@@ -1092,6 +1791,9 @@
    "phd": false
   },
   {
+   "id": "240c9ed5cca8e567",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - Synthetic Data for Computer Use Agents",
    "company": "Meta",
    "location": "Menlo Park, CA",
@@ -1101,6 +1803,9 @@
    "phd": false
   },
   {
+   "id": "bee109e13391f4d9",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - Generative AI & 3D Generation",
    "company": "Meta",
    "location": "Burlingame, CA",
@@ -1110,6 +1815,9 @@
    "phd": false
   },
   {
+   "id": "60b30a7623384daa",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - Robotics Foundation Models - Agentic RL",
    "company": "Meta",
    "location": "Menlo Park, CA",
@@ -1119,6 +1827,9 @@
    "phd": false
   },
   {
+   "id": "8b5aee1d33f2f9c6",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - AI Agents and Machine Learning",
    "company": "Meta",
    "location": "Menlo Park, CA | Sunnyvale, CA",
@@ -1128,6 +1839,9 @@
    "phd": false
   },
   {
+   "id": "18dfb0129d2c30e0",
+   "pri": "NYC",
+   "src": "greenhouse",
    "title": "AI Research Intern (PhD)",
    "company": "Duolingo",
    "location": "New York, NY; Pittsburgh, PA",
@@ -1137,6 +1851,9 @@
    "phd": true
   },
   {
+   "id": "1c8e50876c4720d3",
+   "pri": "California",
+   "src": "amazon",
    "title": "2027 Quantum Science Internship - Masters, Quantum Technologies team",
    "company": "Amazon",
    "location": "Pasadena, California, USA",
@@ -1146,6 +1863,9 @@
    "phd": false
   },
   {
+   "id": "30c7be684f9839cd",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - Monetization Technology - Ads Core",
    "company": "TikTok",
    "location": "San Jose, CA",
@@ -1155,6 +1875,9 @@
    "phd": false
   },
   {
+   "id": "ab2ac82ac087f481",
+   "pri": "California",
+   "src": "simplify",
    "title": "Machine Learning Engineer Intern",
    "company": "PayPal",
    "location": "San Jose, CA",
@@ -1164,6 +1887,9 @@
    "phd": false
   },
   {
+   "id": "9be9f3a206c2afd7",
+   "pri": "California",
+   "src": "simplify",
    "title": "Software Engineer Intern",
    "company": "PayPal",
    "location": "Austin, TX | San Jose, CA | Chicago, IL | Omaha, NE | Scottsdale, AZ",
@@ -1173,6 +1899,9 @@
    "phd": false
   },
   {
+   "id": "27fc90cee8e7bb78",
+   "pri": "California",
+   "src": "simplify",
    "title": "Mobile Engineer Intern",
    "company": "PayPal",
    "location": "Austin, TX | San Jose, CA | Chicago, IL | Omaha, NE | Scottsdale, AZ",
@@ -1182,6 +1911,9 @@
    "phd": false
   },
   {
+   "id": "1898a514704cfe2f",
+   "pri": "California",
+   "src": "simplify",
    "title": "Data Scientist Intern",
    "company": "PayPal",
    "location": "San Jose, CA",
@@ -1191,6 +1923,9 @@
    "phd": false
   },
   {
+   "id": "027f1789551c2dd1",
+   "pri": "California",
+   "src": "simplify",
    "title": "Machine Learning Engineer PhD Intern",
    "company": "PayPal",
    "location": "San Jose, CA",
@@ -1200,6 +1935,9 @@
    "phd": true
   },
   {
+   "id": "52fce3d7c0e8ac53",
+   "pri": "California",
+   "src": "simplify",
    "title": "Machine Learning Engineer PhD Intern",
    "company": "PayPal",
    "location": "San Jose, CA",
@@ -1209,6 +1947,9 @@
    "phd": true
   },
   {
+   "id": "0f732b74718de5f7",
+   "pri": "California",
+   "src": "simplify",
    "title": "Software Engineer Intern",
    "company": "PayPal",
    "location": "Austin, TX | San Jose, CA | Chicago, IL | Omaha, NE | Scottsdale, AZ",
@@ -1218,6 +1959,9 @@
    "phd": false
   },
   {
+   "id": "4277f55771326cd0",
+   "pri": "California",
+   "src": "simplify",
    "title": "Data Scientist Intern",
    "company": "PayPal",
    "location": "San Jose, CA",
@@ -1227,6 +1971,9 @@
    "phd": false
   },
   {
+   "id": "62063ad58fb211c5",
+   "pri": "California",
+   "src": "simplify",
    "title": "Machine Learning Engineer Intern",
    "company": "PayPal",
    "location": "San Jose, CA",
@@ -1236,6 +1983,9 @@
    "phd": false
   },
   {
+   "id": "c267d0b88eac0e0b",
+   "pri": "California",
+   "src": "simplify",
    "title": "Mobile Engineer Intern",
    "company": "PayPal",
    "location": "Austin, TX | San Jose, CA | Chicago, IL | Omaha, NE | Scottsdale, AZ",
@@ -1245,6 +1995,9 @@
    "phd": false
   },
   {
+   "id": "afd2a4598be45204",
+   "pri": "NYC",
+   "src": "lever",
    "title": "Software Engineer, Internship - Sovereign AI Systems",
    "company": "Palantir",
    "location": "New York, NY | United States",
@@ -1254,6 +2007,9 @@
    "phd": false
   },
   {
+   "id": "7cb78c9823a29836",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research and Engineering Intern - Agentic Systems Intelligence",
    "company": "NVIDIA",
    "location": "Austin, TX | Redmond, WA | Santa Clara, CA",
@@ -1263,6 +2019,9 @@
    "phd": false
   },
   {
+   "id": "5a16ec3e1ba513b6",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Intern - Multiple Teams",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -1272,6 +2031,9 @@
    "phd": false
   },
   {
+   "id": "a4e85bf095d32cb4",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - Monetization Ranking & AI Foundations",
    "company": "Meta",
    "location": "Menlo Park, CA | Sunnyvale, CA",
@@ -1281,6 +2043,9 @@
    "phd": false
   },
   {
+   "id": "8cd7a1a47fd707f6",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Scientist Intern - Generative AI & Computational Photography",
    "company": "Meta",
    "location": "Redmond, WA",
@@ -1290,6 +2055,9 @@
    "phd": false
   },
   {
+   "id": "2a5d888771c18555",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Scientist Intern - AI Maps",
    "company": "Meta",
    "location": "Seattle, WA",
@@ -1299,6 +2067,9 @@
    "phd": false
   },
   {
+   "id": "2c0b23b950e1617c",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - Generative AI & Computational Photography",
    "company": "Meta",
    "location": "Cambridge, MA | Burlingame, CA | Redmond, WA | Sunnyvale, CA",
@@ -1308,6 +2079,9 @@
    "phd": false
   },
   {
+   "id": "fe7c055a0dad9c97",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Scientist Intern - Spatial Reasoning & Localization",
    "company": "Meta",
    "location": "Boston, MA | Redmond, WA",
@@ -1317,6 +2091,9 @@
    "phd": false
   },
   {
+   "id": "77bb3678c0441912",
+   "pri": "",
+   "src": "simplify",
    "title": "Talent Analytics & Assessment Science Intern",
    "company": "Procter & Gamble",
    "location": "Cincinnati, OH",
@@ -1326,6 +2103,9 @@
    "phd": false
   },
   {
+   "id": "34e29e9351e4b128",
+   "pri": "NYC",
+   "src": "lever",
    "title": "Software Engineer, Internship - Connectivity Platform and Product",
    "company": "Palantir",
    "location": "New York, NY | United States",
@@ -1335,6 +2115,9 @@
    "phd": false
   },
   {
+   "id": "4afdbb1d6c3cbd2a",
+   "pri": "NYC",
+   "src": "lever",
    "title": "Software Engineer, Internship - Data Connectors",
    "company": "Palantir",
    "location": "New York, NY | United States",
@@ -1344,6 +2127,9 @@
    "phd": false
   },
   {
+   "id": "6209494a329055ea",
+   "pri": "California",
+   "src": "simplify",
    "title": "Deep Learning Scientist Intern - LLM, Multimodal and Agentic AI",
    "company": "NVIDIA",
    "location": "Canada | Santa Clara, CA | United States",
@@ -1353,6 +2139,9 @@
    "phd": false
   },
   {
+   "id": "43c4364d071e207c",
+   "pri": "NYC",
+   "src": "greenhouse",
    "title": "PhD Intern, Software Engineer - Interaction Design (2027)",
    "company": "Figma",
    "location": "San Francisco, CA \u2022 New York, NY",
@@ -1362,6 +2151,9 @@
    "phd": true
   },
   {
+   "id": "fcba9479967ece23",
+   "pri": "California",
+   "src": "simplify",
    "title": "Machine Learning Engineer Intern",
    "company": "TikTok",
    "location": "San Jose, CA",
@@ -1371,6 +2163,9 @@
    "phd": false
   },
   {
+   "id": "f0843714ad9267bb",
+   "pri": "NYC",
+   "src": "simplify",
    "title": "Research Scientist Intern - PAR Safety Evals and Red Teaming",
    "company": "Meta",
    "location": "Menlo Park, CA | NYC",
@@ -1380,6 +2175,9 @@
    "phd": false
   },
   {
+   "id": "d5d7a590f9a88f41",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - FM Quality ML",
    "company": "Meta",
    "location": "Menlo Park, CA",
@@ -1389,6 +2187,9 @@
    "phd": false
   },
   {
+   "id": "4c54a311d79aa02f",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - GenAI Safety",
    "company": "Meta",
    "location": "SF | Menlo Park, CA",
@@ -1398,6 +2199,9 @@
    "phd": false
   },
   {
+   "id": "b879d9563debcfaf",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - Ads Quality - PhD",
    "company": "Meta",
    "location": "Menlo Park, CA",
@@ -1407,6 +2211,45 @@
    "phd": true
   },
   {
+   "id": "a92b840df262e0d7",
+   "pri": "California",
+   "src": "lever",
+   "title": "Information Technology & Applications Intern [Summer 2027]",
+   "company": "Zoox",
+   "location": "Foster City, CA | United States",
+   "url": "https://jobs.lever.co/zoox/f35b2447-360f-4945-8ae8-16870e8d7558",
+   "posted": "2026-11-02",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "6e33c25633d42345",
+   "pri": "California",
+   "src": "greenhouse",
+   "title": "Backend Software Engineer - University Graduate 2027",
+   "company": "Verkada",
+   "location": "San Mateo, CA United States",
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/5280545007",
+   "posted": "2026-11-02",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "5dee95f8ffc92e30",
+   "pri": "NYC",
+   "src": "hackernews",
+   "title": "Early-Career AI Engineers \u2013 Full-Stack, Data Science, Infrastructure/DevOps (10 openings) (Intern)",
+   "company": "United Risk",
+   "location": "New York, NY | HYBRID (2 days/week in office)",
+   "url": "https://news.ycombinator.com/item?id=50338822",
+   "posted": "2026-11-02",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "3badea9c6b5c1597",
+   "pri": "California",
+   "src": "simplify",
    "title": "Math Libraries Intern",
    "company": "NVIDIA",
    "location": "Canada | Santa Clara, CA | United States",
@@ -1416,6 +2259,9 @@
    "phd": false
   },
   {
+   "id": "a47d941b46054d2d",
+   "pri": "",
+   "src": "simplify",
    "title": "AI Compiler and Kernel Intern",
    "company": "NVIDIA",
    "location": "Austin, TX",
@@ -1425,6 +2271,9 @@
    "phd": false
   },
   {
+   "id": "2bec23f7aa443b94",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Intern - Coding Agents & Post-Training Optimization",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -1434,6 +2283,9 @@
    "phd": false
   },
   {
+   "id": "838d5669250ff070",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Intern - Foundational Models & Agent",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -1443,6 +2295,9 @@
    "phd": false
   },
   {
+   "id": "5fe19dbdffe5d267",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Intern - Speech Processing",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -1452,6 +2307,9 @@
    "phd": false
   },
   {
+   "id": "85424e368aa48336",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Scientist Intern - Robotic Control Policy",
    "company": "Meta",
    "location": "Redmond, WA",
@@ -1461,6 +2319,33 @@
    "phd": false
   },
   {
+   "id": "0c7c4cc30bfd651d",
+   "pri": "",
+   "src": "hackernews",
+   "title": "AI Engineer Intern",
+   "company": "CNH",
+   "location": "Tempe, AZ, USA | ON-SITE",
+   "url": "https://news.ycombinator.com/item?id=50339641",
+   "posted": "2026-11-02",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "b429c99fb6bb6ec4",
+   "pri": "California",
+   "src": "ashby",
+   "title": "Research Intern",
+   "company": "Sierra",
+   "location": "San Francisco, CA | United States",
+   "url": "https://jobs.ashbyhq.com/Sierra/ef896ee9-e903-4a1f-84c2-537373cb9081",
+   "posted": "2026-10-31",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "da492b9d78f119e4",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - Video Recsys",
    "company": "Meta",
    "location": "Menlo Park, CA",
@@ -1470,6 +2355,45 @@
    "phd": false
   },
   {
+   "id": "ed59ada30234fcb0",
+   "pri": "California",
+   "src": "lever",
+   "title": "PhD Software Engineer Intern, Autonomy Software [Summer 2027]",
+   "company": "Zoox",
+   "location": "Foster City, CA | United States",
+   "url": "https://jobs.lever.co/zoox/7b20b929-d9a4-4995-a472-16cd4925a877",
+   "posted": "2026-10-30",
+   "found": "2026-12-06",
+   "phd": true
+  },
+  {
+   "id": "5e10124d625b85e6",
+   "pri": "California",
+   "src": "lever",
+   "title": "Software Engineer Intern, Software Platforms & Product [Summer 2027]",
+   "company": "Zoox",
+   "location": "Foster City, CA | United States",
+   "url": "https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520",
+   "posted": "2026-10-30",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "c8dea7570e6ea744",
+   "pri": "California",
+   "src": "lever",
+   "title": "Software Engineer Intern, Software Systems [Summer 2027]",
+   "company": "Zoox",
+   "location": "Foster City, CA | United States",
+   "url": "https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20",
+   "posted": "2026-10-30",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "51aa2771abc9db32",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "2027 Summer Intern, PhD, Research Scientist Intern",
    "company": "Waymo",
    "location": "Mountain View, CA, USA",
@@ -1479,6 +2403,9 @@
    "phd": true
   },
   {
+   "id": "f4c95d9eb245aa49",
+   "pri": "NYC",
+   "src": "greenhouse",
    "title": "Master's Machine Learning Engineer, Intern",
    "company": "Stripe",
    "location": "San Francisco, New York City, Seattle",
@@ -1488,6 +2415,9 @@
    "phd": false
   },
   {
+   "id": "1bc688c1ea3670b5",
+   "pri": "NYC",
+   "src": "greenhouse",
    "title": "PhD Machine Learning Engineer, Intern",
    "company": "Stripe",
    "location": "San Francisco, New York City, Seattle",
@@ -1497,6 +2427,9 @@
    "phd": true
   },
   {
+   "id": "cc21a9cd7e2f92bd",
+   "pri": "NYC",
+   "src": "simplify",
    "title": "Research Intern - Office of Applied Research",
    "company": "Microsoft",
    "location": "Redmond, WA | NYC",
@@ -1506,6 +2439,9 @@
    "phd": false
   },
   {
+   "id": "8555f0a556b20ba1",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Scientist Intern - Photorealistic Telepresence",
    "company": "Meta",
    "location": "Redmond, WA | Pittsburgh, PA",
@@ -1515,6 +2451,9 @@
    "phd": false
   },
   {
+   "id": "f44e8a448ef1f0f9",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - Photorealistic Telepresence - PhD",
    "company": "Meta",
    "location": "Burlingame, CA",
@@ -1524,6 +2463,9 @@
    "phd": true
   },
   {
+   "id": "ab31babd7d703350",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - Computer Vision - Video Intelligence",
    "company": "Meta",
    "location": "Menlo Park, CA",
@@ -1533,6 +2475,9 @@
    "phd": false
   },
   {
+   "id": "c5945217fba1e1e9",
+   "pri": "",
+   "src": "amazon",
    "title": "Software Development Engineer Intern, Machine Learning/Automated Reasoning- Summer 2027",
    "company": "Amazon",
    "location": "Seattle, Washington, USA",
@@ -1542,6 +2487,9 @@
    "phd": false
   },
   {
+   "id": "f9f3db587e0beb31",
+   "pri": "",
+   "src": "simplify",
    "title": "Compiler Software Engineer Intern",
    "company": "NVIDIA",
    "location": "Redmond, WA",
@@ -1551,6 +2499,9 @@
    "phd": false
   },
   {
+   "id": "0d81d8b133138cb9",
+   "pri": "California",
+   "src": "simplify",
    "title": "VLSI CAD Timing Intern - Applied AI",
    "company": "NVIDIA",
    "location": "Santa Clara, CA | United States",
@@ -1560,6 +2511,9 @@
    "phd": false
   },
   {
+   "id": "7ef95cc1c33739b5",
+   "pri": "",
+   "src": "simplify",
    "title": "Applied Science PhD Intern",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -1569,6 +2523,9 @@
    "phd": true
   },
   {
+   "id": "f73e75bdc8cf3080",
+   "pri": "",
+   "src": "simplify",
    "title": "Applied Scientist Intern",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -1578,6 +2535,9 @@
    "phd": false
   },
   {
+   "id": "9ec3fe3f2ab41eab",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Scientist Intern - Multiple Teams",
    "company": "Meta",
    "location": "Seattle, WA | Bellevue, WA",
@@ -1587,6 +2547,9 @@
    "phd": false
   },
   {
+   "id": "4c3039c3e8aabbf8",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - ML Innovation for Products",
    "company": "Meta",
    "location": "Menlo Park, CA | Sunnyvale, CA",
@@ -1596,6 +2559,9 @@
    "phd": false
   },
   {
+   "id": "93311242038ce90f",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Intern - MSR Systems Research Group",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -1605,6 +2571,9 @@
    "phd": false
   },
   {
+   "id": "5296f52181c8c280",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Intern - Machine Learning and Optimization",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -1614,6 +2583,9 @@
    "phd": false
   },
   {
+   "id": "35c332cc91d2047b",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - Ads Recommendations",
    "company": "Meta",
    "location": "Menlo Park, CA",
@@ -1623,6 +2595,9 @@
    "phd": false
   },
   {
+   "id": "4166c94e2e843ab6",
+   "pri": "NYC",
+   "src": "greenhouse",
    "title": "PhD Intern, Security Engineer (2027)",
    "company": "Figma",
    "location": "San Francisco, CA \u2022 New York, NY",
@@ -1632,6 +2607,9 @@
    "phd": true
   },
   {
+   "id": "ad278210cf76fdaf",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "2027 Summer Intern, MS/PhD, Sensor Performance Engineer Intern",
    "company": "Waymo",
    "location": "Mountain View, CA, USA ",
@@ -1641,6 +2619,9 @@
    "phd": true
   },
   {
+   "id": "7e4644fc6f39e711",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - Search",
    "company": "Meta",
    "location": "Menlo Park, CA",
@@ -1650,6 +2631,9 @@
    "phd": false
   },
   {
+   "id": "bce171015ae20593",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - Video Generation Self-Improvement",
    "company": "Meta",
    "location": "Seattle, WA | Menlo Park, CA",
@@ -1659,6 +2643,9 @@
    "phd": false
   },
   {
+   "id": "f39db438d083ba1c",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - User Modeling and Reinforcement Learning",
    "company": "Meta",
    "location": "Menlo Park, CA | Bellevue, WA",
@@ -1668,6 +2655,9 @@
    "phd": false
   },
   {
+   "id": "0601438d35a3bf10",
+   "pri": "NYC",
+   "src": "simplify",
    "title": "Research Scientist Intern - Ranking & Recommendations",
    "company": "Meta",
    "location": "Menlo Park, CA | NYC | Bellevue, WA",
@@ -1677,6 +2667,9 @@
    "phd": false
   },
   {
+   "id": "3bc7904828db09c2",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Scientist Intern - Neural Representations Compression",
    "company": "Meta",
    "location": "Redmond, WA",
@@ -1686,6 +2679,9 @@
    "phd": false
   },
   {
+   "id": "1f8cab4fd468e38d",
+   "pri": "NYC",
+   "src": "simplify",
    "title": "Research Scientist Intern - AI Research - Speech & Audio",
    "company": "Meta",
    "location": "Menlo Park, CA | NYC",
@@ -1695,6 +2691,9 @@
    "phd": false
   },
   {
+   "id": "6bfec5f1e9fa38a0",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - Computer Vision - Video Intelligence",
    "company": "Meta",
    "location": "Menlo Park, CA | Bellevue, WA",
@@ -1704,6 +2703,9 @@
    "phd": false
   },
   {
+   "id": "2a6730f71617a194",
+   "pri": "",
+   "src": "amazon",
    "title": "Network Development Engineer Intern, 2027 Summer",
    "company": "Amazon",
    "location": "Seattle, Washington, USA",
@@ -1713,6 +2715,9 @@
    "phd": false
   },
   {
+   "id": "92d13962867af363",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - Generative Recommendation Systems",
    "company": "Meta",
    "location": "Menlo Park, CA",
@@ -1722,6 +2727,9 @@
    "phd": false
   },
   {
+   "id": "be208ae4d97f4b75",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - Robotics",
    "company": "Meta",
    "location": "Burlingame, CA",
@@ -1731,6 +2739,9 @@
    "phd": false
   },
   {
+   "id": "22f2af7bc730eb36",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - Audio AI",
    "company": "Meta",
    "location": "Menlo Park, CA | Bellevue, WA",
@@ -1740,6 +2751,9 @@
    "phd": false
   },
   {
+   "id": "a179ccf3bfb2c909",
+   "pri": "California",
+   "src": "simplify",
    "title": "Battery Engineering Intern",
    "company": "Meta",
    "location": "Sunnyvale, CA",
@@ -1749,6 +2763,9 @@
    "phd": false
   },
   {
+   "id": "dec1eaa93e887c17",
+   "pri": "",
+   "src": "simplify",
    "title": "AI Researcher Intern",
    "company": "Atlassian",
    "location": "Seattle, WA | SF",
@@ -1758,6 +2775,9 @@
    "phd": false
   },
   {
+   "id": "4b9f76daf8affae8",
+   "pri": "",
+   "src": "simplify",
    "title": "AI Research Intern",
    "company": "Atlassian",
    "location": "SF",
@@ -1767,6 +2787,9 @@
    "phd": false
   },
   {
+   "id": "2e045d8055e4c43d",
+   "pri": "California",
+   "src": "amazon",
    "title": "Tech Ops Engineer Intern, 2027 Tech Ops Intern",
    "company": "Amazon",
    "location": "San Diego, California, USA",
@@ -1776,6 +2799,45 @@
    "phd": false
   },
   {
+   "id": "1987cd6d3bae0a2f",
+   "pri": "California",
+   "src": "ashby",
+   "title": "PhD Autonomy Engineer Intern - Deep Learning / Computer Vision, 2027",
+   "company": "Skydio",
+   "location": "San Mateo, California, United States | United States",
+   "url": "https://jobs.ashbyhq.com/skydio/f1a72f5b-6157-47c1-8de9-379a32c7419f",
+   "posted": "2026-10-25",
+   "found": "2026-12-06",
+   "phd": true
+  },
+  {
+   "id": "da91b0eecafa6581",
+   "pri": "California",
+   "src": "ashby",
+   "title": "PhD Autonomy Engineer Intern, 2027",
+   "company": "Skydio",
+   "location": "San Mateo, California, United States | United States",
+   "url": "https://jobs.ashbyhq.com/skydio/fe26fdf8-15b2-44e6-8e43-ace13431453c",
+   "posted": "2026-10-25",
+   "found": "2026-12-06",
+   "phd": true
+  },
+  {
+   "id": "5202d0eb3c8088d7",
+   "pri": "California",
+   "src": "ashby",
+   "title": "Autonomy Engineer Intern, 2027",
+   "company": "Skydio",
+   "location": "San Mateo, California, United States | United States",
+   "url": "https://jobs.ashbyhq.com/skydio/d39c46ce-a4e9-45d2-99bf-17e3b7dac34b",
+   "posted": "2026-10-25",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "5f913ebd07794eb2",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
    "company": "Waymo",
    "location": "San Francisco, CA, USA",
@@ -1785,6 +2847,9 @@
    "phd": true
   },
   {
+   "id": "6d84512008b78076",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "2027 Summer Intern, MS/PhD, Software Engineer, ML Frameworks and Efficiency",
    "company": "Waymo",
    "location": "Mountain View, CA, USA",
@@ -1794,6 +2859,21 @@
    "phd": true
   },
   {
+   "id": "bd3b055ef5c6fb3e",
+   "pri": "California",
+   "src": "ashby",
+   "title": "Embedded Software Engineer Intern - Winter 2027",
+   "company": "Skydio",
+   "location": "San Mateo, California, United States | United States | Remote",
+   "url": "https://jobs.ashbyhq.com/skydio/d79ccbaa-2901-4303-bd90-675db7802366",
+   "posted": "2026-10-23",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "e51ff82d5ee3fbd1",
+   "pri": "NYC",
+   "src": "greenhouse",
    "title": "2027 - Software Engineering Intern, AMER",
    "company": "MongoDB",
    "location": "Austin; New York City; San Francisco",
@@ -1803,6 +2883,9 @@
    "phd": false
   },
   {
+   "id": "df37542458b8c31c",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - Video Recommendations - PhD",
    "company": "Meta",
    "location": "Menlo Park, CA | Bellevue, WA",
@@ -1812,6 +2895,9 @@
    "phd": true
   },
   {
+   "id": "b69db4ae11d02161",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - AI Core Machine Learning",
    "company": "Meta",
    "location": "Seattle, WA | Bellevue, WA | Sunnyvale, CA",
@@ -1821,6 +2907,9 @@
    "phd": false
   },
   {
+   "id": "130c029225e89239",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - Meta Recommendation Systems - Core ML",
    "company": "Meta",
    "location": "Seattle, WA | Menlo Park, CA | Bellevue, WA",
@@ -1830,6 +2919,9 @@
    "phd": false
   },
   {
+   "id": "41dbedeb8f093cf8",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - Meta Recommendation Systems - PhD",
    "company": "Meta",
    "location": "Menlo Park, CA",
@@ -1839,6 +2931,9 @@
    "phd": true
   },
   {
+   "id": "6de866055c7b9c1b",
+   "pri": "",
+   "src": "amazon",
    "title": "Software Development Engineer Intern, Amazon Leo - Summer 2027 (USA)",
    "company": "Amazon",
    "location": "Redmond, Washington, USA",
@@ -1848,6 +2943,9 @@
    "phd": false
   },
   {
+   "id": "0302284d9af4846f",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "2027 Summer Intern, PhD, AI Foundations - Recipes",
    "company": "Waymo",
    "location": "Mountain View, CA, USA",
@@ -1857,6 +2955,9 @@
    "phd": true
   },
   {
+   "id": "2874267cf565e46d",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "Undergrad Software Engineering Intern (Grad Year: Spring 2028)",
    "company": "Twitch",
    "location": "San Francisco, CA",
@@ -1866,6 +2967,9 @@
    "phd": false
   },
   {
+   "id": "0dd7895b516923ea",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "Undergrad Software Engineering Intern (Grad Year: Winter 2027)",
    "company": "Twitch",
    "location": "San Francisco, CA",
@@ -1875,6 +2979,21 @@
    "phd": false
   },
   {
+   "id": "490da31689af530a",
+   "pri": "California",
+   "src": "ashby",
+   "title": "Frontend Software Engineer Intern",
+   "company": "Skydio",
+   "location": "San Mateo, California, United States | United States | Remote",
+   "url": "https://jobs.ashbyhq.com/skydio/89bb6fee-3cd2-4e0b-a1c2-c73de8c1f9bd",
+   "posted": "2026-10-22",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "a178213fdefdbc2f",
+   "pri": "NYC",
+   "src": "lever",
    "title": "Forward Deployed Software Engineer, Internship - Warp Speed",
    "company": "Palantir",
    "location": "New York, NY | United States",
@@ -1884,6 +3003,9 @@
    "phd": false
   },
   {
+   "id": "20c70aae8c341860",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Intern",
    "company": "Microsoft",
    "location": "Redmond, WA | Mountain View, CA",
@@ -1893,6 +3015,9 @@
    "phd": false
   },
   {
+   "id": "0d05f6aed62a9056",
+   "pri": "NYC",
+   "src": "simplify",
    "title": "Research Scientist Intern - Central Applied Science",
    "company": "Meta",
    "location": "Menlo Park, CA | NYC",
@@ -1902,6 +3027,9 @@
    "phd": false
   },
   {
+   "id": "9e6ab4023ffc1881",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Scientist Intern - Feed Recommendations",
    "company": "Meta",
    "location": "Bellevue, WA",
@@ -1911,6 +3039,9 @@
    "phd": false
   },
   {
+   "id": "a6557b58e9ecb59d",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern",
    "company": "Meta",
    "location": "Menlo Park, CA",
@@ -1920,6 +3051,9 @@
    "phd": false
   },
   {
+   "id": "fb697a97acf4bb7a",
+   "pri": "NYC",
+   "src": "simplify",
    "title": "Research Scientist Intern - FAIR - Multimodal Foundations",
    "company": "Meta",
    "location": "Boston, MA | SF | Menlo Park, CA | NYC | Bellevue, WA",
@@ -1929,6 +3063,9 @@
    "phd": false
   },
   {
+   "id": "bd47fba64736b0e2",
+   "pri": "NYC",
+   "src": "simplify",
    "title": "Research Scientist Intern - Multi-Agent Systems and Memory",
    "company": "Meta",
    "location": "Seattle, WA | NYC | Bellevue, WA",
@@ -1938,6 +3075,9 @@
    "phd": false
   },
   {
+   "id": "e205505135b66a6a",
+   "pri": "NYC",
+   "src": "simplify",
    "title": "Research Scientist Intern - Physical Engineering AI",
    "company": "Meta",
    "location": "Seattle, WA | NYC",
@@ -1947,6 +3087,9 @@
    "phd": false
   },
   {
+   "id": "b74da335d28b6f8f",
+   "pri": "NYC",
+   "src": "simplify",
    "title": "Research Scientist Intern - AI Alignment",
    "company": "Meta",
    "location": "Boston, MA | Seattle, WA | SF | Menlo Park, CA | NYC",
@@ -1956,6 +3099,9 @@
    "phd": false
   },
   {
+   "id": "4fdb69b4324e10b7",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Scientist Intern - FAIR Chemistry",
    "company": "Meta",
    "location": "SF",
@@ -1965,6 +3111,9 @@
    "phd": false
   },
   {
+   "id": "5896dd4f99d2bb11",
+   "pri": "",
+   "src": "amazon",
    "title": "System Development Engineer Intern/Co-op, ROBOTICS - 2027",
    "company": "Amazon",
    "location": "North Reading, Massachusetts, USA",
@@ -1974,6 +3123,9 @@
    "phd": false
   },
   {
+   "id": "8bdf71a782101783",
+   "pri": "California",
+   "src": "simplify",
    "title": "Software Engineer Intern",
    "company": "Uber",
    "location": "Seattle, WA | SF | Sunnyvale, CA",
@@ -1983,6 +3135,9 @@
    "phd": false
   },
   {
+   "id": "52039e6c3f99d333",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Intern - Robotic Perception and Learning",
    "company": "NVIDIA",
    "location": "Seattle, WA | Redmond, WA | Santa Clara, CA",
@@ -1992,6 +3147,9 @@
    "phd": false
   },
   {
+   "id": "f41a27fcbff475c8",
+   "pri": "California",
+   "src": "simplify",
    "title": "PhD Research Intern - AI for Climate and Weather Simulation",
    "company": "NVIDIA",
    "location": "Canada | Santa Clara, CA | United States",
@@ -2001,6 +3159,9 @@
    "phd": true
   },
   {
+   "id": "5f06f1164b694d0d",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern",
    "company": "Meta",
    "location": "Menlo Park, CA",
@@ -2010,6 +3171,9 @@
    "phd": false
   },
   {
+   "id": "43c1d74067db3c71",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - Multimodal Learning for Robotics - PhD",
    "company": "Meta",
    "location": "Burlingame, CA",
@@ -2019,6 +3183,9 @@
    "phd": true
   },
   {
+   "id": "1cbb143cf396da40",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Intern - Audio Hardware",
    "company": "Meta",
    "location": "Redmond, WA",
@@ -2028,6 +3195,9 @@
    "phd": false
   },
   {
+   "id": "d9b52ddfa20d5034",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "2027 Product Sourcing Engineer Intern",
    "company": "Anduril",
    "location": "Costa Mesa, California, United States; Irvine, California, United States; Santa Ana, California, United States",
@@ -2037,6 +3207,33 @@
    "phd": false
   },
   {
+   "id": "9b1d6c591bf21e0a",
+   "pri": "California",
+   "src": "ashby",
+   "title": "Hardware Test and Reliability Intern - Summer 2027",
+   "company": "Skydio",
+   "location": "San Mateo, California, United States | United States | Remote",
+   "url": "https://jobs.ashbyhq.com/skydio/36d75e36-eeb2-4399-8887-37c4a5ff5800",
+   "posted": "2026-10-20",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "4670863cff426806",
+   "pri": "California",
+   "src": "ashby",
+   "title": "Mobile Software Engineer Intern - Summer 2027",
+   "company": "Skydio",
+   "location": "San Mateo, California, United States | United States | Remote",
+   "url": "https://jobs.ashbyhq.com/skydio/8a237302-3fe8-4403-b32b-7690f333ba52",
+   "posted": "2026-10-20",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "c11b13e9e3bb93bd",
+   "pri": "California",
+   "src": "simplify",
    "title": "AI Research Intern",
    "company": "Salesforce",
    "location": "Palo Alto, CA",
@@ -2046,6 +3243,9 @@
    "phd": false
   },
   {
+   "id": "a105d1d2acd6e8d8",
+   "pri": "California",
+   "src": "simplify",
    "title": "AI Research Intern",
    "company": "Salesforce",
    "location": "Palo Alto, CA",
@@ -2055,6 +3255,9 @@
    "phd": false
   },
   {
+   "id": "fbb1c8ed6802baca",
+   "pri": "NYC",
+   "src": "simplify",
    "title": "Research Scientist Intern - Artificial Intelligence-Driven Neural Interfaces",
    "company": "Meta",
    "location": "Burlingame, CA | Menlo Park, CA | NYC",
@@ -2064,6 +3267,9 @@
    "phd": false
   },
   {
+   "id": "3551fac8c41ccf44",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Scientist Intern - Multimodal Behavioral AI",
    "company": "Meta",
    "location": "Redmond, WA",
@@ -2073,6 +3279,9 @@
    "phd": false
   },
   {
+   "id": "6cc90d7a7195c5c1",
+   "pri": "",
+   "src": "amazon",
    "title": "Industrial Design Engineer Intern , Summer 2027",
    "company": "Amazon",
    "location": "Bellevue, Washington, USA",
@@ -2082,6 +3291,9 @@
    "phd": false
   },
   {
+   "id": "a6e53e2334380942",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "2027 Summer Intern, PhD, Machine Learning - Simulation & Closed-Loop Training",
    "company": "Waymo",
    "location": "Mountain View, California, United States",
@@ -2091,6 +3303,9 @@
    "phd": true
   },
   {
+   "id": "dbac037e214c0e84",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "2027 Summer Intern, PhD, Research Scientist, Visual Reasoning",
    "company": "Waymo",
    "location": "Mountain View, CA, USA",
@@ -2100,6 +3315,9 @@
    "phd": true
   },
   {
+   "id": "c113c6861b7775df",
+   "pri": "NYC",
+   "src": "greenhouse",
    "title": "Machine Learning Research Intern (Summer 2027)",
    "company": "Scale AI",
    "location": "New York, NY; San Francisco, CA",
@@ -2109,6 +3327,9 @@
    "phd": false
   },
   {
+   "id": "c07b8a6d45ba292f",
+   "pri": "",
+   "src": "simplify",
    "title": "Software Engineer Intern",
    "company": "Salesforce",
    "location": "SF | Bellevue, WA",
@@ -2118,6 +3339,9 @@
    "phd": false
   },
   {
+   "id": "5a54eda61415f3b2",
+   "pri": "",
+   "src": "simplify",
    "title": "Software Engineer Intern",
    "company": "Salesforce",
    "location": "SF | Bellevue, WA",
@@ -2127,6 +3351,33 @@
    "phd": false
   },
   {
+   "id": "56961d8da7e01dd9",
+   "pri": "NYC",
+   "src": "ashby",
+   "title": "Software Engineering Intern - Summer 2027",
+   "company": "Patreon",
+   "location": "New York | United States",
+   "url": "https://jobs.ashbyhq.com/patreon/cefe07ab-ba4f-48cc-86b9-a88b1859a95c",
+   "posted": "2026-10-19",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "de89fccf46dc23a3",
+   "pri": "California",
+   "src": "ashby",
+   "title": "Software Engineering Intern - Summer 2027",
+   "company": "Patreon",
+   "location": "San Francisco | United States | Remote",
+   "url": "https://jobs.ashbyhq.com/patreon/71f644bc-0873-4d62-a599-bd64405d6587",
+   "posted": "2026-10-19",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "f47c9709296e872b",
+   "pri": "NYC",
+   "src": "lever",
    "title": "Software Engineer, Internship - Query Engines",
    "company": "Palantir",
    "location": "New York, NY | United States",
@@ -2136,6 +3387,9 @@
    "phd": false
   },
   {
+   "id": "e3a3638b77e8f990",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Intern - Algorithms Group - Generative Modeling",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -2145,6 +3399,9 @@
    "phd": false
   },
   {
+   "id": "83172919160a073a",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Intern - Extended Perception, Interaction & Cognition",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -2154,6 +3411,9 @@
    "phd": false
   },
   {
+   "id": "3008fb1a67c7e903",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - Smart Glasses in Wearables AI",
    "company": "Meta",
    "location": "Burlingame, CA | Menlo Park, CA",
@@ -2163,6 +3423,9 @@
    "phd": false
   },
   {
+   "id": "0160c99e46e16131",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - On-Device AI Model Optimization",
    "company": "Meta",
    "location": "Burlingame, CA | Menlo Park, CA",
@@ -2172,6 +3435,9 @@
    "phd": false
   },
   {
+   "id": "4c4461fa20b0e8c6",
+   "pri": "California",
+   "src": "simplify",
    "title": "Optical Engineering AI and Data Analytics Intern",
    "company": "Meta",
    "location": "Sunnyvale, CA",
@@ -2181,6 +3447,9 @@
    "phd": false
   },
   {
+   "id": "45a15b01a0528e72",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Scientist Intern - Robotics Hardware",
    "company": "Meta",
    "location": "Redmond, WA",
@@ -2190,6 +3459,9 @@
    "phd": false
   },
   {
+   "id": "2ce541eadcea6f06",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Scientist Intern - Multimodal LLM and Speech-to-Speech Translation - PhD",
    "company": "Meta",
    "location": "Redmond, WA",
@@ -2199,6 +3471,9 @@
    "phd": true
   },
   {
+   "id": "6c68e7dbca345b3e",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "Operations Research Intern (PhD), Summer 2027",
    "company": "DoorDash",
    "location": "Sunnyvale, CA",
@@ -2208,6 +3483,9 @@
    "phd": true
   },
   {
+   "id": "fd6349d162dafc9d",
+   "pri": "NYC",
+   "src": "greenhouse",
    "title": "Intern, Software Engineering",
    "company": "Braze",
    "location": "New York City",
@@ -2217,6 +3495,9 @@
    "phd": false
   },
   {
+   "id": "da7bdfa04d1ac35e",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "2027 Field Test Engineer Intern",
    "company": "Anduril",
    "location": "Costa Mesa, California, United States; Quincy, Massachusetts, United States",
@@ -2226,6 +3507,9 @@
    "phd": false
   },
   {
+   "id": "1c6178622ec9e48a",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "2027 Guidance, Navigation, & Control Engineer Intern",
    "company": "Anduril",
    "location": "Costa Mesa, California, United States",
@@ -2235,6 +3519,9 @@
    "phd": false
   },
   {
+   "id": "217c43ad03a180e3",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "2027 Low Observables Engineer Intern",
    "company": "Anduril",
    "location": "Costa Mesa, California, United States",
@@ -2244,6 +3531,9 @@
    "phd": false
   },
   {
+   "id": "a6801eac7d3cc375",
+   "pri": "California",
+   "src": "simplify",
    "title": "AI & Architecture Intern",
    "company": "Adobe",
    "location": "San Jose, CA",
@@ -2253,6 +3543,9 @@
    "phd": false
   },
   {
+   "id": "554933762b23ad64",
+   "pri": "California",
+   "src": "simplify",
    "title": "Software Engineer Intern - Recommendation Performance Efficiency",
    "company": "TikTok",
    "location": "San Jose, CA",
@@ -2262,6 +3555,9 @@
    "phd": false
   },
   {
+   "id": "2c56d7179c5ef72c",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Intern - Efficient AI Software Systems",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -2271,6 +3567,9 @@
    "phd": false
   },
   {
+   "id": "d45fc5610f52e1f3",
+   "pri": "NYC",
+   "src": "simplify",
    "title": "Research Intern - MSR AI Interaction and Learning",
    "company": "Microsoft",
    "location": "Redmond, WA | NYC",
@@ -2280,6 +3579,9 @@
    "phd": false
   },
   {
+   "id": "1a4d27a6477ae974",
+   "pri": "NYC",
+   "src": "simplify",
    "title": "Research Intern - Machine Learning",
    "company": "Microsoft",
    "location": "Cambridge, MA | NYC",
@@ -2289,6 +3591,9 @@
    "phd": false
   },
   {
+   "id": "d96cd6a68cd2fbd5",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Scientist Intern - Multimodal Behavioral Modeling - Hearing Science",
    "company": "Meta",
    "location": "Redmond, WA",
@@ -2298,6 +3603,9 @@
    "phd": false
   },
   {
+   "id": "dde7212fac36c104",
+   "pri": "California",
+   "src": "simplify",
    "title": "Production Systems Engineer Intern",
    "company": "Meta",
    "location": "Menlo Park, CA",
@@ -2307,6 +3615,9 @@
    "phd": false
   },
   {
+   "id": "16eb2dc3f435c0e8",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Engineer Intern - Video and Edge - Multimedia Lab",
    "company": "TikTok",
    "location": "San Diego, CA",
@@ -2316,6 +3627,9 @@
    "phd": false
   },
   {
+   "id": "3438ef31169957f5",
+   "pri": "California",
+   "src": "simplify",
    "title": "Researcher Intern - Coreai",
    "company": "Microsoft",
    "location": "Redmond, WA | Mountain View, CA",
@@ -2325,6 +3639,9 @@
    "phd": false
   },
   {
+   "id": "ad714df8c54f8d72",
+   "pri": "California",
+   "src": "simplify",
    "title": "Quality and Reliability Engineer Intern",
    "company": "Meta",
    "location": "Sunnyvale, CA",
@@ -2334,6 +3651,9 @@
    "phd": false
   },
   {
+   "id": "968f6b5e14b1a5cc",
+   "pri": "NYC",
+   "src": "greenhouse",
    "title": "Data Scientist, Intern (PhD)",
    "company": "Duolingo",
    "location": "New York, NY; Pittsburgh, PA",
@@ -2343,6 +3663,9 @@
    "phd": true
   },
   {
+   "id": "5216e40c355e57a3",
+   "pri": "",
+   "src": "simplify",
    "title": "Machine Learning Engineer Intern - E-Commerce User Growth",
    "company": "TikTok",
    "location": "Seattle, WA",
@@ -2352,6 +3675,9 @@
    "phd": false
   },
   {
+   "id": "621f73be74b5221f",
+   "pri": "",
+   "src": "simplify",
    "title": "Machine Learning Engineer Intern - E-Commerce Recommendation/Search Alliance",
    "company": "TikTok",
    "location": "Seattle, WA",
@@ -2361,6 +3687,9 @@
    "phd": false
   },
   {
+   "id": "897bf1ca9ee34d1a",
+   "pri": "",
+   "src": "simplify",
    "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Video",
    "company": "TikTok",
    "location": "Seattle, WA",
@@ -2370,6 +3699,9 @@
    "phd": false
   },
   {
+   "id": "bfdec0d153437c5d",
+   "pri": "",
+   "src": "simplify",
    "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Live",
    "company": "TikTok",
    "location": "Seattle, WA",
@@ -2379,6 +3711,9 @@
    "phd": false
   },
   {
+   "id": "2b3c9d4193c2c422",
+   "pri": "",
+   "src": "simplify",
    "title": "Machine Learning Engineer Intern - E-Commerce Knowledge Graph",
    "company": "TikTok",
    "location": "Seattle, WA",
@@ -2388,6 +3723,9 @@
    "phd": false
   },
   {
+   "id": "f1b6990b4c23c414",
+   "pri": "",
+   "src": "simplify",
    "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Mall",
    "company": "TikTok",
    "location": "Seattle, WA",
@@ -2397,6 +3735,9 @@
    "phd": false
   },
   {
+   "id": "47da57eed7ff71bd",
+   "pri": "",
+   "src": "simplify",
    "title": "Machine Learning Engineer Intern - E-Commerce Supply Chain & Logistics-LLM / Agent",
    "company": "TikTok",
    "location": "Seattle, WA",
@@ -2406,6 +3747,9 @@
    "phd": false
   },
   {
+   "id": "6bc140a29a12ca80",
+   "pri": "",
+   "src": "simplify",
    "title": "Machine Learning Engineer Intern - E-Commerce Governance",
    "company": "TikTok",
    "location": "Seattle, WA",
@@ -2415,6 +3759,9 @@
    "phd": false
   },
   {
+   "id": "979ef684b5f63327",
+   "pri": "",
+   "src": "simplify",
    "title": "Generative Media Research Intern",
    "company": "Snap",
    "location": "LA",
@@ -2424,6 +3771,33 @@
    "phd": false
   },
   {
+   "id": "734b2ab8eaa45733",
+   "pri": "California",
+   "src": "ashby",
+   "title": "Manufacturing Software Engineer Intern - Winter 2027",
+   "company": "Skydio",
+   "location": "San Mateo, California, United States | United States | Remote",
+   "url": "https://jobs.ashbyhq.com/skydio/ffc665c1-2aa6-4c2f-b04b-93a6fb7b5feb",
+   "posted": "2026-10-14",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "7d3b05fc1cbd11b2",
+   "pri": "California",
+   "src": "ashby",
+   "title": "Process Engineering Intern - Summer 2027",
+   "company": "Skydio",
+   "location": "Hayward, California, United States | United States",
+   "url": "https://jobs.ashbyhq.com/skydio/6e76d5fa-981e-4986-955b-602aa6ddcb1b",
+   "posted": "2026-10-14",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "c5579c962d4ed563",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Intern - Machine Learning and Statistics",
    "company": "Microsoft",
    "location": "Cambridge, MA | Redmond, WA",
@@ -2433,6 +3807,9 @@
    "phd": false
   },
   {
+   "id": "d17e0d39c2d612a3",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Intern - Interactive Multimodal Futures Group - Situated, Social & Ubiquitous Computing",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -2442,6 +3819,9 @@
    "phd": false
   },
   {
+   "id": "4d71f67fffcc6f47",
+   "pri": "California",
+   "src": "simplify",
    "title": "Display Array Modeling Engineer Intern",
    "company": "Meta",
    "location": "Sunnyvale, CA",
@@ -2451,6 +3831,9 @@
    "phd": false
   },
   {
+   "id": "1d6ef622b6957793",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "Embedded Software Engineering Intern [Winter 2027]",
    "company": "Figure AI",
    "location": "San Jose, CA",
@@ -2460,6 +3843,9 @@
    "phd": false
   },
   {
+   "id": "9816b9dce602b4c4",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "2027 Flight Test Engineer Intern",
    "company": "Anduril",
    "location": "Costa Mesa, California, United States",
@@ -2469,6 +3855,9 @@
    "phd": false
   },
   {
+   "id": "60553d62e85f4a70",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "2027 Summer Intern, MS/PhD, Machine Learning, Planning/Prediction",
    "company": "Waymo",
    "location": "Mountain View, CA, USA",
@@ -2478,6 +3867,21 @@
    "phd": true
   },
   {
+   "id": "eac558404bb93572",
+   "pri": "California",
+   "src": "ashby",
+   "title": "Software Engineer Intern - Summer 2027",
+   "company": "Skydio",
+   "location": "San Mateo, California, United States | United States | Remote",
+   "url": "https://jobs.ashbyhq.com/skydio/79fdda46-4ff5-42c7-b208-55f2084cdb8c",
+   "posted": "2026-10-13",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "1eeb94d1a52d3c82",
+   "pri": "California",
+   "src": "eightfold",
    "title": "Software Engineer Intern - Summer 2027",
    "company": "Netflix",
    "location": "Los Gatos,California,United States of America",
@@ -2487,6 +3891,9 @@
    "phd": false
   },
   {
+   "id": "213caacf8c869bc0",
+   "pri": "California",
+   "src": "simplify",
    "title": "Sparse Linear Algebra Libraries Intern",
    "company": "NVIDIA",
    "location": "Santa Clara, CA",
@@ -2496,6 +3903,9 @@
    "phd": false
   },
   {
+   "id": "ad07bfcf665c0ef2",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Intern - Agentic Graph Learning",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -2505,6 +3915,9 @@
    "phd": false
   },
   {
+   "id": "60f214c265674c65",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Intern - Agentic Data Memory",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -2514,6 +3927,9 @@
    "phd": false
   },
   {
+   "id": "8f2d8e38de2ebde3",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Intern - Machine Learning for Biology and Healthcare",
    "company": "Microsoft",
    "location": "Cambridge, MA",
@@ -2523,6 +3939,9 @@
    "phd": false
   },
   {
+   "id": "84d644fa03573723",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - Language and Agents",
    "company": "Meta",
    "location": "Menlo Park, CA | Bellevue, WA",
@@ -2532,6 +3951,9 @@
    "phd": false
   },
   {
+   "id": "e8cb3d750dddcc02",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - VLM and Omni Model Post-Training",
    "company": "Meta",
    "location": "Sunnyvale, CA",
@@ -2541,6 +3963,9 @@
    "phd": false
   },
   {
+   "id": "708924016697ca45",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - Multimodal Generative AI and Robotics",
    "company": "Meta",
    "location": "Redmond, WA | Sunnyvale, CA",
@@ -2550,6 +3975,9 @@
    "phd": false
   },
   {
+   "id": "f7e8e06c307b4377",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - 3D World Modeling - Robotics and Generative AI",
    "company": "Meta",
    "location": "Burlingame, CA | Redmond, WA | Sunnyvale, CA",
@@ -2559,6 +3987,9 @@
    "phd": false
   },
   {
+   "id": "b74a0f9cccd48d75",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - AI & System Co-Design",
    "company": "Meta",
    "location": "Menlo Park, CA",
@@ -2568,6 +3999,9 @@
    "phd": false
   },
   {
+   "id": "519bb2dc9ddec981",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - Egocentric Vision-Language Models",
    "company": "Meta",
    "location": "Redmond, WA | Sunnyvale, CA",
@@ -2577,6 +4011,9 @@
    "phd": false
   },
   {
+   "id": "bdf4d860ab005f27",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - AI & Compute Foundation",
    "company": "Meta",
    "location": "Menlo Park, CA",
@@ -2586,6 +4023,9 @@
    "phd": false
   },
   {
+   "id": "60c035d3206a943a",
+   "pri": "NYC",
+   "src": "greenhouse",
    "title": "PhD Intern, Software Engineer - Graphics (2027)",
    "company": "Figma",
    "location": "San Francisco, CA \u2022 New York, NY",
@@ -2595,6 +4035,9 @@
    "phd": true
   },
   {
+   "id": "099ae57e682a7658",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "2027 Firmware Engineer Intern",
    "company": "Anduril",
    "location": "Costa Mesa, California, United States",
@@ -2604,6 +4047,9 @@
    "phd": false
   },
   {
+   "id": "2732c186aa414eba",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Scientist Intern - Robotics",
    "company": "Meta",
    "location": "Redmond, WA",
@@ -2613,6 +4059,21 @@
    "phd": false
   },
   {
+   "id": "cdf06dabede29950",
+   "pri": "California",
+   "src": "ashby",
+   "title": "AI Engineer Intern",
+   "company": "Hex",
+   "location": "San Francisco | United States | Remote",
+   "url": "https://jobs.ashbyhq.com/hex/f2562cd7-abf2-434b-85ff-0a5016fbf0d6",
+   "posted": "2026-10-12",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "a7505b58fac9a370",
+   "pri": "",
+   "src": "simplify",
    "title": "Machine Learning Engineer Intern - Conversational AI",
    "company": "TikTok",
    "location": "Seattle, WA",
@@ -2622,6 +4083,9 @@
    "phd": false
   },
   {
+   "id": "37508abb37423d53",
+   "pri": "California",
+   "src": "simplify",
    "title": "Software Engineer Intern - Software Engineer - Infotainment Platforms Validation",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -2631,6 +4095,9 @@
    "phd": false
   },
   {
+   "id": "30727fcb8bf30b2f",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Intern - World Models and Synthetic Data for Autonomous Driving",
    "company": "NVIDIA",
    "location": "Santa Clara, CA",
@@ -2640,6 +4107,9 @@
    "phd": false
   },
   {
+   "id": "e807226d50cbc011",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Intern - Document Intelligence and Content Understanding",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -2649,6 +4119,9 @@
    "phd": false
   },
   {
+   "id": "317254f72dac7ed9",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - Audio - Machine Learning and Computer Vision",
    "company": "Meta",
    "location": "Burlingame, CA | Redmond, WA",
@@ -2658,6 +4131,9 @@
    "phd": false
   },
   {
+   "id": "355ef91c1fe495da",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Scientist Intern - Spatial Audio Capture and Reproduction",
    "company": "Meta",
    "location": "Redmond, WA",
@@ -2667,6 +4143,9 @@
    "phd": false
   },
   {
+   "id": "354bee6af28c99bb",
+   "pri": "NYC",
+   "src": "greenhouse",
    "title": "Forward Deployed Engineer Intern (HR Technology)",
    "company": "Coinbase",
    "location": "Hybrid - New York, NY",
@@ -2676,6 +4155,9 @@
    "phd": false
   },
   {
+   "id": "7fd1aafa37467284",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "IT Engineer Intern (Summer 2027), Early Career",
    "company": "Affirm",
    "location": "San Francisco, California, United States",
@@ -2685,6 +4167,9 @@
    "phd": false
   },
   {
+   "id": "8dd9389d1b36108f",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "2027 Summer Intern, PhD, Machine Learning, Planning/Prediction",
    "company": "Waymo",
    "location": "Mountain View, CA, USA",
@@ -2694,6 +4179,9 @@
    "phd": true
   },
   {
+   "id": "7d47c4dd5964422e",
+   "pri": "California",
+   "src": "simplify",
    "title": "Data Analyst Intern - People Products",
    "company": "Tesla",
    "location": "Palo Alto, CA | Austin, TX",
@@ -2703,6 +4191,9 @@
    "phd": false
   },
   {
+   "id": "6fb3f021fa6927d4",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "[2027] Applied Scientist - PhD Intern",
    "company": "Roblox",
    "location": "San Mateo, CA, United States",
@@ -2712,6 +4203,9 @@
    "phd": true
   },
   {
+   "id": "87b190a23a05f5c6",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "[2027] Data Scientist - PhD Intern",
    "company": "Roblox",
    "location": "San Mateo, CA, United States",
@@ -2721,6 +4215,9 @@
    "phd": true
   },
   {
+   "id": "efb28adb54b7520a",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "Solutions Engineer Intern 2027 (USA)",
    "company": "Pinterest",
    "location": "San Francisco, CA, US; Remote, US",
@@ -2730,6 +4227,9 @@
    "phd": false
   },
   {
+   "id": "4bcc0ff291cf15e1",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Intern - Spatial Intelligence",
    "company": "NVIDIA",
    "location": "Santa Clara, CA",
@@ -2739,6 +4239,9 @@
    "phd": false
   },
   {
+   "id": "184849702eb4a6ad",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Intern - Brain-Computer Interfaces",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -2748,6 +4251,9 @@
    "phd": false
   },
   {
+   "id": "b0dff1bc91959076",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Intern - Audio and Acoustics",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -2757,6 +4263,9 @@
    "phd": false
   },
   {
+   "id": "1a5fa1859226bd48",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "Software Engineer, Intern - Labs (Summer 2027)",
    "company": "DoorDash",
    "location": " San Francisco, CA; Sunnyvale, CA",
@@ -2766,6 +4275,9 @@
    "phd": false
   },
   {
+   "id": "304df77bb63a603e",
+   "pri": "California",
+   "src": "simplify",
    "title": "Tableau Research Intern",
    "company": "Salesforce",
    "location": "Palo Alto, CA | Seattle, WA",
@@ -2775,6 +4287,9 @@
    "phd": false
   },
   {
+   "id": "f42867b0637cc58c",
+   "pri": "California",
+   "src": "simplify",
    "title": "Tableau Research Intern",
    "company": "Salesforce",
    "location": "Palo Alto, CA | Seattle, WA",
@@ -2784,6 +4299,9 @@
    "phd": false
   },
   {
+   "id": "d7594064c8f4318b",
+   "pri": "California",
+   "src": "simplify",
    "title": "PhD Research Intern - AI-Aided Engineering",
    "company": "NVIDIA",
    "location": "Santa Clara, CA",
@@ -2793,6 +4311,9 @@
    "phd": true
   },
   {
+   "id": "f997fe5b9d437375",
+   "pri": "California",
+   "src": "simplify",
    "title": "Data Scientist Intern - Product Analytics",
    "company": "Meta",
    "location": "Menlo Park, CA",
@@ -2802,6 +4323,9 @@
    "phd": false
   },
   {
+   "id": "ef79744aa907592d",
+   "pri": "",
+   "src": "amazon",
    "title": "Software Development Engineer (Embedded Systems) Intern, Amazon Leo - Summer 2027 (USA)",
    "company": "Amazon",
    "location": "Redmond, Washington, USA",
@@ -2811,6 +4335,57 @@
    "phd": false
   },
   {
+   "id": "adca4998f01afade",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "AI/ML PhD Intern (Summer 2027)",
+   "company": "Sigma Computing",
+   "location": "New York, New York",
+   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8015269003",
+   "posted": "2026-10-06",
+   "found": "2026-12-06",
+   "phd": true
+  },
+  {
+   "id": "668c944ca37dec17",
+   "pri": "California",
+   "src": "greenhouse",
+   "title": "AI/ML PhD Intern (Summer 2027)",
+   "company": "Sigma Computing",
+   "location": "San Francisco, CA",
+   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7861424003",
+   "posted": "2026-10-06",
+   "found": "2026-12-06",
+   "phd": true
+  },
+  {
+   "id": "6678606f7bd55d53",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "Software Engineering Intern (Summer 2027)",
+   "company": "Sigma Computing",
+   "location": "New York, NY",
+   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8001295003",
+   "posted": "2026-10-06",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "9389602115f91aeb",
+   "pri": "California",
+   "src": "greenhouse",
+   "title": "Software Engineering Intern (Summer 2027)",
+   "company": "Sigma Computing",
+   "location": "San Francisco, CA",
+   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7850795003",
+   "posted": "2026-10-06",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "1d584280fd68eba1",
+   "pri": "California",
+   "src": "simplify",
    "title": "PhD Research Intern - Cross-Disciplinary Vision Science",
    "company": "NVIDIA",
    "location": "Santa Clara, CA | Durham, NC | Westford, MA",
@@ -2820,6 +4395,9 @@
    "phd": true
   },
   {
+   "id": "540f288054d5d4eb",
+   "pri": "NYC",
+   "src": "simplify",
    "title": "Software Engineer Intern - Systems and Infrastructure - PhD",
    "company": "Meta",
    "location": "Seattle, WA | Burlingame, CA | Redmond, WA | Menlo Park, CA | NYC | Bellevue, WA | Sunnyvale, CA",
@@ -2829,6 +4407,9 @@
    "phd": true
   },
   {
+   "id": "335e6d71419f8541",
+   "pri": "NYC",
+   "src": "simplify",
    "title": "Software Engineer Intern",
    "company": "Meta",
    "location": "Seattle, WA | Menlo Park, CA | NYC | Bellevue, WA",
@@ -2838,6 +4419,9 @@
    "phd": false
   },
   {
+   "id": "20ff39a5c5c10a31",
+   "pri": "NYC",
+   "src": "simplify",
    "title": "Data Scientist Intern - Product Analytics",
    "company": "Meta",
    "location": "Menlo Park, CA | NYC",
@@ -2847,6 +4431,9 @@
    "phd": false
   },
   {
+   "id": "fdf2986081c6243e",
+   "pri": "NYC",
+   "src": "simplify",
    "title": "Software Engineer Intern - Machine Learning",
    "company": "Meta",
    "location": "Seattle, WA | Burlingame, CA | Redmond, WA | Menlo Park, CA | NYC | Bellevue, WA | Sunnyvale, CA",
@@ -2856,6 +4443,9 @@
    "phd": false
   },
   {
+   "id": "8f552f073787962e",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "PhD Machine Learning Software Engineer Intern (Summer 2027)",
    "company": "Lyft",
    "location": "San Francisco, CA",
@@ -2865,6 +4455,21 @@
    "phd": true
   },
   {
+   "id": "9d921182f44a38e1",
+   "pri": "California",
+   "src": "greenhouse",
+   "title": "Applied AI/ML Scientist, Intern - Winter 2027",
+   "company": "Faire",
+   "location": "San Francisco, CA",
+   "url": "https://boards.greenhouse.io/faire/jobs/8870975002?gh_jid=8870975002",
+   "posted": "2026-10-06",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "a4ba1436287c48fb",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "2027 Summer Intern, BS/MS/PhD, Software Engineer, Eval Data Infra",
    "company": "Waymo",
    "location": "Mountain View, CA, USA",
@@ -2874,6 +4479,9 @@
    "phd": true
   },
   {
+   "id": "775a7e038308fad1",
+   "pri": "California",
+   "src": "simplify",
    "title": "Embedded Software Engineer Intern - Thermal Systems",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -2883,6 +4491,9 @@
    "phd": false
   },
   {
+   "id": "e25b87063cfe02f5",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Intern - Efficient Deep Learning",
    "company": "NVIDIA",
    "location": "Remote in USA | Santa Clara, CA",
@@ -2892,6 +4503,9 @@
    "phd": false
   },
   {
+   "id": "034fc82539b0b0c2",
+   "pri": "NYC",
+   "src": "greenhouse",
    "title": "PhD Intern, AI Applied Scientist (2027)",
    "company": "Figma",
    "location": "San Francisco, CA \u2022 New York, NY",
@@ -2901,6 +4515,9 @@
    "phd": true
   },
   {
+   "id": "d34c7367edd3b4a9",
+   "pri": "",
+   "src": "greenhouse",
    "title": "Software Engineer Intern (2027)",
    "company": "Cloudflare",
    "location": "In-Office",
@@ -2910,6 +4527,9 @@
    "phd": false
   },
   {
+   "id": "35870b7813c4609b",
+   "pri": "",
+   "src": "greenhouse",
    "title": "Software Engineer Intern (2027) - London, UK",
    "company": "Cloudflare",
    "location": "In-Office",
@@ -2919,6 +4539,9 @@
    "phd": false
   },
   {
+   "id": "52aa3203666ff3c1",
+   "pri": "",
+   "src": "simplify",
    "title": "Data Engineer Intern",
    "company": "Atlassian",
    "location": "Seattle, WA",
@@ -2928,6 +4551,9 @@
    "phd": false
   },
   {
+   "id": "05a3422d2bcf6dde",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "2027 Quality & Test Engineer Intern",
    "company": "Anduril",
    "location": "Ashville, Ohio, United States; Costa Mesa, California, United States; Irvine, California, United States; Quonset, Rhode Island, United States; Santa Ana, California, United States",
@@ -2937,6 +4563,9 @@
    "phd": false
   },
   {
+   "id": "60ab728f86154da8",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "2027 Reliability Engineer Intern",
    "company": "Anduril",
    "location": "Costa Mesa, California, United States",
@@ -2946,6 +4575,9 @@
    "phd": false
   },
   {
+   "id": "eee61829d91e4d33",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "2027 Systems Engineer Intern",
    "company": "Anduril",
    "location": "Boston, Massachusetts, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Reston, Virginia, United States; Seattle, Washington, United States",
@@ -2955,6 +4587,9 @@
    "phd": false
   },
   {
+   "id": "a373aea941bd8c30",
+   "pri": "NYC",
+   "src": "simplify",
    "title": "Applied and Research Scientist/Engineer Intern",
    "company": "Adobe",
    "location": "Cambridge, MA | Seattle, WA | College Park, MD | SF | San Jose, CA | NYC",
@@ -2964,6 +4599,9 @@
    "phd": false
   },
   {
+   "id": "a19c0c7e19eeead9",
+   "pri": "California",
+   "src": "simplify",
    "title": "Distributed Systems Software Engineer Intern - Energy Engineering",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -2973,6 +4611,9 @@
    "phd": false
   },
   {
+   "id": "5b47649ccde76359",
+   "pri": "California",
+   "src": "simplify",
    "title": "PhD Research Intern - Embodied and Agentic AI",
    "company": "NVIDIA",
    "location": "California | Santa Clara, CA",
@@ -2982,6 +4623,9 @@
    "phd": true
   },
   {
+   "id": "7f8acf4862246262",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "2027 Industrial Engineer Intern",
    "company": "Anduril",
    "location": "Ashville, Ohio, United States; Costa Mesa, California, United States",
@@ -2991,6 +4635,9 @@
    "phd": false
   },
   {
+   "id": "400914a20abaf79b",
+   "pri": "",
+   "src": "amazon",
    "title": "Software Development Engineer Intern (Embedded Systems) - Summer 2027 (USA)",
    "company": "Amazon",
    "location": "Seattle, Washington, USA",
@@ -3000,6 +4647,9 @@
    "phd": false
   },
   {
+   "id": "d3d2450be44b4717",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "Software Engineer Intern - Machine Learning (Summer 2027), Early Career",
    "company": "Affirm",
    "location": "San Francisco, California, United States",
@@ -3009,6 +4659,9 @@
    "phd": false
   },
   {
+   "id": "eb57556d650aa649",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "Software Engineer Intern (Summer 2027), Early Career",
    "company": "Affirm",
    "location": "San Francisco, California, United States",
@@ -3018,6 +4671,9 @@
    "phd": false
   },
   {
+   "id": "bb4c5ddbc702c21a",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
    "company": "Waymo",
    "location": "Mountain View, CA, USA",
@@ -3027,6 +4683,9 @@
    "phd": true
   },
   {
+   "id": "76cc4a2b8fb2e0c5",
+   "pri": "California",
+   "src": "simplify",
    "title": "Commercial UI Software Engineer Intern",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -3036,6 +4695,9 @@
    "phd": false
   },
   {
+   "id": "18208bcd22d6e35f",
+   "pri": "California",
+   "src": "simplify",
    "title": "Data Engineer Intern - Data Engineer - Applications Engineering",
    "company": "Tesla",
    "location": "Fremont, CA",
@@ -3045,6 +4707,9 @@
    "phd": false
   },
   {
+   "id": "67e171f567e4188a",
+   "pri": "California",
+   "src": "simplify",
    "title": "Data Engineer Intern - Data Engineering & Business Intelligence",
    "company": "Tesla",
    "location": "Fremont, CA",
@@ -3054,6 +4719,9 @@
    "phd": false
   },
   {
+   "id": "f3a60c86d21fae08",
+   "pri": "NYC",
+   "src": "greenhouse",
    "title": "Data Analyst, Intern",
    "company": "Stripe",
    "location": "New York, Seattle, South San Francisco HQ",
@@ -3063,6 +4731,9 @@
    "phd": false
   },
   {
+   "id": "29b13a88a32bb0b7",
+   "pri": "NYC",
+   "src": "greenhouse",
    "title": "PhD Data Scientist, Intern",
    "company": "Stripe",
    "location": "New York, Seattle, South San Francisco HQ",
@@ -3072,6 +4743,9 @@
    "phd": true
   },
   {
+   "id": "496a44245482d57b",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "Machine Learning Intern 2027 (Toronto)",
    "company": "Pinterest",
    "location": "Toronto, ON, CA",
@@ -3081,6 +4755,9 @@
    "phd": false
   },
   {
+   "id": "1dc9cd48cee609e6",
+   "pri": "NYC",
+   "src": "greenhouse",
    "title": "Master's Data Science Internship 2027 (USA)",
    "company": "Pinterest",
    "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US",
@@ -3090,6 +4767,9 @@
    "phd": false
   },
   {
+   "id": "6dbf15189f82054c",
+   "pri": "NYC",
+   "src": "greenhouse",
    "title": "Master's Machine Learning Internship 2027 (USA)",
    "company": "Pinterest",
    "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US",
@@ -3099,6 +4779,9 @@
    "phd": false
   },
   {
+   "id": "1efb1c48c3f89afc",
+   "pri": "NYC",
+   "src": "greenhouse",
    "title": "PhD Data Science Internship 2027 (USA)",
    "company": "Pinterest",
    "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US",
@@ -3108,6 +4791,9 @@
    "phd": true
   },
   {
+   "id": "d872042f6747c665",
+   "pri": "NYC",
+   "src": "greenhouse",
    "title": "PhD Machine Learning Internship 2027 (USA)",
    "company": "Pinterest",
    "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US",
@@ -3117,6 +4803,9 @@
    "phd": true
   },
   {
+   "id": "345eda99bb052d4e",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "Software Engineering Intern 2027 (Toronto)",
    "company": "Pinterest",
    "location": "Toronto, ON, CA",
@@ -3126,6 +4815,9 @@
    "phd": false
   },
   {
+   "id": "dc8a7fbb075ffdf1",
+   "pri": "NYC",
+   "src": "greenhouse",
    "title": "UX Quantitative Research Intern (USA)",
    "company": "Pinterest",
    "location": "Remote, US; San Francisco, CA, US; Seattle, WA, US; New York, NY, US",
@@ -3135,6 +4827,9 @@
    "phd": false
   },
   {
+   "id": "db703bbec4618bc1",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Intern - Quantum Algorithms",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -3144,6 +4839,9 @@
    "phd": false
   },
   {
+   "id": "1cffcb77d1de7a70",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Scientist Intern - Robotics",
    "company": "Meta",
    "location": "Menlo Park, CA",
@@ -3153,6 +4851,9 @@
    "phd": false
   },
   {
+   "id": "88df9c2bdd0a0c93",
+   "pri": "California",
+   "src": "simplify",
    "title": "Business Data Analyst Intern - Strategy & Planning",
    "company": "Intuit",
    "location": "Mountain View, CA",
@@ -3162,6 +4863,9 @@
    "phd": false
   },
   {
+   "id": "3ce36ad08a60f3bc",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "2027 Summer Intern, MS/PhD, Software Engineer, Onboard Developer Platform",
    "company": "Waymo",
    "location": "Mountain View, CA, USA",
@@ -3171,6 +4875,9 @@
    "phd": true
   },
   {
+   "id": "8b160740d101dc59",
+   "pri": "California",
+   "src": "simplify",
    "title": "Embedded Software Engineer Intern - Silicon Development",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -3180,6 +4887,9 @@
    "phd": false
   },
   {
+   "id": "c716831785da2465",
+   "pri": "California",
+   "src": "simplify",
    "title": "Embedded Software Developer Intern - Vehicle Suspension",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -3189,6 +4899,9 @@
    "phd": false
   },
   {
+   "id": "28699585bed11ec6",
+   "pri": "California",
+   "src": "simplify",
    "title": "Software Developer Intern - Integration Tools",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -3198,6 +4911,9 @@
    "phd": false
   },
   {
+   "id": "ec044df8fdd0e299",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "High School Internship, Software Engineering (Summer 2027)",
    "company": "Stripe",
    "location": "Seattle, San Francisco",
@@ -3207,6 +4923,9 @@
    "phd": false
   },
   {
+   "id": "54bb7572c996428d",
+   "pri": "California",
+   "src": "simplify",
    "title": "PhD Research Intern - Programming Systems",
    "company": "NVIDIA",
    "location": "Santa Clara, CA",
@@ -3216,6 +4935,9 @@
    "phd": true
   },
   {
+   "id": "62f0d0bca56b6e6c",
+   "pri": "",
+   "src": "amazon",
    "title": "Software Development Engineer Intern, AWS Database - 2027 (US)",
    "company": "Amazon",
    "location": "Seattle, Washington, USA",
@@ -3225,6 +4947,9 @@
    "phd": false
   },
   {
+   "id": "53991471e5e5f3d1",
+   "pri": "",
+   "src": "amazon",
    "title": "2027 Applied Science Internship - Computer Vision - United States, PhD Student Science Recruiting",
    "company": "Amazon",
    "location": "Seattle, Washington, USA",
@@ -3234,6 +4959,9 @@
    "phd": true
   },
   {
+   "id": "40084718ea759a22",
+   "pri": "California",
+   "src": "amazon",
    "title": "2027 Frontier AI & Robotics Internship (Undergraduate) - United States, Frontier AI & Robotics, Frontier AI & Robotics",
    "company": "Amazon",
    "location": "San Francisco, California, USA",
@@ -3243,6 +4971,9 @@
    "phd": false
   },
   {
+   "id": "43a929a80001e74d",
+   "pri": "",
+   "src": "amazon",
    "title": "2027 Applied Science Internship - Recommender Systems/ Information Retrieval (Machine Learning) - United States, PhD Student Science Recruiting",
    "company": "Amazon",
    "location": "Seattle, Washington, USA",
@@ -3252,6 +4983,9 @@
    "phd": true
   },
   {
+   "id": "9d990d69549f403e",
+   "pri": "",
+   "src": "amazon",
    "title": "2027 Applied Science Internship - Reinforcement Learning & Optimization (Machine Learning) - United States, PhD Student Science Recruiting",
    "company": "Amazon",
    "location": "Seattle, Washington, USA",
@@ -3261,6 +4995,9 @@
    "phd": true
   },
   {
+   "id": "45ab65d51cb8ca0f",
+   "pri": "",
+   "src": "amazon",
    "title": "2027 Summer Applied Science Internship - Information & Knowledge Management (Machine Learning)- United States, PhD Student Science Recruiting",
    "company": "Amazon",
    "location": "Seattle, Washington, USA",
@@ -3270,6 +5007,9 @@
    "phd": true
   },
   {
+   "id": "795f5d1df2302038",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "2027 Summer Intern, PhD, Planner Machine Learning",
    "company": "Waymo",
    "location": "San Francisco, California",
@@ -3279,6 +5019,9 @@
    "phd": true
   },
   {
+   "id": "348e546d04014a28",
+   "pri": "California",
+   "src": "simplify",
    "title": "AI Hardware RTL Design Engineer Intern - AI Hardware",
    "company": "Tesla",
    "location": "Palo Alto, CA | Austin, TX",
@@ -3288,6 +5031,9 @@
    "phd": false
   },
   {
+   "id": "a146584c2f51ffad",
+   "pri": "California",
+   "src": "simplify",
    "title": "AI Hardware Signal & Power Integrity Engineer Intern - AI Hardware",
    "company": "Tesla",
    "location": "Palo Alto, CA | Austin, TX",
@@ -3297,6 +5043,9 @@
    "phd": false
   },
   {
+   "id": "f9bbaf56cc308cfc",
+   "pri": "California",
+   "src": "simplify",
    "title": "PhD Research Intern - AI Accelerator Design and VLSI",
    "company": "NVIDIA",
    "location": "Santa Clara, CA",
@@ -3306,6 +5055,9 @@
    "phd": true
   },
   {
+   "id": "add4298e5796421f",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "2027 Summer Intern, PhD, Machine Learning Research, Planning/Prediction",
    "company": "Waymo",
    "location": "Mountain View, CA, USA",
@@ -3315,6 +5067,9 @@
    "phd": true
   },
   {
+   "id": "b419e6812483d789",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "Applied Scientist Intern, PhD (Summer 2027)",
    "company": "Lyft",
    "location": "San Francisco, CA",
@@ -3324,6 +5079,9 @@
    "phd": true
   },
   {
+   "id": "675c2b6a3f23f49b",
+   "pri": "California",
+   "src": "simplify",
    "title": "Mobile Application Software Engineer Intern - Energy Engineering",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -3333,6 +5091,9 @@
    "phd": false
   },
   {
+   "id": "ce88c41dd9fa0ce5",
+   "pri": "",
+   "src": "simplify",
    "title": "Research Intern - Data Systems",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -3342,6 +5103,9 @@
    "phd": false
   },
   {
+   "id": "2448fea2281fadf9",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "2027 Summer Intern, MS/PhD, Perception, Machine Learning",
    "company": "Waymo",
    "location": "Mountain View, CA, USA",
@@ -3351,6 +5115,9 @@
    "phd": true
   },
   {
+   "id": "82471dff71d01c44",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "2027 Summer Intern, MS/PhD, Software Engineering, Onboard Software Integrity",
    "company": "Waymo",
    "location": "Mountain View, CA, USA",
@@ -3360,6 +5127,9 @@
    "phd": true
   },
   {
+   "id": "c13902be4f9313aa",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "2027 Summer Intern, MS/PhD, Software Engineer, Sys Intel & Machine Learning",
    "company": "Waymo",
    "location": "Mountain View, CA, USA",
@@ -3369,6 +5139,9 @@
    "phd": true
   },
   {
+   "id": "61092ef7012aeaac",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "2027 Summer Intern, MS/PhD, Systems Engineer, Autonomous Vehicle Networks & Diagnostics",
    "company": "Waymo",
    "location": "Mountain View, CA, USA ",
@@ -3378,6 +5151,9 @@
    "phd": true
   },
   {
+   "id": "521be27de5c85e5c",
+   "pri": "NYC",
+   "src": "greenhouse",
    "title": "Machine Learning Intern (PhD) - Summer 2027",
    "company": "DoorDash",
    "location": "San Francisco, CA;  Sunnyvale, CA ; New York City, NY; Seattle, WA",
@@ -3387,6 +5163,9 @@
    "phd": true
   },
   {
+   "id": "6db7b8afaf23c354",
+   "pri": "",
+   "src": "simplify",
    "title": "Data Scientist Intern",
    "company": "Atlassian",
    "location": "Seattle, WA",
@@ -3396,6 +5175,9 @@
    "phd": false
   },
   {
+   "id": "ac80bb71254c9d60",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "2027 Summer Intern, PhD, Research Scientist, Foundation Models",
    "company": "Waymo",
    "location": "Mountain View, CA, USA",
@@ -3405,6 +5187,9 @@
    "phd": true
   },
   {
+   "id": "5bbb7f272be72af4",
+   "pri": "California",
+   "src": "simplify",
    "title": "Software Engineer Industrial Firmware Intern - Energy Engineering",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -3414,6 +5199,9 @@
    "phd": false
   },
   {
+   "id": "65a8b9e522d5a5e4",
+   "pri": "NYC",
+   "src": "ashby",
    "title": "Software Engineering Intern, Frontend",
    "company": "Ramp",
    "location": "New York, NY (HQ) | USA | Remote",
@@ -3423,6 +5211,9 @@
    "phd": false
   },
   {
+   "id": "4993a8f0ff100299",
+   "pri": "NYC",
+   "src": "ashby",
    "title": "Software Engineering Intern, Android",
    "company": "Ramp",
    "location": "New York, NY (HQ) | USA",
@@ -3432,6 +5223,9 @@
    "phd": false
   },
   {
+   "id": "880c53e0aba093d1",
+   "pri": "NYC",
+   "src": "ashby",
    "title": "Software Engineering Intern, iOS",
    "company": "Ramp",
    "location": "New York, NY (HQ) | USA | Remote",
@@ -3441,6 +5235,9 @@
    "phd": false
   },
   {
+   "id": "8e20c15bad873867",
+   "pri": "",
+   "src": "amazon",
    "title": "Software Development Engineer Intern - Summer 2027 (USA) , Amazon Dedicated Cloud (ADC)",
    "company": "Amazon",
    "location": "Seattle, Washington, USA",
@@ -3450,6 +5247,9 @@
    "phd": false
   },
   {
+   "id": "07c8345e2056d581",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Intern - Electronic Design Automation",
    "company": "NVIDIA",
    "location": "Santa Clara, CA",
@@ -3459,6 +5259,9 @@
    "phd": false
   },
   {
+   "id": "971e939825e762f7",
+   "pri": "NYC",
+   "src": "greenhouse",
    "title": "Data Engineer Intern (2027)",
    "company": "Figma",
    "location": "San Francisco, CA \u2022 New York, NY",
@@ -3468,6 +5271,9 @@
    "phd": false
   },
   {
+   "id": "dda78dda65db3b3d",
+   "pri": "NYC",
+   "src": "greenhouse",
    "title": "Machine Learning Intern (Masters) - Summer 2027",
    "company": "DoorDash",
    "location": "San Francisco, CA;  Sunnyvale, CA ; New York City, NY; Seattle, WA",
@@ -3477,6 +5283,9 @@
    "phd": false
   },
   {
+   "id": "b196445317943841",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "2027 Summer Intern, MS/PhD, Machine Learning Engineer",
    "company": "Waymo",
    "location": "San Francisco, CA, USA",
@@ -3486,6 +5295,9 @@
    "phd": true
   },
   {
+   "id": "17ecf03511152917",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "2027 Summer Intern, PhD, Data Science",
    "company": "Waymo",
    "location": "Mountain View, CA, USA; San Francisco, CA, USA",
@@ -3495,6 +5307,9 @@
    "phd": true
   },
   {
+   "id": "b5d2702aed398354",
+   "pri": "California",
+   "src": "simplify",
    "title": "Residential Energy Device Software Engineer Intern - Energy Engineering",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -3504,6 +5319,9 @@
    "phd": false
   },
   {
+   "id": "2279b078679a13d7",
+   "pri": "California",
+   "src": "simplify",
    "title": "Reliability Test Engineer Intern - Energy Engineering",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -3513,6 +5331,9 @@
    "phd": false
   },
   {
+   "id": "9772fa7275571a26",
+   "pri": "California",
+   "src": "simplify",
    "title": "Robotics Modeling & Simulation Engineer Intern",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -3522,6 +5343,9 @@
    "phd": false
   },
   {
+   "id": "89c4a939ffe3b713",
+   "pri": "",
+   "src": "simplify",
    "title": "Machine Learning Software Engineer Intern - Summer 2027",
    "company": "Rippling",
    "location": "SF",
@@ -3531,6 +5355,9 @@
    "phd": false
   },
   {
+   "id": "4d6c216d702f495f",
+   "pri": "",
+   "src": "simplify",
    "title": "Data Science Intern - Summer 2027",
    "company": "Rippling",
    "location": "SF",
@@ -3540,6 +5367,9 @@
    "phd": false
   },
   {
+   "id": "e86ac9244b698be6",
+   "pri": "",
+   "src": "amazon",
    "title": "Security Engineer Internship \u2013 2027 (US)",
    "company": "Amazon",
    "location": "Seattle, Washington, USA",
@@ -3549,6 +5379,9 @@
    "phd": false
   },
   {
+   "id": "f7ac6913f6e690c7",
+   "pri": "California",
+   "src": "amazon",
    "title": "2027 Quantum Science Internship - PhD, Quantum Technologies team",
    "company": "Amazon",
    "location": "Pasadena, California, USA",
@@ -3558,6 +5391,9 @@
    "phd": true
   },
   {
+   "id": "c322e43b0c8fc705",
+   "pri": "",
+   "src": "amazon",
    "title": "2027 Data Science Internship - United States, PhD or Masters Student",
    "company": "Amazon",
    "location": "Seattle, Washington, USA",
@@ -3567,6 +5403,9 @@
    "phd": true
   },
   {
+   "id": "e8701014ee7051dc",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "2027 Summer Intern, MS/PhD, Software Engineer, Simulation Evaluation ML Model",
    "company": "Waymo",
    "location": "Mountain View, California, USA",
@@ -3576,6 +5415,9 @@
    "phd": true
   },
   {
+   "id": "94240acc18c54dc0",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "2027 Summer Intern, MS/PhD, Software/ML Engineer, Simulation",
    "company": "Waymo",
    "location": "Mountain View, California, USA",
@@ -3585,6 +5427,9 @@
    "phd": true
   },
   {
+   "id": "7dc47b9b1e1b2601",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Intern - Robotics",
    "company": "NVIDIA",
    "location": "Seattle, WA | Santa Clara, CA",
@@ -3594,6 +5439,9 @@
    "phd": false
   },
   {
+   "id": "9b0f8dc061fb44b7",
+   "pri": "California",
+   "src": "simplify",
    "title": "PhD Research Intern",
    "company": "NVIDIA",
    "location": "Santa Clara, CA",
@@ -3603,6 +5451,9 @@
    "phd": true
   },
   {
+   "id": "453ca5094bc8d97d",
+   "pri": "NYC",
+   "src": "greenhouse",
    "title": "PhD Intern, Data Science (2027)",
    "company": "Figma",
    "location": "San Francisco, CA \u2022 New York, NY",
@@ -3612,6 +5463,9 @@
    "phd": true
   },
   {
+   "id": "9708e421e90d8d85",
+   "pri": "",
+   "src": "simplify",
    "title": "Machine Learning Intern",
    "company": "Atlassian",
    "location": "Seattle, WA | SF",
@@ -3621,6 +5475,9 @@
    "phd": false
   },
   {
+   "id": "7ab9cdf5b48fc89a",
+   "pri": "California",
+   "src": "simplify",
    "title": "Software Engineer Intern - Energy Engineering",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -3630,6 +5487,9 @@
    "phd": false
   },
   {
+   "id": "a3f5329e640373aa",
+   "pri": "",
+   "src": "amazon",
    "title": "Data Engineer Internship - 2027 (US)",
    "company": "Amazon",
    "location": "Seattle, Washington, USA",
@@ -3639,6 +5499,9 @@
    "phd": false
   },
   {
+   "id": "1e4d211299fa4964",
+   "pri": "",
+   "src": "amazon",
    "title": "Business Intelligence Engineer Internship - 2027 (US)",
    "company": "Amazon",
    "location": "Seattle, Washington, USA",
@@ -3648,6 +5511,9 @@
    "phd": false
   },
   {
+   "id": "6187c4c94633466b",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Intern - Hardware and Systems Architecture",
    "company": "NVIDIA",
    "location": "Santa Clara, CA",
@@ -3657,6 +5523,9 @@
    "phd": false
   },
   {
+   "id": "7f8553816db27f67",
+   "pri": "California",
+   "src": "simplify",
    "title": "Architecture Research Intern - Architecture - 2027",
    "company": "NVIDIA",
    "location": "Seattle, WA | Santa Clara, CA | Westford, MA",
@@ -3666,6 +5535,9 @@
    "phd": false
   },
   {
+   "id": "2af13065b6ceb6dc",
+   "pri": "California",
+   "src": "simplify",
    "title": "PhD Research Intern - Generalist Embodied Agents Research",
    "company": "NVIDIA",
    "location": "Remote in USA | Santa Clara, CA",
@@ -3675,6 +5547,9 @@
    "phd": true
   },
   {
+   "id": "677bcbbfd4a71966",
+   "pri": "",
+   "src": "amazon",
    "title": "Software Development Engineer Intern - Summer 2027 (USA)",
    "company": "Amazon",
    "location": "Seattle, Washington, USA",
@@ -3684,6 +5559,9 @@
    "phd": false
   },
   {
+   "id": "e185ee822ad5b3c0",
+   "pri": "",
+   "src": "simplify",
    "title": "Factory Firmware Integration Intern - Energy Engineering",
    "company": "Tesla",
    "location": "Buffalo, NY",
@@ -3693,6 +5571,9 @@
    "phd": false
   },
   {
+   "id": "583e917f60ad276b",
+   "pri": "",
+   "src": "greenhouse",
    "title": "Software Engineer Intern (2027) - Austin, TX",
    "company": "Cloudflare",
    "location": "In-Office",
@@ -3702,6 +5583,9 @@
    "phd": false
   },
   {
+   "id": "ffbec46b18c6eb00",
+   "pri": "California",
+   "src": "simplify",
    "title": "Internship - Software Integration Engineer - Factory Firmware Team - Winter/Spring 2027",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -3711,6 +5595,9 @@
    "phd": false
   },
   {
+   "id": "56598927c0d389de",
+   "pri": "NYC",
+   "src": "ashby",
    "title": "Applied Scientist Intern",
    "company": "Ramp",
    "location": "New York, NY (HQ) | USA | Remote",
@@ -3720,6 +5607,9 @@
    "phd": false
   },
   {
+   "id": "0113d74692ac2848",
+   "pri": "California",
+   "src": "simplify",
    "title": "PhD Research Intern - Generative AI for Physical AI",
    "company": "NVIDIA",
    "location": "Santa Clara, CA",
@@ -3729,6 +5619,9 @@
    "phd": true
   },
   {
+   "id": "42df21fe5a6093ba",
+   "pri": "California",
+   "src": "simplify",
    "title": "Generative AI Research Intern - Fundamental Generative AI",
    "company": "NVIDIA",
    "location": "Santa Clara, CA",
@@ -3738,6 +5631,9 @@
    "phd": false
   },
   {
+   "id": "280acefbe76c36c7",
+   "pri": "",
+   "src": "greenhouse",
    "title": "Winter 2027 Software Engineer Co-op",
    "company": "Anduril",
    "location": "Quincy, Massachusetts, United States",
@@ -3747,6 +5643,9 @@
    "phd": false
   },
   {
+   "id": "dacb0a95c71a4b62",
+   "pri": "",
+   "src": "greenhouse",
    "title": "Winter 2027 Systems Engineer Co-op",
    "company": "Anduril",
    "location": "Quincy, Massachusetts, United States",
@@ -3756,6 +5655,9 @@
    "phd": false
   },
   {
+   "id": "a442a61bb7df4111",
+   "pri": "California",
+   "src": "simplify",
    "title": "Product Engineer Intern - Applications Engineering",
    "company": "Tesla",
    "location": "Fremont, CA",
@@ -3765,6 +5667,9 @@
    "phd": false
   },
   {
+   "id": "13278d819a944b02",
+   "pri": "California",
+   "src": "simplify",
    "title": "System Integration and Test Automation Engineer Intern - Energy Engineering",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -3774,6 +5679,21 @@
    "phd": false
   },
   {
+   "id": "efd2f34b4a4ad27c",
+   "pri": "",
+   "src": "ashby",
+   "title": "Camera & Imaging Intern",
+   "company": "Skydio",
+   "location": "Tampere, Finland | Finland | Remote",
+   "url": "https://jobs.ashbyhq.com/skydio/aabcda71-f098-4c42-a094-46dc9d832c94",
+   "posted": "2026-09-14",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "e10b78dac1c59d17",
+   "pri": "California",
+   "src": "simplify",
    "title": "Software Engineer Intern - Cybersecurity",
    "company": "Intuit",
    "location": "Mountain View, CA",
@@ -3783,6 +5703,9 @@
    "phd": false
   },
   {
+   "id": "6e23e82e074c0d0f",
+   "pri": "NYC",
+   "src": "simplify",
    "title": "AI Scientist Intern",
    "company": "Intuit",
    "location": "NYC | Mountain View, CA | Atlanta, GA | San Diego, CA",
@@ -3792,6 +5715,9 @@
    "phd": false
   },
   {
+   "id": "c09ed7fa84ab54c4",
+   "pri": "California",
+   "src": "simplify",
    "title": "AI Research Intern",
    "company": "Intuit",
    "location": "Mountain View, CA",
@@ -3801,6 +5727,9 @@
    "phd": false
   },
   {
+   "id": "2d26cde37c3423bd",
+   "pri": "California",
+   "src": "google",
    "title": "Data Scientist, Research Intern, PhD, Summer 2027",
    "company": "Google",
    "location": "Mountain View, CA, USA | Ann Arbor, MI, USA",
@@ -3810,6 +5739,9 @@
    "phd": true
   },
   {
+   "id": "1be82d5456aea1fb",
+   "pri": "California",
+   "src": "google",
    "title": "Student Researcher, BS/MS, Winter-Summer 2027",
    "company": "Google",
    "location": "Mountain View, CA, USA | Ann Arbor, MI, USA",
@@ -3819,6 +5751,9 @@
    "phd": false
   },
   {
+   "id": "df5bd62ac4cf675e",
+   "pri": "California",
+   "src": "google",
    "title": "User Experience Research Intern, PhD, Summer 2027",
    "company": "Google",
    "location": "Mountain View, CA, USA | Ann Arbor, MI, USA",
@@ -3828,6 +5763,9 @@
    "phd": true
   },
   {
+   "id": "b58338f31bb90dea",
+   "pri": "California",
+   "src": "google",
    "title": "User Experience Engineer Intern, PhD, Summer 2027",
    "company": "Google",
    "location": "Mountain View, CA, USA | Atlanta, GA, USA",
@@ -3837,6 +5775,9 @@
    "phd": true
   },
   {
+   "id": "2a0e1fd43fae8a24",
+   "pri": "California",
+   "src": "google",
    "title": "Student Researcher, PhD, Winter-Summer 2027",
    "company": "Google",
    "location": "Mountain View, CA, USA | Ann Arbor, MI, USA",
@@ -3846,6 +5787,9 @@
    "phd": true
   },
   {
+   "id": "3beb512a0de832de",
+   "pri": "California",
+   "src": "google",
    "title": "Business Data Scientist Intern, PhD, Summer 2027",
    "company": "Google",
    "location": "Mountain View, CA, USA | Ann Arbor, MI, USA",
@@ -3855,6 +5799,9 @@
    "phd": true
   },
   {
+   "id": "c27c52d2b01920ea",
+   "pri": "NYC",
+   "src": "greenhouse",
    "title": "Software Engineer Intern (Summer 2027)",
    "company": "Figma",
    "location": "San Francisco, CA \u2022 New York, NY",
@@ -3864,6 +5811,9 @@
    "phd": false
   },
   {
+   "id": "694b17ab0f0e3a64",
+   "pri": "NYC",
+   "src": "greenhouse",
    "title": "Software Engineer, Intern (Summer 2027) - US",
    "company": "DoorDash",
    "location": "New York, NY; San Francisco, CA; Sunnyvale, CA; Los Angeles, CA; Seattle, WA",
@@ -3873,6 +5823,9 @@
    "phd": false
   },
   {
+   "id": "edf7cc9352574751",
+   "pri": "California",
+   "src": "simplify",
    "title": "Research Intern",
    "company": "NVIDIA",
    "location": "Santa Clara, CA",
@@ -3882,6 +5835,9 @@
    "phd": false
   },
   {
+   "id": "51240b4796833cb6",
+   "pri": "California",
+   "src": "simplify",
    "title": "PhD Research Intern - Circuits",
    "company": "NVIDIA",
    "location": "Santa Clara, CA | Durham, NC",
@@ -3891,6 +5847,9 @@
    "phd": true
   },
   {
+   "id": "e67b030d82c2c309",
+   "pri": "California",
+   "src": "simplify",
    "title": "Software Engineer Intern - Data Platforms",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -3900,6 +5859,9 @@
    "phd": false
   },
   {
+   "id": "4f9e558e3fb20acf",
+   "pri": "California",
+   "src": "simplify",
    "title": "Robotics Physics Modeling Engineer Intern - Model Based Design - Optimus",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -3909,6 +5871,9 @@
    "phd": false
   },
   {
+   "id": "856dfcfaeb9e5bc1",
+   "pri": "California",
+   "src": "simplify",
    "title": "Content Integration Engineer Intern - Vehicle Firmware",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -3918,6 +5883,9 @@
    "phd": false
   },
   {
+   "id": "2ad2dc440bc8c875",
+   "pri": "California",
+   "src": "simplify",
    "title": "Data Engineer Intern - Fleet Analytics",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -3927,6 +5895,9 @@
    "phd": false
   },
   {
+   "id": "3a0f57f18479c29b",
+   "pri": "",
+   "src": "simplify",
    "title": "Software Engineer Intern",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -3936,6 +5907,9 @@
    "phd": false
   },
   {
+   "id": "af0518f327739b5a",
+   "pri": "",
+   "src": "simplify",
    "title": "Software Engineer Intern",
    "company": "Microsoft",
    "location": "Reston, VA",
@@ -3945,15 +5919,9 @@
    "phd": false
   },
   {
-   "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
-   "company": "Lyft",
-   "location": "New York, NY",
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
-   "posted": "2026-09-11",
-   "found": "2026-09-11",
-   "phd": false
-  },
-  {
+   "id": "e6711c48cd1a9dfe",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
    "company": "Lyft",
    "location": "San Francisco, CA",
@@ -3963,6 +5931,21 @@
    "phd": false
   },
   {
+   "id": "b696a288a6588e92",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
+   "company": "Lyft",
+   "location": "New York, NY",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
+   "posted": "2026-09-11",
+   "found": "2026-09-11",
+   "phd": false
+  },
+  {
+   "id": "c4e025fb7773dbd8",
+   "pri": "California",
+   "src": "simplify",
    "title": "Software Engineer Intern - Autonomy Systems Foundations",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -3972,6 +5955,9 @@
    "phd": false
   },
   {
+   "id": "762b9cac6bac366e",
+   "pri": "California",
+   "src": "simplify",
    "title": "Machine Learning Engineer Intern - Factory Software",
    "company": "Tesla",
    "location": "Fremont, CA",
@@ -3981,6 +5967,21 @@
    "phd": false
   },
   {
+   "id": "5f031ff8952a9ce9",
+   "pri": "California",
+   "src": "ashby",
+   "title": "Product Engineer Intern",
+   "company": "Hex",
+   "location": "San Francisco | United States | Remote",
+   "url": "https://jobs.ashbyhq.com/hex/45022740-b0ca-4a54-a98b-b90f9b4a9a30",
+   "posted": "2026-09-09",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "927c57c2a142832b",
+   "pri": "NYC",
+   "src": "greenhouse",
    "title": "Analytics Engineer Intern",
    "company": "Coinbase",
    "location": "Hybrid - New York, NY",
@@ -3990,6 +5991,9 @@
    "phd": false
   },
   {
+   "id": "1cbb5c7815dfc7c8",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "Machine Learning Engineer Intern",
    "company": "Coinbase",
    "location": "Hybrid - San Francisco, CA",
@@ -3999,6 +6003,9 @@
    "phd": false
   },
   {
+   "id": "35f58320aee1f818",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "Software Engineer Intern",
    "company": "Coinbase",
    "location": "Hybrid - San Francisco, CA",
@@ -4008,6 +6015,9 @@
    "phd": false
   },
   {
+   "id": "811e8c956e52744c",
+   "pri": "California",
+   "src": "simplify",
    "title": "Software Engineer Intern - Code Hardening & Framework Resilience - Robotaxi",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -4017,6 +6027,33 @@
    "phd": false
   },
   {
+   "id": "0422fc7468c4c8b6",
+   "pri": "California",
+   "src": "ashby",
+   "title": "Flight Test Intern - Summer 2027",
+   "company": "Skydio",
+   "location": "San Mateo, California, United States | United States",
+   "url": "https://jobs.ashbyhq.com/skydio/3eb06d6e-b6f0-4814-a80a-f1c43075873b",
+   "posted": "2026-09-04",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "061179edd4de1001",
+   "pri": "California",
+   "src": "ashby",
+   "title": "Product Design Engineer Intern",
+   "company": "Skydio",
+   "location": "San Mateo, California, United States | United States | Remote",
+   "url": "https://jobs.ashbyhq.com/skydio/e541e878-567c-4c03-add8-baf19c63418f",
+   "posted": "2026-09-04",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "93e9e0b80882d5c7",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "Software Engineering Intern (Summer 2027)",
    "company": "Scale AI",
    "location": "San Francisco, CA",
@@ -4026,6 +6063,9 @@
    "phd": false
   },
   {
+   "id": "60c5b2fc3108fa21",
+   "pri": "",
+   "src": "amazon",
    "title": "Software Development Engineer Intern/Co-Op, ROBOTICS - 2027",
    "company": "Amazon",
    "location": "North Reading, Massachusetts, USA",
@@ -4035,6 +6075,9 @@
    "phd": false
   },
   {
+   "id": "f470aaeb2905ef2e",
+   "pri": "California",
+   "src": "simplify",
    "title": "Embedded Software Engineer Intern - High Voltage Systems",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -4044,6 +6087,9 @@
    "phd": false
   },
   {
+   "id": "f8faa4c490b71c8a",
+   "pri": "California",
+   "src": "simplify",
    "title": "Software Integration Engineer Intern - Battery Management Systems",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -4053,6 +6099,9 @@
    "phd": false
   },
   {
+   "id": "7186bdddbf019b9a",
+   "pri": "California",
+   "src": "simplify",
    "title": "Software Engineer Intern - AI Tooling",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -4062,6 +6111,9 @@
    "phd": false
   },
   {
+   "id": "210b3d86f086dc17",
+   "pri": "California",
+   "src": "simplify",
    "title": "Access Control Systems Integration Engineer Intern - Access Control Systems",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -4071,6 +6123,9 @@
    "phd": false
   },
   {
+   "id": "180f041c979e3985",
+   "pri": "California",
+   "src": "simplify",
    "title": "Software Engineer Intern - Torque Path & Chassis Controls - Vehicle Software",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -4080,6 +6135,9 @@
    "phd": false
   },
   {
+   "id": "d09fc8d1861f0d06",
+   "pri": "California",
+   "src": "simplify",
    "title": "Embedded Software Engineer Intern - Optimus",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -4089,6 +6147,9 @@
    "phd": false
   },
   {
+   "id": "b62394d3ce6eb689",
+   "pri": "California",
+   "src": "simplify",
    "title": "Embedded Systems Software Engineer Intern - AI Platforms",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -4098,6 +6159,9 @@
    "phd": false
   },
   {
+   "id": "78eba0a9070129b7",
+   "pri": "California",
+   "src": "simplify",
    "title": "Software Integration Engineer Intern - Optimus",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -4107,6 +6171,9 @@
    "phd": false
   },
   {
+   "id": "cf5eefe302bc84fb",
+   "pri": "California",
+   "src": "simplify",
    "title": "Software Engineer Intern - SI Data Infrastructure",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -4116,6 +6183,21 @@
    "phd": false
   },
   {
+   "id": "e0fe818cdcf6b453",
+   "pri": "California",
+   "src": "ashby",
+   "title": "Autonomy Engineer Intern, Computer Vision / Deep Learning, 2027",
+   "company": "Skydio",
+   "location": "San Mateo, California, United States | United States",
+   "url": "https://jobs.ashbyhq.com/skydio/ae4a6f7d-a240-4fa2-8c8e-04cc906e4ef9",
+   "posted": "2026-09-03",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "33867f3c2bac8f47",
+   "pri": "NYC",
+   "src": "simplify",
    "title": "Software Engineer Intern",
    "company": "Adobe",
    "location": "Seattle, WA | SF | Austin, TX | San Jose, CA | Waltham, MA | NYC | Lehi, UT",
@@ -4125,6 +6207,9 @@
    "phd": false
   },
   {
+   "id": "27d6d3aa11d8d5a9",
+   "pri": "California",
+   "src": "simplify",
    "title": "Software Engineer Intern - Fullstack Engineer - Infrastructure Engineering",
    "company": "Tesla",
    "location": "Fremont, CA",
@@ -4134,6 +6219,9 @@
    "phd": false
   },
   {
+   "id": "3bd8b56f1aa3a18a",
+   "pri": "",
+   "src": "simplify",
    "title": "Data Scientist Intern",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -4143,6 +6231,9 @@
    "phd": false
   },
   {
+   "id": "44e263bcf713dcdf",
+   "pri": "NYC",
+   "src": "greenhouse",
    "title": "Software Engineer, Intern (Summer)",
    "company": "Stripe",
    "location": "San Francisco, Seattle, New York City",
@@ -4152,6 +6243,21 @@
    "phd": false
   },
   {
+   "id": "db7ecad245c6b3fb",
+   "pri": "NYC",
+   "src": "ashby",
+   "title": "Software Engineer Intern, Agent (Summer 2027)",
+   "company": "Sierra",
+   "location": "San Francisco, CA | New York, NY | United States",
+   "url": "https://jobs.ashbyhq.com/Sierra/34b31b67-268c-4270-b48f-72e59064c96e",
+   "posted": "2026-08-31",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "268ebf93d3104cc0",
+   "pri": "NYC",
+   "src": "simplify",
    "title": "Machine Learning Engineer Intern",
    "company": "Adobe",
    "location": "Seattle, WA | SF | Austin, TX | San Jose, CA | NYC | Lehi, UT",
@@ -4161,6 +6267,9 @@
    "phd": false
   },
   {
+   "id": "81f124dcd02622ba",
+   "pri": "NYC",
+   "src": "simplify",
    "title": "Software Engineer Intern - Full Stack",
    "company": "Intuit",
    "location": "Charlotte, NC | NYC | Mountain View, CA | Atlanta, GA | San Diego, CA",
@@ -4170,6 +6279,9 @@
    "phd": false
   },
   {
+   "id": "c5b2c342ad86fd65",
+   "pri": "California",
+   "src": "simplify",
    "title": "Backend Engineer Intern - Infrastructure Engineering",
    "company": "Tesla",
    "location": "Fremont, CA",
@@ -4179,6 +6291,9 @@
    "phd": false
   },
   {
+   "id": "c6393d307e7109b2",
+   "pri": "California",
+   "src": "simplify",
    "title": "Software Engineer Intern - Vehicle Software - Summer 2027",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -4188,6 +6303,9 @@
    "phd": false
   },
   {
+   "id": "79784a62fa6b46a2",
+   "pri": "",
+   "src": "simplify",
    "title": "Software Engineer Intern - Information Security - Spring 2027",
    "company": "Tesla",
    "location": "Bellevue, WA",
@@ -4197,6 +6315,9 @@
    "phd": false
   },
   {
+   "id": "e92a7413021a8e5a",
+   "pri": "California",
+   "src": "simplify",
    "title": "Automated Diagnostics Intern - Software Engineer",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -4206,6 +6327,9 @@
    "phd": false
   },
   {
+   "id": "aea6c28d16cce529",
+   "pri": "California",
+   "src": "amazon",
    "title": "Software Development Engineer Intern, Annapurna Labs - 2027",
    "company": "Amazon",
    "location": "Cupertino, California, USA",
@@ -4215,6 +6339,9 @@
    "phd": false
   },
   {
+   "id": "3fbd7868b78f1ca0",
+   "pri": "California",
+   "src": "simplify",
    "title": "AI Hardware Physical Design Engineer Intern - AI Hardware",
    "company": "Tesla",
    "location": "Palo Alto, CA | Austin, TX | Fort Collins, CO",
@@ -4224,6 +6351,69 @@
    "phd": false
   },
   {
+   "id": "7d52b399c4d596ef",
+   "pri": "California",
+   "src": "greenhouse",
+   "title": "Backend Software Engineering Intern 2027",
+   "company": "Verkada",
+   "location": "San Mateo, CA United States",
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/5210813007",
+   "posted": "2026-08-25",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "79557a878fd9de7d",
+   "pri": "California",
+   "src": "greenhouse",
+   "title": "Embedded Software Engineering Intern 2027",
+   "company": "Verkada",
+   "location": "San Mateo, CA United States",
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/5211595007",
+   "posted": "2026-08-25",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "fb2e4a9a865f7876",
+   "pri": "California",
+   "src": "greenhouse",
+   "title": "Frontend Software Engineering Intern 2027",
+   "company": "Verkada",
+   "location": "San Mateo, CA United States",
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/5210942007",
+   "posted": "2026-08-25",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "891b54ed5d2043e2",
+   "pri": "California",
+   "src": "greenhouse",
+   "title": "Mobile Software Engineering Intern 2027",
+   "company": "Verkada",
+   "location": "San Mateo, CA United States",
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/5219131007",
+   "posted": "2026-08-25",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "0b087eb0059807d2",
+   "pri": "California",
+   "src": "greenhouse",
+   "title": "Security Software Engineering Intern 2027",
+   "company": "Verkada",
+   "location": "San Mateo, CA United States",
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/5213881007",
+   "posted": "2026-08-25",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "12acc4c83e749404",
+   "pri": "",
+   "src": "simplify",
    "title": "Analytics & Insights Intern - Advanced Analytics",
    "company": "Procter & Gamble",
    "location": "Cincinnati, OH",
@@ -4233,6 +6423,9 @@
    "phd": false
   },
   {
+   "id": "4c45551951cbbfd9",
+   "pri": "",
+   "src": "simplify",
    "title": "Data & AI Engineering Intern",
    "company": "Procter & Gamble",
    "location": "Cincinnati, OH",
@@ -4242,6 +6435,9 @@
    "phd": false
   },
   {
+   "id": "8496d4737447f753",
+   "pri": "",
+   "src": "simplify",
    "title": "Data Scientist Intern",
    "company": "Procter & Gamble",
    "location": "Cincinnati, OH",
@@ -4251,6 +6447,9 @@
    "phd": false
   },
   {
+   "id": "68e5a8320e9261e2",
+   "pri": "",
+   "src": "simplify",
    "title": "IT Engineering Internship - Software, Platform, Network",
    "company": "Procter & Gamble",
    "location": "Cincinnati, OH",
@@ -4260,6 +6459,9 @@
    "phd": false
   },
   {
+   "id": "ed9a6063f5845861",
+   "pri": "California",
+   "src": "google",
    "title": "Research Intern, PhD, Summer 2027",
    "company": "Google",
    "location": "Mountain View, CA, USA | Atlanta, GA, USA",
@@ -4269,6 +6471,9 @@
    "phd": true
   },
   {
+   "id": "501baf7c5130778c",
+   "pri": "California",
+   "src": "google",
    "title": "Software Engineering Intern, PhD, Summer 2027",
    "company": "Google",
    "location": "Mountain View, CA, USA | Atlanta, GA, USA",
@@ -4278,6 +6483,9 @@
    "phd": true
   },
   {
+   "id": "557be165a2f57fec",
+   "pri": "California",
+   "src": "simplify",
    "title": "Internship - Fullstack Engineer - Applications Engineering - Winter/Spring 2027",
    "company": "Tesla",
    "location": "Fremont, CA",
@@ -4287,6 +6495,21 @@
    "phd": false
   },
   {
+   "id": "216227eb90a20215",
+   "pri": "California",
+   "src": "ashby",
+   "title": "Engineering Intern (Summer 2027)",
+   "company": "Decagon",
+   "location": "San Francisco | United States",
+   "url": "https://jobs.ashbyhq.com/decagon/16529089-a048-4bc3-8456-3f197135e00b",
+   "posted": "2026-08-20",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "ca8c37b93c1a4313",
+   "pri": "California",
+   "src": "simplify",
    "title": "Systems Software Engineering Intern",
    "company": "NVIDIA",
    "location": "Santa Clara, CA",
@@ -4296,6 +6519,9 @@
    "phd": false
   },
   {
+   "id": "c4aa051dcfb6cda0",
+   "pri": "California",
+   "src": "simplify",
    "title": "Deep Learning Intern - Deep Learning Applications and Algorithms - Deep Learning Frameworks and Libraries",
    "company": "NVIDIA",
    "location": "Santa Clara, CA",
@@ -4305,6 +6531,9 @@
    "phd": false
   },
   {
+   "id": "0e8a3f081058b368",
+   "pri": "California",
+   "src": "simplify",
    "title": "Software Engineering Intern",
    "company": "NVIDIA",
    "location": "Canada | Santa Clara, CA",
@@ -4314,6 +6543,9 @@
    "phd": false
   },
   {
+   "id": "66a3aa42420bcf3d",
+   "pri": "California",
+   "src": "simplify",
    "title": "Deep Learning Computer Architecture Intern",
    "company": "NVIDIA",
    "location": "Santa Clara, CA",
@@ -4323,6 +6555,9 @@
    "phd": false
   },
   {
+   "id": "c5b7a03ef27269f5",
+   "pri": "California",
+   "src": "simplify",
    "title": "Autonomous Vehicles and Robotics Intern",
    "company": "NVIDIA",
    "location": "Santa Clara, CA",
@@ -4332,6 +6567,9 @@
    "phd": false
   },
   {
+   "id": "7502b72b2659dfbd",
+   "pri": "NYC",
+   "src": "ashby",
    "title": "Software Engineer Intern (Summer 2027)",
    "company": "Notion",
    "location": "San Francisco, California | New York, New York | United States | Remote",
@@ -4341,6 +6579,9 @@
    "phd": false
   },
   {
+   "id": "350ae63dca08fc73",
+   "pri": "",
+   "src": "amazon",
    "title": "Automation Engineer Intern, (Nationwide) - Summer 2027",
    "company": "Amazon",
    "location": "Mt Juliet, Tennessee, USA",
@@ -4350,6 +6591,9 @@
    "phd": false
   },
   {
+   "id": "04790308166be38d",
+   "pri": "",
+   "src": "simplify",
    "title": "Software Engineer: AI/ML & LLM Intern",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -4359,6 +6603,9 @@
    "phd": false
   },
   {
+   "id": "3a269ec92791adb4",
+   "pri": "",
+   "src": "simplify",
    "title": "Full-Stack Product Engineer Intern - Web + Services",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -4368,6 +6615,9 @@
    "phd": false
   },
   {
+   "id": "a37facf505daaa79",
+   "pri": "",
+   "src": "simplify",
    "title": "Software Engineer Intern - Cloud & Distributed Backend",
    "company": "Microsoft",
    "location": "Redmond, WA",
@@ -4377,6 +6627,9 @@
    "phd": false
   },
   {
+   "id": "b93c6a5c6380580d",
+   "pri": "",
+   "src": "greenhouse",
    "title": "Spring 2027 Engineering Internship/Co-op",
    "company": "SpaceX",
    "location": "Flexible - Any SpaceX Site",
@@ -4386,6 +6639,9 @@
    "phd": false
   },
   {
+   "id": "f010ef462d4a4d18",
+   "pri": "",
+   "src": "greenhouse",
    "title": "Spring 2027 Graduate Engineer Internship/Co-op",
    "company": "SpaceX",
    "location": "Flexible - Any SpaceX Site",
@@ -4395,6 +6651,9 @@
    "phd": false
   },
   {
+   "id": "e3e49065a49b3cb5",
+   "pri": "",
+   "src": "greenhouse",
    "title": "Spring 2027 Software Engineering Internship/Co-op",
    "company": "SpaceX",
    "location": "Flexible - Any SpaceX Site",
@@ -4404,6 +6663,9 @@
    "phd": false
   },
   {
+   "id": "2d7976ffded095f1",
+   "pri": "",
+   "src": "greenhouse",
    "title": "Summer 2027 Engineering Internship/Co-op",
    "company": "SpaceX",
    "location": "Flexible - Any SpaceX Site",
@@ -4413,6 +6675,9 @@
    "phd": false
   },
   {
+   "id": "292304c9a0742a83",
+   "pri": "",
+   "src": "greenhouse",
    "title": "Summer 2027 Graduate Engineer Internship/Co-op",
    "company": "SpaceX",
    "location": "Flexible - Any SpaceX Site",
@@ -4422,6 +6687,9 @@
    "phd": false
   },
   {
+   "id": "4dd54e2e70f7133d",
+   "pri": "",
+   "src": "greenhouse",
    "title": "Summer 2027 Software Engineering Internship/Co-op",
    "company": "SpaceX",
    "location": "Flexible - Any SpaceX Site",
@@ -4431,6 +6699,9 @@
    "phd": false
   },
   {
+   "id": "073fe65b17bfba72",
+   "pri": "California",
+   "src": "simplify",
    "title": "Software Engineer Intern - Software Engineer - AI Infrastructure",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -4440,6 +6711,21 @@
    "phd": false
   },
   {
+   "id": "4f33fc31a0811d61",
+   "pri": "NYC",
+   "src": "ashby",
+   "title": "ML Research Intern",
+   "company": "Modal",
+   "location": "New York | San Francisco | United States",
+   "url": "https://jobs.ashbyhq.com/modal/38888294-6bc7-4dab-b072-6d0f0c2ed79a",
+   "posted": "2026-07-28",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "43a5b6a575d59dbf",
+   "pri": "",
+   "src": "simplify",
    "title": "Applied Data Solutions Program Intern",
    "company": "Apple",
    "location": "Austin, TX",
@@ -4449,6 +6735,9 @@
    "phd": false
   },
   {
+   "id": "63bae45d469a6a7f",
+   "pri": "NYC",
+   "src": "greenhouse",
    "title": "Campus AI Research Engineer - Deep Learning (Intern)",
    "company": "Jump Trading",
    "location": "Chicago; New York",
@@ -4458,6 +6747,9 @@
    "phd": false
   },
   {
+   "id": "d6947890dc490aa9",
+   "pri": "NYC",
+   "src": "greenhouse",
    "title": "Campus AI Research Engineer (Intern)",
    "company": "Jump Trading",
    "location": "Chicago; New York",
@@ -4467,6 +6759,9 @@
    "phd": false
   },
   {
+   "id": "2b14a1af4bdedae0",
+   "pri": "NYC",
+   "src": "greenhouse",
    "title": "Campus AI Research Engineer \u2013 Research Automation (Intern)",
    "company": "Jump Trading",
    "location": "Chicago; New York",
@@ -4476,6 +6771,9 @@
    "phd": false
   },
   {
+   "id": "63a5c6bb4d4ea59f",
+   "pri": "",
+   "src": "greenhouse",
    "title": "Campus Data Engineer (Intern)",
    "company": "Jump Trading",
    "location": "Chicago",
@@ -4485,6 +6783,9 @@
    "phd": false
   },
   {
+   "id": "78ca38e87fc90610",
+   "pri": "",
+   "src": "greenhouse",
    "title": "Campus Systems Engineer (Intern)",
    "company": "Jump Trading",
    "location": "Chicago",
@@ -4494,6 +6795,9 @@
    "phd": false
   },
   {
+   "id": "c2c38608518b2b80",
+   "pri": "California",
+   "src": "simplify",
    "title": "RL Engineer Intern - RL Engineer - Tesla AI",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -4503,6 +6807,9 @@
    "phd": false
   },
   {
+   "id": "c2c84b9e963e810f",
+   "pri": "California",
+   "src": "simplify",
    "title": "Machine Learning Intern - AI Engineer - Tesla AI",
    "company": "Tesla",
    "location": "Palo Alto, CA",
@@ -4512,6 +6819,9 @@
    "phd": false
   },
   {
+   "id": "2cc34dce76f8635b",
+   "pri": "",
+   "src": "ashby",
    "title": "Internship - Search Backend Infra Engineer",
    "company": "Perplexity",
    "location": "Belgrade | Serbia | Remote",
@@ -4521,6 +6831,9 @@
    "phd": false
   },
   {
+   "id": "e3dd4a4b2f8e340d",
+   "pri": "",
+   "src": "lever",
    "title": "Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial",
    "company": "Palantir",
    "location": "Chicago, IL | United States",
@@ -4530,6 +6843,9 @@
    "phd": false
   },
   {
+   "id": "181cd42641d603eb",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "2027 Software Engineer Intern",
    "company": "Anduril",
    "location": "Atlanta, Georgia, United States; Boston, Massachusetts, United States; Broomfield, Colorado, United States; Colorado Springs, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Irvine, California, United States; Reston, Virginia, United States; Seattle, Washington, United States",
@@ -4539,6 +6855,9 @@
    "phd": false
   },
   {
+   "id": "10bbb70b95fb7e32",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "Applied Research Intern, Proactive Intelligence & Customer World Models (PhD / Graduate Co-op)",
    "company": "Block",
    "location": "Bay Area, CA, United States of America",
@@ -4548,6 +6867,9 @@
    "phd": true
   },
   {
+   "id": "406a4e4211fccd4a",
+   "pri": "",
+   "src": "simplify",
    "title": "Machine Learning Software Engineer Intern",
    "company": "Rippling",
    "location": "SF",
@@ -4557,6 +6879,9 @@
    "phd": false
   },
   {
+   "id": "503983de8eb9eb34",
+   "pri": "California",
+   "src": "simplify",
    "title": "PhD Research Intern - Generative AI",
    "company": "NVIDIA",
    "location": "California | Santa Clara, CA | United States",
@@ -4566,6 +6891,9 @@
    "phd": true
   },
   {
+   "id": "dd38fed897afb0be",
+   "pri": "",
+   "src": "simplify",
    "title": "Software PhD Intern",
    "company": "Apple",
    "location": "United States",
@@ -4575,6 +6903,9 @@
    "phd": true
   },
   {
+   "id": "9e0a4ad340eafba5",
+   "pri": "",
+   "src": "simplify",
    "title": "Undergrad Engineering Intern",
    "company": "Apple",
    "location": "United States",
@@ -4584,6 +6915,9 @@
    "phd": false
   },
   {
+   "id": "d36f19ea77e40600",
+   "pri": "",
+   "src": "simplify",
    "title": "Hardware Technologies Engineering Intern",
    "company": "Apple",
    "location": "United States",
@@ -4593,6 +6927,9 @@
    "phd": false
   },
   {
+   "id": "5689094c1edab335",
+   "pri": "",
+   "src": "simplify",
    "title": "Software Undergrad Engineer Intern",
    "company": "Apple",
    "location": "United States",
@@ -4602,6 +6939,9 @@
    "phd": false
   },
   {
+   "id": "c28198e9baa9e498",
+   "pri": "",
+   "src": "simplify",
    "title": "Software Engineering Masters Intern",
    "company": "Apple",
    "location": "United States",
@@ -4611,6 +6951,9 @@
    "phd": false
   },
   {
+   "id": "66ddbf177d9ca583",
+   "pri": "",
+   "src": "simplify",
    "title": "Machine Learning and Artificial Intelligence Undergraduate Intern",
    "company": "Apple",
    "location": "United States",
@@ -4620,6 +6963,9 @@
    "phd": false
   },
   {
+   "id": "2b8a14710ddb674a",
+   "pri": "",
+   "src": "simplify",
    "title": "Machine Learning and Artificial Intelligence Intern",
    "company": "Apple",
    "location": "United States",
@@ -4629,6 +6975,9 @@
    "phd": false
   },
   {
+   "id": "3b08bc6b40ccfcba",
+   "pri": "",
+   "src": "simplify",
    "title": "Machine Learning and Artificial Intelligence PhD Intern",
    "company": "Apple",
    "location": "United States",
@@ -4638,6 +6987,9 @@
    "phd": true
   },
   {
+   "id": "de0a0cfd0492b1c6",
+   "pri": "",
+   "src": "ashby",
    "title": "Machine Learning Intern/Co-op (Winter 2027)",
    "company": "Cohere",
    "location": "Canada | Europe | United States | United Kingdom | Remote",
@@ -4647,6 +6999,9 @@
    "phd": false
   },
   {
+   "id": "336e54c14501ed2e",
+   "pri": "NYC",
+   "src": "simplify",
    "title": "Software Engineer Intern",
    "company": "Salesforce",
    "location": "Palo Alto, CA | Seattle, WA | Indianapolis, IN | SF | NYC | Bellevue, WA | Atlanta, GA | Burlington, MA",
@@ -4656,6 +7011,9 @@
    "phd": false
   },
   {
+   "id": "2adbd9de14110b6f",
+   "pri": "NYC",
+   "src": "simplify",
    "title": "Software Engineer Intern",
    "company": "Salesforce",
    "location": "Palo Alto, CA | Seattle, WA | Indianapolis, IN | SF | NYC | Bellevue, WA | Atlanta, GA | Burlington, MA",
@@ -4665,6 +7023,9 @@
    "phd": false
   },
   {
+   "id": "7128b40f39303d5a",
+   "pri": "California",
+   "src": "ashby",
    "title": "Research Internship (Winter 2027)",
    "company": "Cohere",
    "location": "Canada | San Francisco | Europe | London | United States | United Kingdom | Toronto | Montreal | Remote",
@@ -4674,6 +7035,9 @@
    "phd": false
   },
   {
+   "id": "11c5303fd287d026",
+   "pri": "",
+   "src": "lever",
    "title": "Year at Palantir - Forward Deployed Software Engineer, Internship - USG",
    "company": "Palantir",
    "location": "Washington, D.C. | United States",
@@ -4683,6 +7047,9 @@
    "phd": false
   },
   {
+   "id": "793f5cbdba16fd68",
+   "pri": "NYC",
+   "src": "ashby",
    "title": "Software Engineering Intern, Backend",
    "company": "Ramp",
    "location": "New York, NY (HQ) | USA",
@@ -4692,6 +7059,21 @@
    "phd": false
   },
   {
+   "id": "88354a7d81f4e77c",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "Software Engineer (New Grad Program)",
+   "company": "Sigma Computing",
+   "location": "San Francisco, CA and New York City, NY",
+   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7690411003",
+   "posted": "2026-04-06",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "3a681539113c4a90",
+   "pri": "NYC",
+   "src": "lever",
    "title": "Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial",
    "company": "Palantir",
    "location": "New York, NY | United States",
@@ -4701,6 +7083,9 @@
    "phd": false
   },
   {
+   "id": "69c1df5b70a9b29d",
+   "pri": "NYC",
+   "src": "lever",
    "title": "Year at Palantir - Forward Deployed Software Engineer, Internship - USG",
    "company": "Palantir",
    "location": "New York, NY | United States",
@@ -4710,6 +7095,9 @@
    "phd": false
   },
   {
+   "id": "677e564227fb2f92",
+   "pri": "NYC",
+   "src": "lever",
    "title": "Year at Palantir - Software Engineer, Internship",
    "company": "Palantir",
    "location": "New York, NY | United States",
@@ -4719,6 +7107,9 @@
    "phd": false
   },
   {
+   "id": "666cfcbfe9a9f44b",
+   "pri": "NYC",
+   "src": "lever",
    "title": "Forward Deployed Software Engineer, Internship - France",
    "company": "Palantir",
    "location": "New York, NY | United States",
@@ -4728,6 +7119,9 @@
    "phd": false
   },
   {
+   "id": "1d37d25fbe4366a3",
+   "pri": "",
+   "src": "lever",
    "title": "Forward Deployed Software Engineer, Internship - US Government",
    "company": "Palantir",
    "location": "Honolulu, HI | United States",
@@ -4737,6 +7131,9 @@
    "phd": false
   },
   {
+   "id": "fc42e777877695fb",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "Validation Engineering Intern [Winter 2027]",
    "company": "Figure AI",
    "location": "San Jose, CA",
@@ -4746,6 +7143,9 @@
    "phd": false
   },
   {
+   "id": "4133ac5fa471ae83",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "Firmware Engineering Intern [Winter 2027]",
    "company": "Figure AI",
    "location": "San Jose, CA",
@@ -4755,6 +7155,9 @@
    "phd": false
   },
   {
+   "id": "26564536f1876041",
+   "pri": "California",
+   "src": "lever",
    "title": "Software Engineer, Internship - Infrastructure",
    "company": "Palantir",
    "location": "Palo Alto, CA | United States",
@@ -4764,6 +7167,9 @@
    "phd": false
   },
   {
+   "id": "934a4bac497db922",
+   "pri": "",
+   "src": "lever",
    "title": "Software Engineer, Internship - Production Infrastructure",
    "company": "Palantir",
    "location": "Washington, D.C. | United States",
@@ -4773,6 +7179,9 @@
    "phd": false
   },
   {
+   "id": "f238df7b73042be3",
+   "pri": "NYC",
+   "src": "lever",
    "title": "Software Engineer, Internship - Infrastructure",
    "company": "Palantir",
    "location": "New York, NY | United States",
@@ -4782,6 +7191,9 @@
    "phd": false
   },
   {
+   "id": "b786c70b4a2e9131",
+   "pri": "",
+   "src": "lever",
    "title": "Software Engineer, Internship - Production Infrastructure",
    "company": "Palantir",
    "location": "Seattle, WA | United States",
@@ -4791,6 +7203,9 @@
    "phd": false
   },
   {
+   "id": "3c4370631a57bc76",
+   "pri": "NYC",
+   "src": "lever",
    "title": "Software Engineer, Internship - Production Infrastructure",
    "company": "Palantir",
    "location": "New York, NY | United States",
@@ -4800,6 +7215,9 @@
    "phd": false
   },
   {
+   "id": "28bc3be0cdd8a3b3",
+   "pri": "",
+   "src": "lever",
    "title": "Software Engineer, Internship",
    "company": "Palantir",
    "location": "Denver, CO | United States",
@@ -4809,6 +7227,9 @@
    "phd": false
   },
   {
+   "id": "8f040563fbfeaf3b",
+   "pri": "NYC",
+   "src": "lever",
    "title": "Software Engineer, Internship - Defense Tech",
    "company": "Palantir",
    "location": "New York, NY | United States",
@@ -4818,6 +7239,9 @@
    "phd": false
   },
   {
+   "id": "da3b79107f771a51",
+   "pri": "California",
+   "src": "lever",
    "title": "Software Engineer, Internship - Defense Tech",
    "company": "Palantir",
    "location": "Palo Alto, CA | United States",
@@ -4827,6 +7251,9 @@
    "phd": false
   },
   {
+   "id": "c61640aada96eb41",
+   "pri": "",
+   "src": "lever",
    "title": "Software Engineer, Internship - Defense Tech",
    "company": "Palantir",
    "location": "Washington, D.C. | United States",
@@ -4836,6 +7263,9 @@
    "phd": false
   },
   {
+   "id": "93efa56fe606e1c6",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "PhD GenAI Research Scientist Intern",
    "company": "Databricks",
    "location": "San Francisco, California",
@@ -4845,6 +7275,9 @@
    "phd": true
   },
   {
+   "id": "721a24b4c21374d3",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "Data Science Intern (2027 Start)",
    "company": "Databricks",
    "location": "Mountain View, California; San Francisco, California",
@@ -4854,6 +7287,9 @@
    "phd": false
   },
   {
+   "id": "2e3b2f2885776b7b",
+   "pri": "California",
+   "src": "greenhouse",
    "title": "Software Engineering Intern (2027)",
    "company": "Databricks",
    "location": "Bellevue, Washington; Mountain View, California; San Francisco, California; Vancouver, Canada",
@@ -4863,6 +7299,9 @@
    "phd": false
   },
   {
+   "id": "c04abd2d91d91974",
+   "pri": "NYC",
+   "src": "lever",
    "title": "Information Security Engineer, Internship",
    "company": "Palantir",
    "location": "New York, NY | United States",
@@ -4872,6 +7311,9 @@
    "phd": false
   },
   {
+   "id": "bf10775778808aa8",
+   "pri": "NYC",
+   "src": "lever",
    "title": "Forward Deployed Software Engineer, Internship - US Government",
    "company": "Palantir",
    "location": "New York, NY | United States",
@@ -4881,6 +7323,9 @@
    "phd": false
   },
   {
+   "id": "74ebc4cc8b6b97d3",
+   "pri": "NYC",
+   "src": "lever",
    "title": "Software Engineer, Internship",
    "company": "Palantir",
    "location": "New York, NY | United States",
@@ -4890,6 +7335,9 @@
    "phd": false
   },
   {
+   "id": "32549b5e1c205607",
+   "pri": "",
+   "src": "lever",
    "title": "Forward Deployed Software Engineer, Internship - US Government",
    "company": "Palantir",
    "location": "Washington, D.C. | United States",
@@ -4899,6 +7347,9 @@
    "phd": false
   },
   {
+   "id": "82ae7e684a8b8f3a",
+   "pri": "",
+   "src": "lever",
    "title": "Software Engineer, Internship",
    "company": "Palantir",
    "location": "Washington, D.C. | United States",
@@ -4908,6 +7359,9 @@
    "phd": false
   },
   {
+   "id": "1fa7660c37f7c857",
+   "pri": "California",
+   "src": "lever",
    "title": "Software Engineer, Internship",
    "company": "Palantir",
    "location": "Palo Alto, CA | United States",
@@ -4917,6 +7371,9 @@
    "phd": false
   },
   {
+   "id": "e16f915c4617f4f1",
+   "pri": "NYC",
+   "src": "lever",
    "title": "Privacy and Civil Liberties Software Engineer, Internship",
    "company": "Palantir",
    "location": "New York, NY | United States",
