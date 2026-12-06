@@ -248,7 +248,8 @@ def main() -> int:
         if n:
             print(f"handled {n} Telegram updates")
 
-    if (not args.dry_run or args.score) and not bootstrap and not args.digest:
+    if (not args.dry_run or args.score) and not bootstrap and not args.digest \
+            and not args.build_site:   # a site rebuild must never spend AI calls
         n = pipeline.score_new(new, store, llm, profile, session, ai_cfg)
         if n:
             print(f"fit-scored {n} jobs")

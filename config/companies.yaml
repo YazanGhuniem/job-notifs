@@ -244,9 +244,10 @@ companies:
     ats: ashby
     token: harvey
   abnormal:
-    name: Abnormal Security
+    name: Abnormal Security   # Greenhouse board gone (404) Dec 2026; new ATS unknown
     ats: greenhouse
     token: abnormalsecurity
+    enabled: false
   zocdoc:
     name: Zocdoc
     ats: greenhouse
