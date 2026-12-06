@@ -130,6 +130,7 @@ companies:
   instacart:   {name: Instacart,   ats: greenhouse, token: instacart}    # 122
   twitch:      {name: Twitch,      ats: greenhouse, token: twitch}       # 66
   duolingo:    {name: Duolingo,    ats: greenhouse, token: duolingo}     # 60
+  duolingo_uni: {name: Duolingo,   ats: greenhouse, token: duolingounirecruitment}  # interns live here
   nextdoor:    {name: Nextdoor,    ats: greenhouse, token: nextdoor}     # 16
   squarespace: {name: Squarespace, ats: greenhouse, token: squarespace}  # 16
   coursera:    {name: Coursera,    ats: greenhouse, token: coursera}     # 12
@@ -143,7 +144,7 @@ companies:
   figma:       {name: Figma,       ats: greenhouse, token: figma}        # 174
   notion:      {name: Notion,      ats: ashby,      token: notion}       # 127
   linear:      {name: Linear,      ats: ashby,      token: linear}       # 25
-  vercel:      {name: Vercel,      ats: ashby,      token: vercel}       # 0 open
+  vercel:      {name: Vercel,      ats: greenhouse, token: vercel}       # moved off Ashby (empty) Dec 2026
   discord:     {name: Discord,     ats: greenhouse, token: discord}      # 50
   asana:       {name: Asana,       ats: greenhouse, token: asana}        # 148
 

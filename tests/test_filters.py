@@ -4,6 +4,7 @@ These lock in the tricky cases found while tuning against ~16k real postings.
 Run: python -m tests.test_filters   (or: pytest tests/)
 """
 
+from datetime import date
 from pathlib import Path
 
 import yaml
@@ -188,7 +189,9 @@ def test_areas():
 def test_titles():
     failures = []
     for title, expected, why in TITLES:
-        got = F.evaluate(job(title)).ok
+        # Pinned date: the table names Fall 2026 roles, which the season gate
+        # would (correctly) start dropping once 2026 is over.
+        got = F.evaluate(job(title), today=date(2026, 6, 1)).ok
         if got != expected:
             failures.append(f"  {title!r}: expected {expected}, got {got}"
                             f"{'  <- ' + why if why else ''}")
@@ -230,6 +233,93 @@ def test_uid_is_stable_across_title_edits():
     a = Job(company="X", title="SWE Intern", url="", job_id="99")
     b = Job(company="X", title="SWE Intern (Summer 2027)", url="", job_id="99")
     assert a.uid == b.uid
+
+
+# --- data-correctness fixes (Dec 2026 audit) --------------------------------
+
+def test_season_end_parsing():
+    from src.filters import season_end
+    assert season_end("Software Engineer Intern") is None
+    assert season_end("SWE Intern (Summer 2027)") == date(2027, 8, 31)
+    assert season_end("2027 Summer Intern, MS/PhD") == date(2027, 8, 31)
+    assert season_end("Intern (Fall 2025/Summer 2026)") == date(2026, 8, 31)
+    assert season_end("Intern - Winter/Spring 2027") == date(2027, 5, 31)
+    assert season_end("Firmware Intern [Winter 2027]") == date(2028, 4, 30)
+    assert season_end("Software Engineering Intern (2027)") == date(2027, 12, 31)
+    assert season_end("Intern, req 2026.11") is None, "not a year"
+
+
+def test_past_season_dropped():
+    dec = date(2026, 12, 5)
+    v = F.evaluate(job("Software Engineer Intern (Fall 2025/Summer 2026)"), today=dec)
+    assert (v.ok, v.reason) == (False, "past-season")
+    assert F.evaluate(job("Full Stack Engineer, Intern Summer 2026"), today=dec).reason == "past-season"
+    assert F.evaluate(job("Software Engineer Intern (Summer 2027)"), today=dec).ok
+    assert F.evaluate(job("2026 Fall Software Engineering Intern"), today=dec).ok, "fall runs to Dec 31"
+    assert F.evaluate(job("Software Engineering Intern (2026-2027)"), today=dec).ok, "any future year keeps it"
+    assert F.evaluate(job("Software Engineer Intern"), today=dec).ok, "no year = keep"
+
+
+def test_audit_misses_now_match():
+    for title, dept in [
+        ("2027 Applied Science Internship - Gen AI & Large Language Models - "
+         "United States, PhD Student Science Recruiting", "Applied Science"),
+        ("Area Manager Intern - Summer 2027 (California), University Recruiting", ""),
+        ("AI Engineering Intern, Operational Safety [Summer 2027]",
+         "Safety Policy and Strategy"),
+        ("Member of Technical Staff, Intern", ""),
+        ("Full Stack Engineer Intern", ""),
+        ("Enterprise Security Intern (Summer 2027)", ""),
+        ("Finance AI Engineer Intern", ""),
+        ("2027 Summer Intern, MS/PhD, Research, Perception Foundation Models", ""),
+    ]:
+        expect = not title.startswith("Area Manager")
+        got = F.evaluate(job(title, department=dept), today=date(2026, 12, 5)).ok
+        assert got == expect, (title, got)
+    # still vetoed
+    assert not F.evaluate(job("Sourcing Recruiter Intern")).ok
+    assert not F.evaluate(job("Engineering Intern", department="Mechanical")).ok, \
+        "department still vetoes when it supplied no CS signal of its own"
+
+
+def test_us_shorthand_beats_foreign_offices():
+    assert F.location_ok("NY, SF, London (UK) & Toronto (CA) (In-Person)")
+    assert not F.location_ok("London (UK) & Toronto (CA)")
+
+
+def test_still_listed_jobs_are_never_pruned(tmp_path):
+    from src.state import State
+    st = State(tmp_path / "s.json")
+    st.seen = {"old_open": "2026-01-01T00:00:00+00:00",
+               "old_gone": "2026-01-01T00:00:00+00:00"}
+    st.touch(["old_open"])
+    st.save()
+    st2 = State(tmp_path / "s.json")
+    assert st2.has_seen("old_open"), "still listed -> must not re-alert"
+    assert not st2.has_seen("old_gone")
+    assert st2.seen["old_open"].startswith("2026-01-01"), "first-seen kept"
+
+
+def test_empty_board_alerts_once_after_a_week(tmp_path):
+    from src.state import State
+    st = State(tmp_path / "s.json")
+    assert not st.record_count("vercel", 0)
+    st.empty["vercel"] = "2026-01-01"
+    assert st.record_count("vercel", 0)
+    assert not st.record_count("vercel", 0), "only once"
+    assert not st.record_count("vercel", 5) and "vercel" not in st.empty
+
+
+def test_simplify_stale_rows():
+    import time
+    from src.providers.simplify import _stale
+    old = time.time() - 200 * 86400
+    new = time.time() - 10 * 86400
+    assert _stale({"terms": ["Summer 2025"], "date_posted": old})
+    assert not _stale({"terms": ["Summer 2025"], "date_posted": new}), \
+        "fresh row with a stale tag is kept"
+    assert not _stale({"terms": ["Summer 2025", "Summer 2099"], "date_posted": old})
+    assert not _stale({"terms": ["N/A"], "date_posted": old})
 
 
 if __name__ == "__main__":

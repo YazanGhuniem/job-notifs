@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import re
 from dataclasses import dataclass
+from datetime import date
 
 from .models import Job
 
@@ -155,6 +156,52 @@ NO_GEOGRAPHY_RE = re.compile(
 
 PHD_RE = re.compile(r"\b(ph\.?d|doctoral|doctorate)\b", re.I)
 
+# City shorthands that only ever mean the US. Checked before the non-US
+# markers, so "NY, SF, London (UK) & Toronto (CA)" still counts as US.
+STRONG_US_TOKENS = {"nyc", "ny", "sf", "sfo"}
+
+# -- season gate --------------------------------------------------------------
+_SEASON = r"(spring|summer|fall|autumn|winter)"
+_YEAR_RE = re.compile(r"(?<![\d.])(20[2-3]\d)(?![\d.])")
+
+
+def _season_end(season: str | None, year: int) -> date:
+    """Last day an internship labelled `season year` could still be running.
+
+    Generous on purpose: "Winter 2026" means Jan-Apr 2026 to some companies
+    and Dec 2026 - Apr 2027 to others, so it runs to April of the next year.
+    """
+    if season == "winter":
+        return date(year + 1, 4, 30)
+    if season == "spring":
+        return date(year, 5, 31)
+    if season == "summer":
+        return date(year, 8, 31)
+    return date(year, 12, 31)          # fall / autumn / bare year
+
+
+def season_end(text: str) -> date | None:
+    """Latest end date of any season/year named in `text`; None if no year.
+
+    "Fall 2025/Summer 2026" -> 2026-08-31. "2027 Summer Intern" -> 2027-08-31.
+    """
+    text = (text or "").lower()
+    ends = []
+    for m in _YEAR_RE.finditer(text):
+        before = re.findall(_SEASON, text[max(0, m.start() - 16):m.start()])
+        after = re.match(r"[\s\-,]*" + _SEASON, text[m.end():m.end() + 12])
+        season = before[-1] if before else (after.group(1) if after else None)
+        if season == "autumn":
+            season = "fall"
+        ends.append(_season_end(season, int(m.group(1))))
+    return max(ends) if ends else None
+
+
+def season_over(text: str, today: date | None = None) -> bool:
+    """True when every season/year named in `text` has already ended."""
+    end = season_end(text)
+    return end is not None and end < (today or date.today())
+
 
 def _compile(patterns: list[str]) -> list[re.Pattern]:
     return [re.compile(p, re.I) for p in patterns or []]
@@ -176,6 +223,7 @@ class Filters:
         self.internship = _compile(cfg.get("internship", []))
         self.internship_exclude = _compile(cfg.get("internship_exclude", []))
         self.cs_include = _compile(cfg.get("cs_include", []))
+        self.cs_include_generic = _compile(cfg.get("cs_include_generic", []))
         self.cs_exclude = _compile(cfg.get("cs_exclude", []))
         self.cs_exclude_override = _compile(cfg.get("cs_exclude_override", []))
 
@@ -192,6 +240,7 @@ class Filters:
             for label, names in (cfg.get("priority_areas") or {}).items()
         }
         self.exclude_phd = cfg.get("exclude_phd", False)
+        self.drop_past_seasons = cfg.get("drop_past_seasons", True)
         self.max_alerts = cfg.get("max_alerts_per_run", 15)
         self.company_caps = {
             str(k).strip().lower(): int(v)
@@ -322,7 +371,7 @@ class Filters:
         is_canada = any(m in loc for m in CANADA_MARKERS)
 
         # A posting listing several offices counts if ANY of them is in the US.
-        if any(m in loc for m in US_MARKERS):
+        if any(m in loc for m in US_MARKERS) or tokens & STRONG_US_TOKENS:
             return True
         if allow_ca and is_canada:
             return True
@@ -354,7 +403,8 @@ class Filters:
         return False
 
     # -- full evaluation ---------------------------------------------------
-    def evaluate(self, job: Job, assume_us: bool = False) -> Verdict:
+    def evaluate(self, job: Job, assume_us: bool = False,
+                 today: date | None = None) -> Verdict:
         title = job.title.lower()
         # Department is included for the CS gate only: "Intern" in a
         # department name shouldn't satisfy gate 1.
@@ -365,14 +415,29 @@ class Filters:
         if _any(self.internship_exclude, title):
             return Verdict(False, "internship-role-excluded")
 
-        if not _any(self.cs_include, cs_text):
+        # "Software Engineer Intern (Summer 2026)" in December 2026: still
+        # listed, long over. Only the title counts — descriptions mention
+        # graduation years and past cohorts all the time.
+        if self.drop_past_seasons and season_over(title, today):
+            return Verdict(False, "past-season")
+
+        if not (_any(self.cs_include, cs_text)
+                or _any(self.cs_include_generic, cs_text)):
             return Verdict(False, "no-cs-signal")
 
         # The veto always applies — generic allow patterns like "engineering
         # intern" would otherwise wave through "Mechanical Engineer Intern".
         # cs_exclude_override immunizes titles that are unambiguously software
         # even with a veto word present ("ML Intern, Silicon Architecture").
-        if _any(self.cs_exclude, cs_text) and not _any(
+        # When the title carries its own CS signal, only the title is vetoed:
+        # Amazon files "Data Center Infrastructure Engineer" under
+        # "Facilities", Zoox files "AI Engineering Intern" under "Safety
+        # Policy and Strategy". The department only gets a say when it was
+        # the department that supplied the CS signal in the first place.
+        # The override still reads the department too ("Research Scientist
+        # Intern - Robot Policy" filed under Machine Learning stays in).
+        veto_text = title if _any(self.cs_include, title) else cs_text
+        if _any(self.cs_exclude, veto_text) and not _any(
             self.cs_exclude_override, cs_text
         ):
             return Verdict(False, "non-cs-discipline")
