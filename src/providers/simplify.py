@@ -14,8 +14,25 @@ already covered by a direct provider.
 
 from __future__ import annotations
 
+import time
+
+from ..filters import season_over
 from ..models import Job
 from .base import TIMEOUT, clean
+
+# Simplify keeps some last-cycle rows "active" long after the season ends
+# (Apple's Summer 2026 reqs, still listed in December). Its season tags are
+# also often stale on fresh rows, so a row is only dropped when EVERY tag is
+# past AND the row itself is old.
+STALE_AFTER_DAYS = 150
+
+
+def _stale(row: dict) -> bool:
+    terms = [t for t in (row.get("terms") or []) if t and t != "N/A"]
+    if not terms or not all(season_over(t) for t in terms):
+        return False
+    posted = row.get("date_posted") or 0
+    return time.time() - float(posted) > STALE_AFTER_DAYS * 86400
 
 
 def _norm(name: str) -> str:
@@ -40,6 +57,8 @@ def fetch(session, company: str, cfg: dict) -> list[Job]:
 
         for row in r.json():
             if not row.get("active") or not row.get("is_visible", True):
+                continue
+            if _stale(row):
                 continue
             name = row.get("company_name") or ""
             if allow and _norm(name) not in allow:

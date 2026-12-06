@@ -189,6 +189,7 @@ def main() -> int:
     session = make_session()
     all_jobs: list[Job] = []
     errors: list[tuple[str, str]] = []
+    counts: dict[str, int] = {}
 
     with cf.ThreadPoolExecutor(max_workers=WORKERS) as pool:
         futures = [
@@ -202,6 +203,7 @@ def main() -> int:
                 print(f"  ✗ {name}: {err}", file=sys.stderr)
             else:
                 all_jobs.extend(jobs)
+                counts[name] = len(jobs)
                 print(f"  ✓ {name}: {len(jobs)} postings")
 
     print(f"\nfetched {len(all_jobs)} postings from "
@@ -228,6 +230,9 @@ def main() -> int:
     matches, capped = filters.apply_caps(matches)
     for job, _ in capped:
         state.mark_seen(job.uid)
+    # Everything still listed gets its last-seen date refreshed, so a posting
+    # open for months is never pruned from state and re-sent as "new".
+    state.touch(j.uid for j, _ in matches + capped)
     if capped:
         print(f"{len(capped)} dropped by company_caps")
 
@@ -336,6 +341,12 @@ def main() -> int:
     ok_names = {c for c in companies} - {n for n, _ in errors}
     for name in ok_names:
         state.record_success(name)
+        if state.record_count(name, counts.get(name, 0)):
+            tg.send(
+                f"⚠️ <b>{name}</b>'s job board has listed nothing for a week.\n\n"
+                "<i>It probably moved to a different ATS. "
+                "Run tools/discover.py to find the new one.</i>"
+            )
     for name, err in errors:
         if state.record_failure(name):
             tg.send(

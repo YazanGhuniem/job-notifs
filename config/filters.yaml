@@ -40,8 +40,8 @@ cs_include:
   - '\bsoftware\b'
   - '\bswe\b'
   - '\bsde\b'
+  - '\bai engineer'   # NVIDIA "Finance AI Engineer Intern"
   - '\bsdet\b'
-  - '\bdevelop(er|ment) engineer\b'
   - '\bprogrammer\b'
   - '\bweb develop'
   - '\bapplication develop'
@@ -79,7 +79,7 @@ cs_include:
   - '\bback-end\b'
   - '\bfrontend\b'
   - '\bfront-end\b'
-  - '\bfull-?stack\b'
+  - '\bfull[- ]?stack\b'
   - '\binfrastructure\b'
   - '\bplatform engineer'
   - '\bdistributed systems\b'
@@ -114,13 +114,17 @@ cs_include:
   - '\bcomputer science\b'
   - '\bproduct engineer\b'
   - '\bforward deployed\b'
+  - '\bmember of technical staff\b'   # AI labs' name for SWE (Abridge, OpenAI)
+  - '\bsecurity (intern(ship)?|co-?op)\b'   # "Enterprise Security Intern"
+  - '\btest automation\b'
+  # ML research titles that never say "ML" (Waymo, Amazon)
+  - '\bfoundation models?\b'
+  - '\b(large )?(language|multimodal|vision[- ]language) models?\b'
+  - '\bworld model'
+  - '\breinforcement learning\b'
   - '\bengineer(ing)?, (software|backend|frontend|infrastructure|data|ml|ai)'
   # Generic "Engineering Intern" with no discipline named — usually software
   # at a software company. Fail-open; the veto list below catches the rest.
-  - '\bengineering intern(ship)?\b'
-  - '\bengineer intern(ship)?\b'
-  - '\btechnology (intern|analyst)\b'
-  - '\btech(nical)? intern(ship)?\b'
   # Enterprise/bank naming. Big non-tech employers rarely say "software" in a
   # title — they say IT, Information Technology, or name a rotational program.
   - '\binformation technology\b'
@@ -132,6 +136,18 @@ cs_include:
   # no discipline named — the software/data ones and the formulation-chemistry
   # ones share a title, so this fails open and the veto list below sorts them
   # out (chemical / materials / mechanical R&D gets dropped there).
+
+# Gate 2, continued — GENERIC titles that say nothing about the discipline
+# ("Engineering Intern", "R&D Engineer Co-op"). They pass gate 2 like the
+# list above, but because they're vague, the department still gets a vote in
+# the veto: "Engineering Intern" filed under Mechanical is dropped. A title
+# matching the SPECIFIC list above is judged on its title alone.
+cs_include_generic:
+  - '\bdevelop(er|ment) engineer\b'
+  - '\bengineering intern(ship)?\b'
+  - '\bengineer intern(ship)?\b'
+  - '\btechnology (intern|analyst)\b'
+  - '\btech(nical)? intern(ship)?\b'
   - '\br\s?&\s?d\b'
   - '\bresearch (and|&) development\b'
 
@@ -171,7 +187,8 @@ cs_exclude:
   - '\bhardware (design|engineer)'
   - '\bmarketing\b'
   - '\bsales\b'
-  - '\brecruit'
+  - '\brecruiters?\b'   # not "recruitment": TikTok's "Frontier Tech Recruitment Program"
+  - '\btalent acquisition\b'
   - '\bhuman resources\b'
   - '\bpeople ops\b'
   - '\blegal\b'
@@ -194,7 +211,9 @@ cs_exclude:
   - '\bcontent design'
   - '\bbrand\b'
   - '\bcopywrit'
-  - 'recruiting'
+  # Bare "recruiting" is NOT vetoed: Amazon suffixes real roles with
+  # "..., PhD Student Science Recruiting" / "University Recruiting".
+  - '\brecruiting (intern|co-?op|coordinator|assistant|specialist|operations)\b'
   - '\bcustomer (success|support)\b'
   - '\bhospitality\b'
   - '\bnurs'
@@ -224,18 +243,23 @@ cs_exclude_override:
   - '\bdata engineer'
   - '\bbackend\b'
   - '\bfrontend\b'
-  - '\bfull-?stack\b'
+  - '\bfull[- ]?stack\b'
   - '\bcompiler'
   - '\bdistributed systems\b'
   - '\bsecurity engineer'
   - '\bswe\b'
   - '\bsde\b'
+  - '\bai engineer'   # NVIDIA "Finance AI Engineer Intern"
 
 # ---------------------------------------------------------------------------
 # Gate 4 — location. US only.
 # Unknown / empty locations FAIL OPEN (treated as a match) — missing a real
 # posting is worse than one extra notification.
 # ---------------------------------------------------------------------------
+# Drop internships whose title names only seasons that are already over
+# ("Software Engineer Intern (Summer 2026)" seen in December 2026).
+drop_past_seasons: true
+
 location:
   mode: us            # us | us_ca | anywhere
   fail_open: true
