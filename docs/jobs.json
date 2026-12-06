@@ -1,31 +1,7 @@
 {
- "updated": "2026-12-06 01:12 UTC",
- "count": 615,
+ "updated": "2026-12-06 02:03 UTC",
+ "count": 625,
  "jobs": [
-  {
-   "id": "debcb157b3ad0daa",
-   "pri": "California",
-   "src": "yc",
-   "title": "Software Engineer Intern (Fall 2025/Summer 2026)",
-   "company": "Reacher",
-   "location": "San Francisco, CA, US | Los Angeles, CA, US",
-   "url": "https://www.ycombinator.com/companies/reacher/jobs/HxPjZJm-software-engineer-intern-fall-2025-summer-2026",
-   "posted": "2026-12-06",
-   "found": "2026-12-06",
-   "phd": false
-  },
-  {
-   "id": "9aae853e4529d5c0",
-   "pri": "California",
-   "src": "yc",
-   "title": "Summer Software Engineering Intern (now and Summer 2026)",
-   "company": "Browser Use",
-   "location": "San Francisco, CA, US",
-   "url": "https://www.ycombinator.com/companies/browser-use/jobs/JwGWpEP-summer-software-engineering-intern-now-and-summer-2026",
-   "posted": "2026-12-06",
-   "found": "2026-12-06",
-   "phd": false
-  },
   {
    "id": "f81be0163aa7a828",
    "pri": "NYC",
@@ -351,6 +327,18 @@
    "phd": false
   },
   {
+   "id": "473744c27f8dac3b",
+   "pri": "NYC",
+   "src": "hackernews",
+   "title": "Software Engineering Intern",
+   "company": "Prior Labs",
+   "location": "Berlin / Freiburg / NYC | ONSITE",
+   "url": "https://news.ycombinator.com/item?id=50729361",
+   "posted": "2026-12-02",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
    "id": "7c54be4d9b41c1c8",
    "pri": "",
    "src": "simplify",
@@ -394,6 +382,18 @@
    "company": "Verkada",
    "location": "San Mateo, CA United States",
    "url": "https://job-boards.greenhouse.io/verkada/jobs/5298961007",
+   "posted": "2026-12-01",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "c734a92338ff9da6",
+   "pri": "California",
+   "src": "hackernews",
+   "title": "Full-Stack Engineering (Intern)",
+   "company": "Uncountable",
+   "location": "NY, SF, London (UK) & Toronto (CA) (In-Person)",
+   "url": "https://news.ycombinator.com/item?id=50720042",
    "posted": "2026-12-01",
    "found": "2026-12-06",
    "phd": false
@@ -478,6 +478,18 @@
    "company": "Skydio",
    "location": "San Mateo, California, United States | United States",
    "url": "https://jobs.ashbyhq.com/skydio/ec82eb16-a5b4-46e7-827a-326b33d7d2cb",
+   "posted": "2026-12-01",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "41243f4cdf306520",
+   "pri": "California",
+   "src": "greenhouse",
+   "title": "Enterprise Security Intern (Summer 2027)",
+   "company": "Robinhood",
+   "location": "Menlo Park, CA",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312",
    "posted": "2026-12-01",
    "found": "2026-12-06",
    "phd": false
@@ -756,6 +768,18 @@
    "url": "https://www.tesla.com/careers/search/job/291227",
    "posted": "2026-11-25",
    "found": "2026-11-25",
+   "phd": false
+  },
+  {
+   "id": "f6c78198011a2e25",
+   "pri": "California",
+   "src": "simplify",
+   "title": "Finance AI Engineer Intern",
+   "company": "NVIDIA",
+   "location": "Canada | Santa Clara, CA | United States",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Finance-AI-Engineering-Intern---Summer-2027_JR2029131",
+   "posted": "2026-11-25",
+   "found": "2026-12-06",
    "phd": false
   },
   {
@@ -1143,6 +1167,18 @@
    "phd": false
   },
   {
+   "id": "e3f5041b3a6e7ec5",
+   "pri": "",
+   "src": "ashby",
+   "title": "Member of Technical Staff, Intern",
+   "company": "Abridge",
+   "location": "SF Office | USA",
+   "url": "https://jobs.ashbyhq.com/Abridge/aab11857-7ed3-4fc5-aab3-35256601117e",
+   "posted": "2026-11-18",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
    "id": "13e71eb7f272ac27",
    "pri": "California",
    "src": "simplify",
@@ -1260,6 +1296,30 @@
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5297134007?gh_jid=5297134007",
    "posted": "2026-11-16",
    "found": "2026-11-17",
+   "phd": false
+  },
+  {
+   "id": "7c638ca47f118f13",
+   "pri": "",
+   "src": "amazon",
+   "title": "Data Center Infrastructure Engineer Intern, Summer 2027 - East",
+   "company": "Amazon",
+   "location": "Herndon, Virginia, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10605141/data-center-infrastructure-engineer-intern-summer-2027-east",
+   "posted": "2026-11-14",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "4f4c2df3323c6daa",
+   "pri": "",
+   "src": "amazon",
+   "title": "Data Center Infrastructure Engineer Intern, Summer 2027 - West Coast",
+   "company": "Amazon",
+   "location": "Umatilla, Oregon, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10605132/data-center-infrastructure-engineer-intern-summer-2027-west-coast",
+   "posted": "2026-11-14",
+   "found": "2026-12-06",
    "phd": false
   },
   {
@@ -1647,6 +1707,18 @@
    "phd": false
   },
   {
+   "id": "5311c2055633763a",
+   "pri": "California",
+   "src": "lever",
+   "title": "AI Engineering Intern, Operational Safety [Summer 2027]",
+   "company": "Zoox",
+   "location": "Foster City, CA | United States",
+   "url": "https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1",
+   "posted": "2026-11-07",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
    "id": "f06b3ea3ca2f5dfa",
    "pri": "",
    "src": "simplify",
@@ -1837,6 +1909,18 @@
    "posted": "2026-11-06",
    "found": "2026-11-07",
    "phd": false
+  },
+  {
+   "id": "de01ed399e4073e2",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "AI Research Intern (PhD)",
+   "company": "Duolingo",
+   "location": "New York, NY; Pittsburgh, PA",
+   "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8928923002",
+   "posted": "2026-11-06",
+   "found": "2026-12-06",
+   "phd": true
   },
   {
    "id": "18dfb0129d2c30e0",
@@ -2559,6 +2643,18 @@
    "phd": false
   },
   {
+   "id": "60c32ec0814d4359",
+   "pri": "",
+   "src": "amazon",
+   "title": "Data Center Infrastructure Engineer Intern, Summer 2027 - Midwest / Southeast",
+   "company": "Amazon",
+   "location": "Austin, Texas, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10593054/data-center-infrastructure-engineer-intern-summer-2027-midwest-southeast",
+   "posted": "2026-10-29",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
    "id": "93311242038ce90f",
    "pri": "",
    "src": "simplify",
@@ -2952,6 +3048,18 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8306841",
    "posted": "2026-10-22",
    "found": "2026-10-22",
+   "phd": true
+  },
+  {
+   "id": "969be7acfa90ffff",
+   "pri": "California",
+   "src": "greenhouse",
+   "title": "2027 Summer Intern, PhD, Research, Multimodal Foundation Models",
+   "company": "Waymo",
+   "location": "Mountain View, CA, USA",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8306867",
+   "posted": "2026-10-22",
+   "found": "2026-12-06",
    "phd": true
   },
   {
@@ -3651,6 +3759,18 @@
    "phd": false
   },
   {
+   "id": "61ee6be5e9c2e416",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "Data Scientist, Intern (PhD)",
+   "company": "Duolingo",
+   "location": "Pittsburgh, PA; New York, NY",
+   "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8893030002",
+   "posted": "2026-10-15",
+   "found": "2026-12-06",
+   "phd": true
+  },
+  {
    "id": "968f6b5e14b1a5cc",
    "pri": "NYC",
    "src": "greenhouse",
@@ -4179,6 +4299,18 @@
    "phd": true
   },
   {
+   "id": "b8cef52095e5abf0",
+   "pri": "California",
+   "src": "greenhouse",
+   "title": "2027 Summer Intern, PhD, Research, World Modeling Evaluation",
+   "company": "Waymo",
+   "location": "Mountain View, CA, USA",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8265173",
+   "posted": "2026-10-08",
+   "found": "2026-12-06",
+   "phd": true
+  },
+  {
    "id": "7d47c4dd5964422e",
    "pri": "California",
    "src": "simplify",
@@ -4273,6 +4405,18 @@
    "posted": "2026-10-08",
    "found": "2026-10-08",
    "phd": false
+  },
+  {
+   "id": "606cb0b7dfa7f966",
+   "pri": "California",
+   "src": "greenhouse",
+   "title": "2027 Summer Intern, MS/PhD, Research, Perception Foundation Models",
+   "company": "Waymo",
+   "location": "Mountain View, CA, USA",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8257801",
+   "posted": "2026-10-07",
+   "found": "2026-12-06",
+   "phd": true
   },
   {
    "id": "304df77bb63a603e",
@@ -4959,6 +5103,18 @@
    "phd": true
   },
   {
+   "id": "9637dd4d84d8cf94",
+   "pri": "California",
+   "src": "amazon",
+   "title": "2027 Applied Science Internship - United States, PhD Student Science Recruiting Frontier AI & Robotics, Frontier AI & Robotics",
+   "company": "Amazon",
+   "location": "San Francisco, California, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10564600/2027-applied-science-internship-united-states-phd-student-science-recruiting-frontier-ai-robotics-frontier-ai-robotics",
+   "posted": "2026-09-30",
+   "found": "2026-12-06",
+   "phd": true
+  },
+  {
    "id": "40084718ea759a22",
    "pri": "California",
    "src": "amazon",
@@ -4993,6 +5149,42 @@
    "posted": "2026-09-30",
    "found": "2026-09-30",
    "phd": true
+  },
+  {
+   "id": "cf0ecffc86f6368a",
+   "pri": "",
+   "src": "amazon",
+   "title": "2027 Applied Science Internship - Natural Language Processing and Speech Technologies - United States, PhD Student Science Recruiting",
+   "company": "Amazon",
+   "location": "Seattle, Washington, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10564593/2027-applied-science-internship-natural-language-processing-and-speech-technologies-united-states-phd-student-science-recruiting",
+   "posted": "2026-09-30",
+   "found": "2026-12-06",
+   "phd": true
+  },
+  {
+   "id": "f7843e1deed8bb88",
+   "pri": "",
+   "src": "amazon",
+   "title": "2027 Applied Science Internship - Gen AI & Large Language Models - United States, PhD Student Science Recruiting",
+   "company": "Amazon",
+   "location": "Seattle, Washington, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10564589/2027-applied-science-internship-gen-ai-large-language-models-united-states-phd-student-science-recruiting",
+   "posted": "2026-09-30",
+   "found": "2026-12-06",
+   "phd": true
+  },
+  {
+   "id": "30b6f27c950bb39c",
+   "pri": "",
+   "src": "amazon",
+   "title": "2027 Applied Science Internship - United States - Master's Student Science Recruiting",
+   "company": "Amazon",
+   "location": "Seattle, Washington, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10564586/2027-applied-science-internship-united-states-master-s-student-science-recruiting",
+   "posted": "2026-09-30",
+   "found": "2026-12-06",
+   "phd": false
   },
   {
    "id": "45ab65d51cb8ca0f",
@@ -5475,6 +5667,18 @@
    "phd": false
   },
   {
+   "id": "f316d06f14f60019",
+   "pri": "California",
+   "src": "simplify",
+   "title": "Internship - System Integration & Test Automation Engineer - Energy Engineering - Winter/Spring 2027",
+   "company": "Tesla",
+   "location": "Palo Alto, CA",
+   "url": "https://www.tesla.com/careers/search/job/284026",
+   "posted": "2026-09-18",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
    "id": "7ab9cdf5b48fc89a",
    "pri": "California",
    "src": "simplify",
@@ -5544,6 +5748,18 @@
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Generalist-Embodied-Agents-Research---2027_JR2025103",
    "posted": "2026-09-17",
    "found": "2026-11-29",
+   "phd": true
+  },
+  {
+   "id": "a84ed11c076d5452",
+   "pri": "",
+   "src": "amazon",
+   "title": "2027 Applied Science Internship - Automated Reasoning - United States, PhD Student Science Recruiting, Automated Reasoning",
+   "company": "Amazon",
+   "location": "Seattle, Washington, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10552930/2027-applied-science-internship-automated-reasoning-united-states-phd-student-science-recruiting-automated-reasoning",
+   "posted": "2026-09-17",
+   "found": "2026-12-06",
    "phd": true
   },
   {
@@ -6879,114 +7095,6 @@
    "phd": false
   },
   {
-   "id": "503983de8eb9eb34",
-   "pri": "California",
-   "src": "simplify",
-   "title": "PhD Research Intern - Generative AI",
-   "company": "NVIDIA",
-   "location": "California | Santa Clara, CA | United States",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Generative-AI---2026_JR2016035",
-   "posted": "2026-05-28",
-   "found": "2026-11-29",
-   "phd": true
-  },
-  {
-   "id": "dd38fed897afb0be",
-   "pri": "",
-   "src": "simplify",
-   "title": "Software PhD Intern",
-   "company": "Apple",
-   "location": "United States",
-   "url": "https://jobs.apple.com/en-us/details/200664323",
-   "posted": "2026-05-22",
-   "found": "2026-11-26",
-   "phd": true
-  },
-  {
-   "id": "9e0a4ad340eafba5",
-   "pri": "",
-   "src": "simplify",
-   "title": "Undergrad Engineering Intern",
-   "company": "Apple",
-   "location": "United States",
-   "url": "https://jobs.apple.com/en-us/details/200663968",
-   "posted": "2026-05-22",
-   "found": "2026-11-26",
-   "phd": false
-  },
-  {
-   "id": "d36f19ea77e40600",
-   "pri": "",
-   "src": "simplify",
-   "title": "Hardware Technologies Engineering Intern",
-   "company": "Apple",
-   "location": "United States",
-   "url": "https://jobs.apple.com/en-us/details/200664383",
-   "posted": "2026-05-22",
-   "found": "2026-11-26",
-   "phd": false
-  },
-  {
-   "id": "5689094c1edab335",
-   "pri": "",
-   "src": "simplify",
-   "title": "Software Undergrad Engineer Intern",
-   "company": "Apple",
-   "location": "United States",
-   "url": "https://jobs.apple.com/en-us/details/200664785",
-   "posted": "2026-05-22",
-   "found": "2026-11-26",
-   "phd": false
-  },
-  {
-   "id": "c28198e9baa9e498",
-   "pri": "",
-   "src": "simplify",
-   "title": "Software Engineering Masters Intern",
-   "company": "Apple",
-   "location": "United States",
-   "url": "https://jobs.apple.com/en-us/details/200664320",
-   "posted": "2026-05-22",
-   "found": "2026-11-26",
-   "phd": false
-  },
-  {
-   "id": "66ddbf177d9ca583",
-   "pri": "",
-   "src": "simplify",
-   "title": "Machine Learning and Artificial Intelligence Undergraduate Intern",
-   "company": "Apple",
-   "location": "United States",
-   "url": "https://jobs.apple.com/en-us/details/200664780",
-   "posted": "2026-05-22",
-   "found": "2026-11-26",
-   "phd": false
-  },
-  {
-   "id": "2b8a14710ddb674a",
-   "pri": "",
-   "src": "simplify",
-   "title": "Machine Learning and Artificial Intelligence Intern",
-   "company": "Apple",
-   "location": "United States",
-   "url": "https://jobs.apple.com/en-us/details/200664221",
-   "posted": "2026-05-22",
-   "found": "2026-11-26",
-   "phd": false
-  },
-  {
-   "id": "3b08bc6b40ccfcba",
-   "pri": "",
-   "src": "simplify",
-   "title": "Machine Learning and Artificial Intelligence PhD Intern",
-   "company": "Apple",
-   "location": "United States",
-   "url": "https://jobs.apple.com/en-us/details/200664223",
-   "posted": "2026-05-22",
-   "found": "2026-11-26",
-   "phd": true
-  },
-  {
    "id": "de0a0cfd0492b1c6",
    "pri": "",
    "src": "ashby",
@@ -7045,6 +7153,18 @@
    "posted": "2026-04-23",
    "found": "2026-11-26",
    "phd": false
+  },
+  {
+   "id": "eb465afa4aea521a",
+   "pri": "",
+   "src": "amazon",
+   "title": "2026 Fall Applied Science Internship - Automated Reasoning - United States, PhD Student Science Recruiting",
+   "company": "Amazon",
+   "location": "Seattle, Washington, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10394156/2026-fall-applied-science-internship-automated-reasoning-united-states-phd-student-science-recruiting",
+   "posted": "2026-04-16",
+   "found": "2026-12-06",
+   "phd": true
   },
   {
    "id": "793f5cbdba16fd68",
