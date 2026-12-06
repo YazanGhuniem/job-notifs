@@ -4,3 +4,9 @@ __pycache__/
 venv/
 .env
 .DS_Store
+
+# Personal data — never committed in plaintext (repo + Pages are public).
+# The profile reaches CI through the PROFILE_MD secret (tools/push_profile.sh).
+profile/
+out/
+.gstack/

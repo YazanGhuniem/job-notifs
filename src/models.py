@@ -18,6 +18,13 @@ class Job:
     # Extra text (description snippet, team, etc.) used only for filtering,
     # never shown in notifications.
     raw_text: str = field(default="", repr=False)
+    # Full posting text when the board hands it to us for free (Ashby, Lever,
+    # HN). Used for fit scoring and resume tailoring — never for filtering.
+    description: str = field(default="", repr=False)
+    # Which provider/board produced this job, stamped by main.fetch_company so
+    # src/describe.py can go back for the full description later.
+    ats: str = ""
+    board: str = ""
 
     @property
     def uid(self) -> str:

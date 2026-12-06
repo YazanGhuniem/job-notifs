@@ -132,6 +132,17 @@ METRO_ALIASES = {
     "dallas": ("dallas", "plano", "irving"),
     "detroit": ("detroit", "ann arbor"),
     "raleigh": ("raleigh", "durham", "chapel hill", "research triangle"),
+    # Whole state — for priority_areas. "ca" is matched as a whole token, so
+    # "San Diego, CA" hits and "Chicago" doesn't. Canada is already gone by
+    # the time this runs (gate 4).
+    "california": (
+        "california", "ca", "san francisco", "bay area", "palo alto",
+        "mountain view", "sunnyvale", "santa clara", "menlo park", "san jose",
+        "san mateo", "redwood city", "oakland", "berkeley", "cupertino",
+        "foster city", "los angeles", "culver city", "santa monica",
+        "pasadena", "san diego", "irvine", "sacramento", "el segundo",
+        "hawthorne", "emeryville", "south san francisco", "burlingame",
+    ),
 }
 
 # Locations carrying no geography at all. The area gate can't judge these, so
@@ -174,6 +185,12 @@ class Filters:
         # Optional metro targeting. Empty list = no targeting, which is the
         # default and matches the behaviour before this existed.
         self.areas = self._expand_areas(loc.get("areas") or [])
+        # Priority metros: matching jobs are badged and sent first. Unlike
+        # `areas`, this never drops anything. {label: [area names]}
+        self.priority = {
+            str(label): self._expand_areas(names or [])
+            for label, names in (cfg.get("priority_areas") or {}).items()
+        }
         self.exclude_phd = cfg.get("exclude_phd", False)
         self.max_alerts = cfg.get("max_alerts_per_run", 15)
         self.company_caps = {
@@ -233,10 +250,22 @@ class Filters:
         """
         if not self.areas:
             return True
+        hit = self._in_areas(raw, self.areas)
+        return self.loc_fail_open if hit is None else hit
 
+    def priority_label(self, raw: str) -> str | None:
+        """'NYC' / 'California' / … if the posting is in a priority metro."""
+        for label, areas in self.priority.items():
+            if self._in_areas(raw, areas):
+                return label
+        return None
+
+    @staticmethod
+    def _in_areas(raw: str, areas: list) -> bool | None:
+        """True/False, or None when the location carries no geography."""
         raw = (raw or "").strip()
         if not raw:
-            return self.loc_fail_open
+            return None
 
         segments = [s for s in re.split(r"[|;]", raw) if s.strip()] or [raw]
         judged_any = False
@@ -246,14 +275,14 @@ class Filters:
                 continue  # tells us nothing; let another segment decide
             judged_any = True
             tokens = set(re.split(r"[,|/()\-\s]+", loc))
-            for aliases in self.areas:
+            for aliases in areas:
                 for alias in aliases:
                     hit = alias in tokens if len(alias) == 2 else alias in loc
                     if hit:
                         return True
 
         # Every segment was "Remote"/"3 Locations" — nothing to judge.
-        return self.loc_fail_open if not judged_any else False
+        return None if not judged_any else False
 
     # -- gate 4 ------------------------------------------------------------
     def location_ok(self, raw: str) -> bool:

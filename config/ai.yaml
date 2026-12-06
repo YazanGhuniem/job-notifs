@@ -1,0 +1,30 @@
+# AI settings: fit scoring and tailored resumes.
+#
+# Credentials: the ANTHROPIC_API_KEY secret on GitHub. Locally, the `claude`
+# CLI is used if no key is set (see src/llm.py). With neither, AI features are
+# simply off and plain alerts still go out.
+
+profile_path: profile/experience.md   # locally; CI reads the PROFILE_MD secret
+
+fit:
+  enabled: true
+  model: claude-opus-5-5
+  # Cost lever: claude-haiku-5-5 is ~40x cheaper per job and is usually good
+  # enough for a 1-10 screen. Opus is the default; switch if the bill matters.
+  effort: low
+  max_per_run: 40            # cap on scoring calls per run
+  # Jobs scoring below this skip the instant ping and go into the daily
+  # digest instead. 0 = ping everything.
+  digest_below: 5
+
+resume:
+  enabled: true
+  model: claude-opus-5-5
+  effort: high
+  max_per_run: 4             # resumes built per run (the rest wait 30 min)
+
+digest:
+  hour_utc: 13               # daily digest after 13:00 UTC (8-9am Eastern)
+recap:
+  weekday: 6                 # weekly recap on Sunday (Mon=0)
+  hour_utc: 14
