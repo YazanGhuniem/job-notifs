@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-07 04:01 UTC",
- "count": 625,
+ "updated": "2026-12-07 14:39 UTC",
+ "count": 621,
  "jobs": [
+  {
+   "id": "1da46fadb2ff4360",
+   "pri": "NYC",
+   "src": "simplify",
+   "title": "Software Engineer Intern - CoreAI",
+   "company": "Microsoft",
+   "location": "SF | Redmond, WA | NYC",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+   "posted": "2026-12-07",
+   "found": "2026-12-07",
+   "phd": false
+  },
   {
    "id": "f81be0163aa7a828",
    "pri": "NYC",
@@ -1911,18 +1923,6 @@
    "phd": false
   },
   {
-   "id": "18dfb0129d2c30e0",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "AI Research Intern (PhD)",
-   "company": "Duolingo",
-   "location": "New York, NY; Pittsburgh, PA",
-   "url": "https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002",
-   "posted": "2026-11-06",
-   "found": "2026-11-06",
-   "phd": true
-  },
-  {
    "id": "de01ed399e4073e2",
    "pri": "NYC",
    "src": "greenhouse",
@@ -1932,6 +1932,18 @@
    "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8928923002",
    "posted": "2026-11-06",
    "found": "2026-12-06",
+   "phd": true
+  },
+  {
+   "id": "18dfb0129d2c30e0",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "AI Research Intern (PhD)",
+   "company": "Duolingo",
+   "location": "New York, NY; Pittsburgh, PA",
+   "url": "https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002",
+   "posted": "2026-11-06",
+   "found": "2026-11-06",
    "phd": true
   },
   {
@@ -1959,54 +1971,6 @@
    "phd": false
   },
   {
-   "id": "ab2ac82ac087f481",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Machine Learning Engineer Intern",
-   "company": "PayPal",
-   "location": "San Jose, CA",
-   "url": "https://paypal.eightfold.ai/careers/job/274922983149",
-   "posted": "2026-11-05",
-   "found": "2026-11-05",
-   "phd": false
-  },
-  {
-   "id": "9be9f3a206c2afd7",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Software Engineer Intern",
-   "company": "PayPal",
-   "location": "Austin, TX | San Jose, CA | Chicago, IL | Omaha, NE | Scottsdale, AZ",
-   "url": "https://paypal.eightfold.ai/careers/job/274922982814",
-   "posted": "2026-11-05",
-   "found": "2026-11-05",
-   "phd": false
-  },
-  {
-   "id": "27fc90cee8e7bb78",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Mobile Engineer Intern",
-   "company": "PayPal",
-   "location": "Austin, TX | San Jose, CA | Chicago, IL | Omaha, NE | Scottsdale, AZ",
-   "url": "https://paypal.eightfold.ai/careers/job/274922982818",
-   "posted": "2026-11-05",
-   "found": "2026-11-05",
-   "phd": false
-  },
-  {
-   "id": "1898a514704cfe2f",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Data Scientist Intern",
-   "company": "PayPal",
-   "location": "San Jose, CA",
-   "url": "https://paypal.eightfold.ai/careers/job/274922982821",
-   "posted": "2026-11-05",
-   "found": "2026-11-05",
-   "phd": false
-  },
-  {
    "id": "027f1789551c2dd1",
    "pri": "California",
    "src": "simplify",
@@ -2029,54 +1993,6 @@
    "posted": "2026-11-05",
    "found": "2026-11-29",
    "phd": true
-  },
-  {
-   "id": "0f732b74718de5f7",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Software Engineer Intern",
-   "company": "PayPal",
-   "location": "Austin, TX | San Jose, CA | Chicago, IL | Omaha, NE | Scottsdale, AZ",
-   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Software-Engineer-Intern---Summer-2027_R0138586",
-   "posted": "2026-11-05",
-   "found": "2026-11-29",
-   "phd": false
-  },
-  {
-   "id": "4277f55771326cd0",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Data Scientist Intern",
-   "company": "PayPal",
-   "location": "San Jose, CA",
-   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Data-Scientist-Intern---Summer-2027_R0138582",
-   "posted": "2026-11-05",
-   "found": "2026-11-29",
-   "phd": false
-  },
-  {
-   "id": "62063ad58fb211c5",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Machine Learning Engineer Intern",
-   "company": "PayPal",
-   "location": "San Jose, CA",
-   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer-Intern---Summer-2027_R0138581",
-   "posted": "2026-11-05",
-   "found": "2026-11-29",
-   "phd": false
-  },
-  {
-   "id": "c267d0b88eac0e0b",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Mobile Engineer Intern",
-   "company": "PayPal",
-   "location": "Austin, TX | San Jose, CA | Chicago, IL | Omaha, NE | Scottsdale, AZ",
-   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Mobile-Engineer-Intern---Summer-2027_R0138583",
-   "posted": "2026-11-05",
-   "found": "2026-11-29",
-   "phd": false
   },
   {
    "id": "afd2a4598be45204",
@@ -3759,18 +3675,6 @@
    "phd": false
   },
   {
-   "id": "968f6b5e14b1a5cc",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "Data Scientist, Intern (PhD)",
-   "company": "Duolingo",
-   "location": "New York, NY; Pittsburgh, PA",
-   "url": "https://careers.duolingo.com/jobs/8888848002?gh_jid=8888848002",
-   "posted": "2026-10-15",
-   "found": "2026-10-15",
-   "phd": true
-  },
-  {
    "id": "61ee6be5e9c2e416",
    "pri": "NYC",
    "src": "greenhouse",
@@ -3780,6 +3684,18 @@
    "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8893030002",
    "posted": "2026-10-15",
    "found": "2026-12-06",
+   "phd": true
+  },
+  {
+   "id": "968f6b5e14b1a5cc",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "Data Scientist, Intern (PhD)",
+   "company": "Duolingo",
+   "location": "New York, NY; Pittsburgh, PA",
+   "url": "https://careers.duolingo.com/jobs/8888848002?gh_jid=8888848002",
+   "posted": "2026-10-15",
+   "found": "2026-10-15",
    "phd": true
   },
   {
@@ -5664,6 +5580,42 @@
    "url": "https://campus-americas.icims.com/jobs/26268/machine-learning-intern%2c-2027-summer-u.s./job",
    "posted": "2026-09-21",
    "found": "2026-09-21",
+   "phd": false
+  },
+  {
+   "id": "238dd92a48c7b943",
+   "pri": "California",
+   "src": "greenhouse",
+   "title": "Research Intern, Frontier Agents (Summer 2027)",
+   "company": "Together AI",
+   "location": "San Francisco",
+   "url": "https://job-boards.greenhouse.io/togetherai/jobs/5238468007",
+   "posted": "2026-09-18",
+   "found": "2026-12-07",
+   "phd": false
+  },
+  {
+   "id": "ec58780f73b15253",
+   "pri": "California",
+   "src": "greenhouse",
+   "title": "Research Intern, Inference (Summer 2027)",
+   "company": "Together AI",
+   "location": "San Francisco",
+   "url": "https://job-boards.greenhouse.io/togetherai/jobs/5238462007",
+   "posted": "2026-09-18",
+   "found": "2026-12-07",
+   "phd": false
+  },
+  {
+   "id": "4c0123e2a2d6e5b6",
+   "pri": "California",
+   "src": "greenhouse",
+   "title": "Systems Research Engineer Intern - GPU Programming (Summer 2027)",
+   "company": "Together AI",
+   "location": "San Francisco",
+   "url": "https://job-boards.greenhouse.io/togetherai/jobs/5238460007",
+   "posted": "2026-09-18",
+   "found": "2026-12-07",
    "phd": false
   },
   {
