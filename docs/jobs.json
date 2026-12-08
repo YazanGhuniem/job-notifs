@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-08 03:54 UTC",
- "count": 602,
+ "updated": "2026-12-08 14:58 UTC",
+ "count": 598,
  "jobs": [
+  {
+   "id": "6b022b171078b962",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "2027 - AI and People Transformation Intern, NYC",
+   "company": "MongoDB",
+   "location": "New York City",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8462940",
+   "posted": "2026-12-08",
+   "found": "2026-12-08",
+   "phd": false
+  },
   {
    "id": "fb048a2e9e3fea36",
    "pri": "California",
@@ -1047,18 +1059,6 @@
    "phd": false
   },
   {
-   "id": "c741f57dcf54ef37",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "2027 - AI and People Transformation Intern, NYC",
-   "company": "MongoDB",
-   "location": "New York City",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8346138",
-   "posted": "2026-11-19",
-   "found": "2026-11-19",
-   "phd": false
-  },
-  {
    "id": "ae4168c66640c2a7",
    "pri": "California",
    "src": "simplify",
@@ -1476,6 +1476,18 @@
    "url": "https://www.metacareers.com/jobs/2690374264750493",
    "posted": "2026-11-12",
    "found": "2026-11-12",
+   "phd": false
+  },
+  {
+   "id": "2acc2eb9810bd4ee",
+   "pri": "",
+   "src": "simplify",
+   "title": "Platform Campaign Project Intern",
+   "company": "TikTok",
+   "location": "Seattle, WA",
+   "url": "https://lifeattiktok.com/search/7706422460086159669",
+   "posted": "2026-11-11",
+   "found": "2026-11-11",
    "phd": false
   },
   {
@@ -1911,18 +1923,6 @@
    "phd": false
   },
   {
-   "id": "de01ed399e4073e2",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "AI Research Intern (PhD)",
-   "company": "Duolingo",
-   "location": "New York, NY; Pittsburgh, PA",
-   "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8928923002",
-   "posted": "2026-11-06",
-   "found": "2026-12-06",
-   "phd": true
-  },
-  {
    "id": "18dfb0129d2c30e0",
    "pri": "NYC",
    "src": "greenhouse",
@@ -1932,6 +1932,18 @@
    "url": "https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002",
    "posted": "2026-11-06",
    "found": "2026-11-06",
+   "phd": true
+  },
+  {
+   "id": "de01ed399e4073e2",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "AI Research Intern (PhD)",
+   "company": "Duolingo",
+   "location": "New York, NY; Pittsburgh, PA",
+   "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8928923002",
+   "posted": "2026-11-06",
+   "found": "2026-12-06",
    "phd": true
   },
   {
@@ -2847,6 +2859,30 @@
    "phd": true
   },
   {
+   "id": "46f66b0741f9acba",
+   "pri": "",
+   "src": "simplify",
+   "title": "Seller Content Project Intern",
+   "company": "TikTok",
+   "location": "LA",
+   "url": "https://lifeattiktok.com/search/7699387964317600053",
+   "posted": "2026-10-23",
+   "found": "2026-10-23",
+   "phd": false
+  },
+  {
+   "id": "1725927cbde5689c",
+   "pri": "NYC",
+   "src": "simplify",
+   "title": "Seller Content Project Intern",
+   "company": "TikTok",
+   "location": "NYC",
+   "url": "https://lifeattiktok.com/search/7699388672743950645",
+   "posted": "2026-10-23",
+   "found": "2026-10-23",
+   "phd": false
+  },
+  {
    "id": "bd3b055ef5c6fb3e",
    "pri": "California",
    "src": "ashby",
@@ -3651,18 +3687,6 @@
    "phd": false
   },
   {
-   "id": "61ee6be5e9c2e416",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "Data Scientist, Intern (PhD)",
-   "company": "Duolingo",
-   "location": "Pittsburgh, PA; New York, NY",
-   "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8893030002",
-   "posted": "2026-10-15",
-   "found": "2026-12-06",
-   "phd": true
-  },
-  {
    "id": "968f6b5e14b1a5cc",
    "pri": "NYC",
    "src": "greenhouse",
@@ -3672,6 +3696,18 @@
    "url": "https://careers.duolingo.com/jobs/8888848002?gh_jid=8888848002",
    "posted": "2026-10-15",
    "found": "2026-10-15",
+   "phd": true
+  },
+  {
+   "id": "61ee6be5e9c2e416",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "Data Scientist, Intern (PhD)",
+   "company": "Duolingo",
+   "location": "Pittsburgh, PA; New York, NY",
+   "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8893030002",
+   "posted": "2026-10-15",
+   "found": "2026-12-06",
    "phd": true
   },
   {
@@ -3742,30 +3778,6 @@
    "company": "TikTok",
    "location": "Seattle, WA",
    "url": "https://lifeattiktok.com/search/7694362229701069109",
-   "posted": "2026-10-14",
-   "found": "2026-10-15",
-   "phd": false
-  },
-  {
-   "id": "47da57eed7ff71bd",
-   "pri": "",
-   "src": "simplify",
-   "title": "Machine Learning Engineer Intern - E-Commerce Supply Chain & Logistics-LLM / Agent",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7694365861943953717",
-   "posted": "2026-10-14",
-   "found": "2026-10-15",
-   "phd": false
-  },
-  {
-   "id": "6bc140a29a12ca80",
-   "pri": "",
-   "src": "simplify",
-   "title": "Machine Learning Engineer Intern - E-Commerce Governance",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7694366551807265029",
    "posted": "2026-10-14",
    "found": "2026-10-15",
    "phd": false
@@ -4071,18 +4083,6 @@
    "phd": false
   },
   {
-   "id": "a7505b58fac9a370",
-   "pri": "",
-   "src": "simplify",
-   "title": "Machine Learning Engineer Intern - Conversational AI",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7670689681491364101",
-   "posted": "2026-10-10",
-   "found": "2026-10-10",
-   "phd": false
-  },
-  {
    "id": "37508abb37423d53",
    "pri": "California",
    "src": "simplify",
@@ -4359,18 +4359,6 @@
    "phd": false
   },
   {
-   "id": "adca4998f01afade",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "AI/ML PhD Intern (Summer 2027)",
-   "company": "Sigma Computing",
-   "location": "New York, New York",
-   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8015269003",
-   "posted": "2026-10-06",
-   "found": "2026-12-06",
-   "phd": true
-  },
-  {
    "id": "668c944ca37dec17",
    "pri": "California",
    "src": "greenhouse",
@@ -4378,6 +4366,18 @@
    "company": "Sigma Computing",
    "location": "San Francisco, CA",
    "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7861424003",
+   "posted": "2026-10-06",
+   "found": "2026-12-06",
+   "phd": true
+  },
+  {
+   "id": "adca4998f01afade",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "AI/ML PhD Intern (Summer 2027)",
+   "company": "Sigma Computing",
+   "location": "New York, New York",
+   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8015269003",
    "posted": "2026-10-06",
    "found": "2026-12-06",
    "phd": true
@@ -5259,18 +5259,6 @@
    "phd": false
   },
   {
-   "id": "971e939825e762f7",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "Data Engineer Intern (2027)",
-   "company": "Figma",
-   "location": "San Francisco, CA \u2022 New York, NY",
-   "url": "https://boards.greenhouse.io/figma/jobs/6178851004?gh_jid=6178851004",
-   "posted": "2026-09-23",
-   "found": "2026-09-23",
-   "phd": false
-  },
-  {
    "id": "dda78dda65db3b3d",
    "pri": "NYC",
    "src": "greenhouse",
@@ -5919,18 +5907,6 @@
    "phd": false
   },
   {
-   "id": "b696a288a6588e92",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
-   "company": "Lyft",
-   "location": "New York, NY",
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
-   "posted": "2026-09-11",
-   "found": "2026-09-11",
-   "phd": false
-  },
-  {
    "id": "e6711c48cd1a9dfe",
    "pri": "California",
    "src": "greenhouse",
@@ -5938,6 +5914,18 @@
    "company": "Lyft",
    "location": "San Francisco, CA",
    "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
+   "posted": "2026-09-11",
+   "found": "2026-09-11",
+   "phd": false
+  },
+  {
+   "id": "b696a288a6588e92",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
+   "company": "Lyft",
+   "location": "New York, NY",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
    "posted": "2026-09-11",
    "found": "2026-09-11",
    "phd": false
@@ -6552,42 +6540,6 @@
    "url": "https://www.amazon.jobs/en/jobs/10501526/automation-engineer-intern-nationwide-summer-2027",
    "posted": "2026-08-13",
    "found": "2026-08-13",
-   "phd": false
-  },
-  {
-   "id": "04790308166be38d",
-   "pri": "",
-   "src": "simplify",
-   "title": "Software Engineer: AI/ML & LLM Intern",
-   "company": "Microsoft",
-   "location": "Redmond, WA",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556922929",
-   "posted": "2026-08-04",
-   "found": "2026-12-05",
-   "phd": false
-  },
-  {
-   "id": "3a269ec92791adb4",
-   "pri": "",
-   "src": "simplify",
-   "title": "Full-Stack Product Engineer Intern - Web + Services",
-   "company": "Microsoft",
-   "location": "Redmond, WA",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556922922",
-   "posted": "2026-08-04",
-   "found": "2026-12-05",
-   "phd": false
-  },
-  {
-   "id": "a37facf505daaa79",
-   "pri": "",
-   "src": "simplify",
-   "title": "Software Engineer Intern - Cloud & Distributed Backend",
-   "company": "Microsoft",
-   "location": "Redmond, WA",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556922923",
-   "posted": "2026-08-04",
-   "found": "2026-12-05",
    "phd": false
   },
   {
