@@ -83,6 +83,19 @@ class Telegram:
                          files={"document": (filename, data, "application/pdf")})
         return res.get("message_id") if isinstance(res, dict) else None
 
+    def download(self, file_id: str, max_bytes: int = 10_000_000) -> bytes | None:
+        """Fetch a file you sent the bot (e.g. a PDF). None if too big or gone."""
+        info = self._call("getFile", {"file_id": file_id})
+        path = (info or {}).get("file_path")
+        if not path or (info.get("file_size") or 0) > max_bytes:
+            return None
+        try:
+            r = requests.get(f"https://api.telegram.org/file/bot{self.token}/{path}",
+                             timeout=60)
+        except requests.RequestException:
+            return None
+        return r.content if r.ok else None
+
     def edit_buttons(self, message_id: int, buttons: list | None) -> bool:
         payload = {"chat_id": self.chat_id, "message_id": message_id,
                    "reply_markup": keyboard(buttons or [])}
