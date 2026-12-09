@@ -1,7 +1,139 @@
 {
- "updated": "2026-12-08 14:58 UTC",
- "count": 598,
+ "updated": "2026-12-09 01:09 UTC",
+ "count": 612,
  "jobs": [
+  {
+   "id": "032eda34f866710d",
+   "pri": "California",
+   "src": "simplify",
+   "title": "Data Scientist Intern - PhD",
+   "company": "TikTok",
+   "location": "San Jose, CA",
+   "url": "https://lifeattiktok.com/search/7714184011961010437",
+   "posted": "2026-12-09",
+   "found": "2026-12-09",
+   "phd": true
+  },
+  {
+   "id": "88249eb2e0ca796d",
+   "pri": "",
+   "src": "simplify",
+   "title": "Research Scientist Intern - Eye Tracking and Health - PhD",
+   "company": "Meta",
+   "location": "Redmond, WA",
+   "url": "https://www.metacareers.com/jobs/2406739783423460",
+   "posted": "2026-12-09",
+   "found": "2026-12-09",
+   "phd": true
+  },
+  {
+   "id": "a633347204e09e23",
+   "pri": "California",
+   "src": "simplify",
+   "title": "Research Scientist Intern - Exocentric-to-Egocentric Video Generation - PhD",
+   "company": "Meta",
+   "location": "Burlingame, CA",
+   "url": "https://www.metacareers.com/jobs/1700962954937243",
+   "posted": "2026-12-09",
+   "found": "2026-12-09",
+   "phd": true
+  },
+  {
+   "id": "7f30afe0b7e5900f",
+   "pri": "California",
+   "src": "greenhouse",
+   "title": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
+   "company": "Waymo",
+   "location": "Mountain View, California",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8464008",
+   "posted": "2026-12-08",
+   "found": "2026-12-09",
+   "phd": false
+  },
+  {
+   "id": "a634e43bec15dd8d",
+   "pri": "",
+   "src": "hackernews",
+   "title": "Multiple Roles (SRE / Senior Engineer / Principal Engineer) (Intern)",
+   "company": "TransCore",
+   "location": "Hybrid (Greater Atlanta Metro Area)",
+   "url": "https://news.ycombinator.com/item?id=50813488",
+   "posted": "2026-12-08",
+   "found": "2026-12-09",
+   "phd": false
+  },
+  {
+   "id": "0b938cd1187e7d3e",
+   "pri": "California",
+   "src": "simplify",
+   "title": "Systems Architecture Engineer Intern - LV Architecture",
+   "company": "Tesla",
+   "location": "Palo Alto, CA",
+   "url": "https://www.tesla.com/careers/search/job/291573",
+   "posted": "2026-12-08",
+   "found": "2026-12-09",
+   "phd": false
+  },
+  {
+   "id": "52a351d9a6c2a03b",
+   "pri": "California",
+   "src": "simplify",
+   "title": "Software Engineer Intern - Engineering Automation Software Engineer - Vehicle Engineering",
+   "company": "Tesla",
+   "location": "Palo Alto, CA | Fremont, CA | California",
+   "url": "https://www.tesla.com/careers/search/job/291577",
+   "posted": "2026-12-08",
+   "found": "2026-12-09",
+   "phd": false
+  },
+  {
+   "id": "6b6ca9cfcc055e5f",
+   "pri": "California",
+   "src": "simplify",
+   "title": "Automated Diagnostics Intern",
+   "company": "Tesla",
+   "location": "Palo Alto, CA",
+   "url": "https://www.tesla.com/careers/search/job/292511",
+   "posted": "2026-12-08",
+   "found": "2026-12-09",
+   "phd": false
+  },
+  {
+   "id": "2f73b1f526b958ff",
+   "pri": "California",
+   "src": "simplify",
+   "title": "Firmware Engineer Intern - New Programs Engineering",
+   "company": "Tesla",
+   "location": "Fremont, CA",
+   "url": "https://www.tesla.com/careers/search/job/291785",
+   "posted": "2026-12-08",
+   "found": "2026-12-09",
+   "phd": false
+  },
+  {
+   "id": "9b1d6c591bf21e0a",
+   "pri": "California",
+   "src": "ashby",
+   "title": "Hardware Test and Reliability Intern - Summer 2027",
+   "company": "Skydio",
+   "location": "San Mateo, California, United States | United States | Remote",
+   "url": "https://jobs.ashbyhq.com/skydio/36d75e36-eeb2-4399-8887-37c4a5ff5800",
+   "posted": "2026-12-08",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "049ff8c273376639",
+   "pri": "",
+   "src": "simplify",
+   "title": "Research Intern - Monai-Physio",
+   "company": "NVIDIA",
+   "location": "Durham, NC",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-NC-Durham/Research-Intern--MONAI-Physio---Summer-2027_JR2030436",
+   "posted": "2026-12-08",
+   "found": "2026-12-09",
+   "phd": false
+  },
   {
    "id": "6b022b171078b962",
    "pri": "NYC",
@@ -12,6 +144,114 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8462940",
    "posted": "2026-12-08",
    "found": "2026-12-08",
+   "phd": false
+  },
+  {
+   "id": "6f15e09b3442bb53",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "Software Engineering Intern - Summer 2027",
+   "company": "Mercury",
+   "location": "New York, NY or San Francisco, CA",
+   "url": "https://job-boards.greenhouse.io/mercury/jobs/6284031004",
+   "posted": "2026-12-08",
+   "found": "2026-12-09",
+   "phd": false
+  },
+  {
+   "id": "87d715568d7399b6",
+   "pri": "California",
+   "src": "amazon",
+   "title": "Software Engineering Intern",
+   "company": "Amazon",
+   "location": "San Francisco, California, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10622153/software-engineering-intern",
+   "posted": "2026-12-08",
+   "found": "2026-12-09",
+   "phd": false
+  },
+  {
+   "id": "fac225d2b0ce1803",
+   "pri": "California",
+   "src": "amazon",
+   "title": "Software Engineering Intern",
+   "company": "Amazon",
+   "location": "San Francisco, California, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10622155/software-engineering-intern",
+   "posted": "2026-12-08",
+   "found": "2026-12-09",
+   "phd": false
+  },
+  {
+   "id": "7cc85c4119432352",
+   "pri": "California",
+   "src": "amazon",
+   "title": "Software Engineering Intern",
+   "company": "Amazon",
+   "location": "San Francisco, California, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10622152/software-engineering-intern",
+   "posted": "2026-12-08",
+   "found": "2026-12-09",
+   "phd": false
+  },
+  {
+   "id": "c35da44fe6ecf152",
+   "pri": "California",
+   "src": "amazon",
+   "title": "Software Engineering Intern",
+   "company": "Amazon",
+   "location": "San Francisco, California, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10622151/software-engineering-intern",
+   "posted": "2026-12-08",
+   "found": "2026-12-09",
+   "phd": false
+  },
+  {
+   "id": "95ca0bfaaa4861d7",
+   "pri": "California",
+   "src": "amazon",
+   "title": "Software Engineering Intern",
+   "company": "Amazon",
+   "location": "San Francisco, California, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10622150/software-engineering-intern",
+   "posted": "2026-12-08",
+   "found": "2026-12-09",
+   "phd": false
+  },
+  {
+   "id": "a84faf3104c09eaa",
+   "pri": "California",
+   "src": "amazon",
+   "title": "Software Engineering Intern",
+   "company": "Amazon",
+   "location": "San Francisco, California, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10622149/software-engineering-intern",
+   "posted": "2026-12-08",
+   "found": "2026-12-09",
+   "phd": false
+  },
+  {
+   "id": "b2125d915a2027d2",
+   "pri": "California",
+   "src": "amazon",
+   "title": "Software Engineering Intern",
+   "company": "Amazon",
+   "location": "San Francisco, California, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10622148/software-engineering-intern",
+   "posted": "2026-12-08",
+   "found": "2026-12-09",
+   "phd": false
+  },
+  {
+   "id": "310ca5f215cae152",
+   "pri": "",
+   "src": "amazon",
+   "title": "Applied Scientist Intern, Prime Air Flight Sciences \u2014 Vehicle Design, Modeling, & Test, Vehicle Design & Test, Prime Air-Dev",
+   "company": "Amazon",
+   "location": "Seattle, Washington, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10623992/applied-scientist-intern-prime-air-flight-sciences-vehicle-design-modeling-test-vehicle-design-test-prime-air-dev",
+   "posted": "2026-12-08",
+   "found": "2026-12-09",
    "phd": false
   },
   {
@@ -1287,18 +1527,6 @@
    "phd": false
   },
   {
-   "id": "d1c49d5921c58818",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Systems & Infrastructure Engineer Intern",
-   "company": "LinkedIn",
-   "location": "Mountain View, CA",
-   "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000161930950",
-   "posted": "2026-11-16",
-   "found": "2026-11-17",
-   "phd": false
-  },
-  {
    "id": "5fee9dc19b064841",
    "pri": "",
    "src": "greenhouse",
@@ -1875,18 +2103,6 @@
    "phd": false
   },
   {
-   "id": "240c9ed5cca8e567",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Research Scientist Intern - Synthetic Data for Computer Use Agents",
-   "company": "Meta",
-   "location": "Menlo Park, CA",
-   "url": "https://www.metacareers.com/jobs/1667187061776108",
-   "posted": "2026-11-06",
-   "found": "2026-11-07",
-   "phd": false
-  },
-  {
    "id": "bee109e13391f4d9",
    "pri": "California",
    "src": "simplify",
@@ -1923,18 +2139,6 @@
    "phd": false
   },
   {
-   "id": "18dfb0129d2c30e0",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "AI Research Intern (PhD)",
-   "company": "Duolingo",
-   "location": "New York, NY; Pittsburgh, PA",
-   "url": "https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002",
-   "posted": "2026-11-06",
-   "found": "2026-11-06",
-   "phd": true
-  },
-  {
    "id": "de01ed399e4073e2",
    "pri": "NYC",
    "src": "greenhouse",
@@ -1944,6 +2148,18 @@
    "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8928923002",
    "posted": "2026-11-06",
    "found": "2026-12-06",
+   "phd": true
+  },
+  {
+   "id": "18dfb0129d2c30e0",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "AI Research Intern (PhD)",
+   "company": "Duolingo",
+   "location": "New York, NY; Pittsburgh, PA",
+   "url": "https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002",
+   "posted": "2026-11-06",
+   "found": "2026-11-06",
    "phd": true
   },
   {
@@ -3243,18 +3459,6 @@
    "phd": false
   },
   {
-   "id": "9b1d6c591bf21e0a",
-   "pri": "California",
-   "src": "ashby",
-   "title": "Hardware Test and Reliability Intern - Summer 2027",
-   "company": "Skydio",
-   "location": "San Mateo, California, United States | United States | Remote",
-   "url": "https://jobs.ashbyhq.com/skydio/36d75e36-eeb2-4399-8887-37c4a5ff5800",
-   "posted": "2026-10-20",
-   "found": "2026-12-06",
-   "phd": false
-  },
-  {
    "id": "4670863cff426806",
    "pri": "California",
    "src": "ashby",
@@ -3384,30 +3588,6 @@
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911-1",
    "posted": "2026-10-19",
    "found": "2026-10-20",
-   "phd": false
-  },
-  {
-   "id": "56961d8da7e01dd9",
-   "pri": "California",
-   "src": "ashby",
-   "title": "Software Engineering Intern - Summer 2027",
-   "company": "Patreon",
-   "location": "San Francisco | United States",
-   "url": "https://jobs.ashbyhq.com/patreon/cefe07ab-ba4f-48cc-86b9-a88b1859a95c",
-   "posted": "2026-10-19",
-   "found": "2026-12-06",
-   "phd": false
-  },
-  {
-   "id": "de89fccf46dc23a3",
-   "pri": "California",
-   "src": "ashby",
-   "title": "Software Engineering Intern - Summer 2027",
-   "company": "Patreon",
-   "location": "San Francisco | United States | Remote",
-   "url": "https://jobs.ashbyhq.com/patreon/71f644bc-0873-4d62-a599-bd64405d6587",
-   "posted": "2026-10-19",
-   "found": "2026-12-06",
    "phd": false
   },
   {
@@ -3687,18 +3867,6 @@
    "phd": false
   },
   {
-   "id": "968f6b5e14b1a5cc",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "Data Scientist, Intern (PhD)",
-   "company": "Duolingo",
-   "location": "New York, NY; Pittsburgh, PA",
-   "url": "https://careers.duolingo.com/jobs/8888848002?gh_jid=8888848002",
-   "posted": "2026-10-15",
-   "found": "2026-10-15",
-   "phd": true
-  },
-  {
    "id": "61ee6be5e9c2e416",
    "pri": "NYC",
    "src": "greenhouse",
@@ -3708,6 +3876,18 @@
    "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8893030002",
    "posted": "2026-10-15",
    "found": "2026-12-06",
+   "phd": true
+  },
+  {
+   "id": "968f6b5e14b1a5cc",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "Data Scientist, Intern (PhD)",
+   "company": "Duolingo",
+   "location": "New York, NY; Pittsburgh, PA",
+   "url": "https://careers.duolingo.com/jobs/8888848002?gh_jid=8888848002",
+   "posted": "2026-10-15",
+   "found": "2026-10-15",
    "phd": true
   },
   {
@@ -3766,18 +3946,6 @@
    "company": "TikTok",
    "location": "Seattle, WA",
    "url": "https://lifeattiktok.com/search/7679220954338494773",
-   "posted": "2026-10-14",
-   "found": "2026-10-15",
-   "phd": false
-  },
-  {
-   "id": "f1b6990b4c23c414",
-   "pri": "",
-   "src": "simplify",
-   "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Mall",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7694362229701069109",
    "posted": "2026-10-14",
    "found": "2026-10-15",
    "phd": false
@@ -4693,18 +4861,6 @@
    "posted": "2026-10-01",
    "found": "2026-10-01",
    "phd": true
-  },
-  {
-   "id": "496a44245482d57b",
-   "pri": "California",
-   "src": "greenhouse",
-   "title": "Machine Learning Intern 2027 (Toronto)",
-   "company": "Pinterest",
-   "location": "Toronto, ON, CA",
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138080",
-   "posted": "2026-10-01",
-   "found": "2026-10-01",
-   "phd": false
   },
   {
    "id": "1dc9cd48cee609e6",
@@ -5907,6 +6063,18 @@
    "phd": false
   },
   {
+   "id": "b696a288a6588e92",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
+   "company": "Lyft",
+   "location": "New York, NY",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
+   "posted": "2026-09-11",
+   "found": "2026-09-11",
+   "phd": false
+  },
+  {
    "id": "e6711c48cd1a9dfe",
    "pri": "California",
    "src": "greenhouse",
@@ -5919,15 +6087,15 @@
    "phd": false
   },
   {
-   "id": "b696a288a6588e92",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
-   "company": "Lyft",
-   "location": "New York, NY",
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
-   "posted": "2026-09-11",
-   "found": "2026-09-11",
+   "id": "5705d9c9a6305cf3",
+   "pri": "California",
+   "src": "simplify",
+   "title": "Software Engineer Intern - IT Apps",
+   "company": "Tesla",
+   "location": "Fremont, CA",
+   "url": "https://www.tesla.com/careers/search/job/282774",
+   "posted": "2026-09-09",
+   "found": "2026-09-10",
    "phd": false
   },
   {
