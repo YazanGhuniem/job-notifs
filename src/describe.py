@@ -3,7 +3,8 @@
 Cheapest source first:
   1. Already on the job (Ashby, Lever, HN and YC hand it to us for free).
   2. Greenhouse's per-job API (the list endpoint omits bodies).
-  3. The posting page itself: schema.org JobPosting JSON-LD if present (Workday,
+  3. The posting page itself: embedded app data (YC's Inertia props, Apple's
+     React Router hydration JSON), schema.org JobPosting JSON-LD (Workday,
      iCIMS, SmartRecruiters and most career sites emit it), else visible text.
 
 Returns "" when nothing usable comes back. Callers must cope with that —
@@ -68,6 +69,34 @@ def _from_inertia(page: str) -> str:
     return "\n".join(p for p in parts if p)
 
 
+_HYDRATION_RE = re.compile(
+    r'window\.__staticRouterHydrationData\s*=\s*JSON\.parse\(("(?:[^"\\]|\\.)*")\)')
+
+
+def _from_router_hydration(page: str) -> str | None:
+    """Apple's job pages are client-rendered; the posting rides along as
+    React Router hydration JSON. Returns None if the page isn't one of these,
+    "" if it is but holds no job (the role is gone), else the posting text."""
+    m = _HYDRATION_RE.search(page)
+    if not m:
+        return None
+    try:
+        data = json.loads(json.loads(m.group(1)))
+    except ValueError:
+        return None
+    job = ((data.get("loaderData") or {}).get("jobDetails") or {}).get("jobsData") or {}
+    if not isinstance(job, dict) or not (job.get("description") or job.get("jobSummary")):
+        return ""
+    parts = [job.get("postingTitle") or "",
+             _strip(job.get("jobSummary") or ""),
+             _strip(job.get("description") or ""),
+             "Minimum qualifications:\n" + _strip(job["minimumQualifications"])
+             if job.get("minimumQualifications") else "",
+             "Preferred qualifications:\n" + _strip(job["preferredQualifications"])
+             if job.get("preferredQualifications") else ""]
+    return "\n\n".join(p for p in parts if p)
+
+
 def get_description(session, job) -> str:
     """job: a models.Job or a tracker record dict with the same fields."""
     g = (lambda k: getattr(job, k, "")) if not isinstance(job, dict) \
@@ -91,6 +120,9 @@ def get_description(session, job) -> str:
         r = session.get(url, timeout=20, headers={"Accept": "text/html"})
         if not r.ok or "html" not in r.headers.get("Content-Type", "html"):
             return ""
+        hydrated = _from_router_hydration(r.text)
+        if hydrated is not None:          # Apple: the posting, or "" if it's gone
+            return hydrated[:MAX_CHARS]
         text = _from_inertia(r.text) or _from_json_ld(r.text) or _strip(r.text)
         # A JS shell page strips down to a few hundred chars of nav junk.
         return text[:MAX_CHARS] if len(text) > 400 else ""

@@ -87,7 +87,7 @@ def load_profile(ai_cfg: dict) -> str:
 
 def interact(tg, store, llm, profile, session, ai_cfg, by_uid, local) -> None:
     """Everything that answers you: taps/replies, digest, resumes, recap."""
-    n = pipeline.process_updates(tg, store, by_uid, ai_cfg)
+    n = pipeline.process_updates(tg, store, by_uid, ai_cfg, DOCS)
     if n:
         print(f"handled {n} Telegram updates")
     pipeline.send_digest_queue(
@@ -121,6 +121,9 @@ def tailor_one(url: str, llm, profile, session, ai_cfg) -> int:
     path.write_bytes(pdf)
     (OUT / (path.stem + ".html")).write_text(resume_mod.to_html(data))
     print(f"wrote {path} ({pages} page{'s' if pages != 1 else ''})")
+    cov = data.get("coverage") or {}
+    if cov.get("of"):
+        print(f"keywords: {cov['matched']}/{cov['of']} of the posting's asks you have are on the page")
     print(f"notes: {data.get('notes')}")
     return 0
 
@@ -249,7 +252,7 @@ def main() -> int:
 
     # Answer taps first, so a resume you asked for isn't stuck behind alerts.
     if not args.dry_run and tg.configured and not args.build_site:
-        n = pipeline.process_updates(tg, store, by_uid, ai_cfg)
+        n = pipeline.process_updates(tg, store, by_uid, ai_cfg, DOCS)
         if n:
             print(f"handled {n} Telegram updates")
 

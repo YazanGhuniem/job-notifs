@@ -146,6 +146,8 @@ mark { background:color-mix(in srgb, var(--star) 28%, transparent); color:inheri
 .act { border:1px solid var(--line); background:var(--panel); border-radius:7px; padding:4px 9px; cursor:pointer;
   font-size:12.5px; color:var(--muted); white-space:nowrap; }
 .act:hover { color:var(--fg); border-color:var(--faint); }
+.act.sent { color:var(--good); border-color:var(--good); background:var(--good-soft); }
+.act.ver { padding:4px 6px; font-size:11px; color:var(--faint); }
 .act.on[data-act="saved"] { color:var(--star); border-color:var(--star); background:var(--star-soft); }
 .act.on[data-act="applied"] { color:var(--good); border-color:var(--good); background:var(--good-soft); }
 .act.on[data-act="skipped"] { color:var(--bad); border-color:var(--bad); background:var(--bad-soft); }
@@ -525,9 +527,32 @@ function fitChip(score) {
   const c = score >= 7 ? "good" : score >= 5 ? "mid" : "low";
   return `<span class="chip ${c}" title="Fit score">🎯 ${score}/10</span>`;
 }
-function resumeBtn(rec) {
-  return rec && rec.resume_file
-    ? `<button class="act" data-file="${esc(rec.resume_file)}" data-name="${esc(rec.resume_name)}">📄 Resume</button>` : "";
+function resumeVersions(rec) {
+  if (!rec) return [];
+  if (rec.resumes && rec.resumes.length) return rec.resumes;
+  return rec.resume_file ? [{ v: 1, file: rec.resume_file, name: rec.resume_name }] : [];
+}
+// The resume you applied with: pinned when you tapped Applied in Telegram, or,
+// for an Applied mark made on this page, the newest version at that moment.
+function appliedVersion(rec, s, markedAt) {
+  const vs = resumeVersions(rec);
+  if (!vs.length || !APPLIED_SET.includes(s)) return null;
+  if (rec.applied_with) return vs.find(x => x.v === rec.applied_with) || null;
+  if (!markedAt) return null;
+  const before = vs.filter(x => !x.at || Date.parse(x.at) <= markedAt);
+  return before.length ? before[before.length - 1] : null;
+}
+const verTitle = x => [x.src === "upload" ? "Your upload" : "Tailored", (x.at || "").slice(0, 10), x.note || ""]
+  .filter(Boolean).join(" · ");
+function resumeBtn(rec, s, markedAt) {
+  const vs = resumeVersions(rec);
+  if (!vs.length) return "";
+  const ap = appliedVersion(rec, s, markedAt), main = ap || vs[vs.length - 1];
+  const label = ap ? `📄 Sent v${ap.v}` : vs.length > 1 ? `📄 Resume v${main.v}` : "📄 Resume";
+  const attrs = x => `data-file="${esc(x.file)}" data-name="${esc(x.name || "resume.pdf")}" title="${esc(verTitle(x))}"`;
+  const others = vs.filter(x => x !== main).reverse().slice(0, 3)
+    .map(x => `<button class="act ver" ${attrs(x)}>v${x.v}</button>`).join("");
+  return `<button class="act${ap ? " sent" : ""}" ${attrs(main)}>${label}</button>${others}`;
 }
 
 function rowHtml(j, i, T) {
@@ -554,7 +579,7 @@ function rowHtml(j, i, T) {
       ${why}
     </div>
     <div class="acts">
-      ${resumeBtn(st.rec)}
+      ${resumeBtn(st.rec, st.s, (TRACK[j.key] || {}).t)}
       <button class="act${on("saved")}" data-act="saved" title="Save for later (s)">★ Save</button>
       <button class="act${on("applied")}" data-act="applied" title="Mark applied (a)">✓ Applied</button>
       <button class="act${on("skipped")}" data-act="skipped" title="Skip (x)">✕</button>
@@ -704,7 +729,7 @@ function renderPipeline() {
         <a class="title" href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.title)}</a>
         <div class="loc">${esc(shortLoc(d.location))}</div>
         ${d.note ? `<div class="note">${esc(d.note)}</div>` : ""}
-        <div class="foot"><span>${esc(d.when)}</span>${resumeBtn(st.rec)}
+        <div class="foot"><span>${esc(d.when)}</span>${resumeBtn(st.rec, st.s, (TRACK[k] || {}).t)}
           <button class="act" data-note="${esc(k)}" title="Add a note">✎</button>
           <select data-move="${esc(k)}" aria-label="Status">${opts(st.s)}</select></div>
       </div>`).join("") || '<div class="hint" style="padding:6px 4px">—</div>'}</div>`;

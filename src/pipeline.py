@@ -15,16 +15,16 @@ from __future__ import annotations
 
 import hashlib
 import html
-import json
 import re
 import time
 from datetime import datetime, timezone
 from pathlib import Path
 
+from . import ledger
 from . import resume as resume_mod
 from .describe import get_description
 from .fit import score_job
-from .vault import ACTIVE, PrivateStore, encrypt, job_info
+from .vault import ACTIVE, PrivateStore, job_info
 
 SITE_URL = "https://yazanghuniem.github.io/job-notifs/"
 
@@ -46,6 +46,11 @@ HELP = (
     "approves it and passes the note to the resume. Reply to a resume to "
     "rebuild it with changes.\n"
     "• <b>Paste any job link</b> and I'll tailor a resume for it.\n"
+    "• Edited a resume yourself? <b>Send the PDF</b> as a reply to the job's "
+    "alert or resume (or with the job link in the caption). I'll save it as a "
+    "new version. Add \"applied\" to the caption to log the application too.\n"
+    "• Tapping ✅ Applied pins the exact resume you sent. 🎤 Interview sends it "
+    "back to you to review.\n"
     "• /status: your pipeline · /recap: weekly summary now · "
     "/digest: send the low-fit digest now\n"
     f"• Everything is on the site: {SITE_URL}"
@@ -244,7 +249,8 @@ def _approve(tg, store: PrivateStore, uid: str, info: dict | None,
     return "📝 Queued. Your resume arrives within ~30 min."
 
 
-def handle_callback(tg, store: PrivateStore, cq: dict, by_uid: dict) -> None:
+def handle_callback(tg, store: PrivateStore, cq: dict, by_uid: dict,
+                    docs: Path | None = None) -> None:
     data = cq.get("data") or ""
     if data == "noop" or ":" not in data:
         tg.answer_callback(cq["id"])
@@ -268,9 +274,33 @@ def handle_callback(tg, store: PrivateStore, cq: dict, by_uid: dict) -> None:
     rec = store.track(uid, info)
     if own_alert and not rec.get("alert_msg") and own_alert != rec.get("resume_msg"):
         rec["alert_msg"] = own_alert
+    prev = rec.get("status")
     store.set_status(uid, status)
+    extra = ""
+    if status == "applied":
+        v = ledger.pin_applied(rec, prev)
+        if v:
+            extra = f" · resume v{v['v']} saved as the one you sent"
+    elif status == "interview" and prev != "interview":
+        send_applied_resume(tg, store, rec, docs)
     refresh_buttons(tg, rec, uid)
-    tg.answer_callback(cq["id"], f"Marked: {STATUS_LABEL.get(status, status)}")
+    tg.answer_callback(cq["id"], f"Marked: {STATUS_LABEL.get(status, status)}{extra}")
+
+
+def send_applied_resume(tg, store: PrivateStore, rec: dict, docs: Path | None) -> bool:
+    """Interview prep: send back the exact resume you applied with."""
+    v = ledger.applied(rec) or ledger.latest(rec)
+    pdf = ledger.load_pdf(store, docs, v) if (v and docs is not None) else None
+    if not pdf:
+        return False
+    when = (rec.get("applied_at") or v.get("at") or "")[:10]
+    how = "your upload" if v.get("src") == "upload" else "tailored"
+    cap = (f"🎤 <b>Interview: {_esc(rec.get('company') or 'this job')}</b>\n"
+           f"{_esc(rec.get('title'))}\n\nThis is the exact resume you applied with "
+           f"(v{v['v']}, {how}, {when}). Review it before you talk to them: "
+           "every line on it is fair game.")
+    return bool(tg.send_document(pdf, v.get("name") or "resume.pdf", cap,
+                                 reply_to=rec.get("resume_msg")))
 
 
 def _link_job(url: str) -> tuple[str, dict]:
@@ -280,7 +310,57 @@ def _link_job(url: str) -> tuple[str, dict]:
                  "at": _now().isoformat(timespec="seconds")}
 
 
-def handle_message(tg, store: PrivateStore, msg: dict, ai_cfg: dict) -> None:
+def handle_upload(tg, store: PrivateStore, msg: dict, docs: Path | None) -> None:
+    """A PDF you sent: file it as a new resume version for the right job."""
+    doc = msg["document"]
+    me = msg.get("message_id")
+    name = doc.get("file_name") or "resume.pdf"
+    if not (doc.get("mime_type") == "application/pdf" or name.lower().endswith(".pdf")):
+        tg.send("Send resumes as a PDF and I'll file them.", reply_to=me)
+        return
+    caption = (msg.get("caption") or "").strip()
+    reply_to = (msg.get("reply_to_message") or {}).get("message_id")
+    uid = store.uid_for_message(reply_to) if reply_to else None
+    info = store.lookup(uid) if uid else None
+    m = URL_RE.search(caption)
+    if not uid and m:
+        uid, info = _link_job(m.group(0).rstrip(").,>"))
+    if not uid or info is None:
+        tg.send("Which job is this for? Reply to the job's alert or resume with "
+                "the PDF, or put the job link in the caption.", reply_to=me)
+        return
+    pdf = tg.download(doc["file_id"])
+    if not pdf:
+        tg.send("⚠️ I couldn't download that PDF (10 MB max). Try again?", reply_to=me)
+        return
+    rec = store.track(uid, info)
+    prev = rec.get("status")
+    note = (caption[:m.start()] + caption[m.end():]).strip() if m else caption
+    ver = ledger.add_version(store, uid, rec, pdf, name=name,
+                             content=ledger.pdf_text(pdf), src="upload", note=note,
+                             pages=resume_mod.page_count(pdf), docs=docs)
+    who = _esc(rec.get("company") or "that job")
+    if prev in ledger.SENT or re.search(r"\bappl(ied|y)\b", caption, re.I):
+        if prev not in ledger.SENT:
+            store.set_status(uid, "applied")
+        ledger.pin_applied(rec, None, ver["v"])
+        text = f"📎 Saved as v{ver['v']} and pinned as the resume you sent {who}."
+    else:
+        store.set_status(uid, "ready")
+        text = (f"📎 Saved as v{ver['v']} for {who}. "
+                "Tap ✅ Applied when you send it and I'll pin this version.")
+    mid = tg.send(text, buttons=resume_buttons(uid, rec["status"]), reply_to=me)
+    if mid:
+        store.link_message(mid, uid)
+        rec["resume_msg"] = mid
+    refresh_buttons(tg, rec, uid)
+
+
+def handle_message(tg, store: PrivateStore, msg: dict, ai_cfg: dict,
+                   docs: Path | None = None) -> None:
+    if msg.get("document"):
+        handle_upload(tg, store, msg, docs)
+        return
     text = (msg.get("text") or "").strip()
     if not text:
         return
@@ -323,7 +403,8 @@ def handle_message(tg, store: PrivateStore, msg: dict, ai_cfg: dict) -> None:
     tg.send(HELP)
 
 
-def process_updates(tg, store: PrivateStore, by_uid: dict, ai_cfg: dict) -> int:
+def process_updates(tg, store: PrivateStore, by_uid: dict, ai_cfg: dict,
+                    docs: Path | None = None) -> int:
     """Read everything you tapped/sent since the last run. Returns count."""
     offset = int(store.data.get("tg_offset") or 0)
     updates = tg.get_updates(offset)
@@ -334,11 +415,11 @@ def process_updates(tg, store: PrivateStore, by_uid: dict, ai_cfg: dict) -> int:
                 cq = u["callback_query"]
                 chat = ((cq.get("message") or {}).get("chat") or {}).get("id")
                 if str(chat) == str(tg.chat_id):
-                    handle_callback(tg, store, cq, by_uid)
+                    handle_callback(tg, store, cq, by_uid, docs)
             elif "message" in u:
                 msg = u["message"]
                 if str((msg.get("chat") or {}).get("id")) == str(tg.chat_id):
-                    handle_message(tg, store, msg, ai_cfg)
+                    handle_message(tg, store, msg, ai_cfg, docs)
         except Exception as e:  # noqa: BLE001 - one bad update mustn't block the rest
             print(f"  ! update {u.get('update_id')}: {type(e).__name__}: {e}")
     if updates:
@@ -398,7 +479,15 @@ def build_resumes(tg, store: PrivateStore, llm, profile: str, session,
         rec["company"] = rec.get("company") or data.get("company", "")
         rec["title"] = rec.get("title") or data.get("job_title", "")
         fname = resume_mod.filename(data, rec["company"])
-        caption = (f"📄 <b>{_esc(rec['company'])}</b>: {_esc(rec['title'])}\n"
+        ver = ledger.add_version(store, uid, rec, pdf, name=fname, content=data,
+                                 src="ai", note=rec.get("note", ""),
+                                 model=rcfg.get("model") or "", profile=profile,
+                                 pages=pages, docs=docs)
+        tag = f" · v{ver['v']}" if ver["v"] > 1 else ""
+        cov = data.get("coverage") or {}
+        if cov.get("of"):
+            tag += f" · 🔑 {cov['matched']}/{cov['of']} keywords"
+        caption = (f"📄 <b>{_esc(rec['company'])}</b>: {_esc(rec['title'])}{tag}\n"
                    f'<a href="{_esc(rec.get("url"))}">Open posting →</a>\n\n'
                    f"<i>{_esc((data.get('notes') or '')[:600])}</i>")
         if pages > 1:
@@ -408,15 +497,8 @@ def build_resumes(tg, store: PrivateStore, llm, profile: str, session,
                                buttons=resume_buttons(uid, "ready"),
                                reply_to=rec.get("alert_msg"))
         rec["resume_msg"] = mid
-        rec["resume_file"] = f"r/{uid}.json"
-        rec["resume_name"] = fname
-        rec["resume_at"] = _now().isoformat(timespec="seconds")
         store.link_message(mid, uid)
         refresh_buttons(tg, rec, uid)
-        if store.persistent:
-            (docs / "r").mkdir(parents=True, exist_ok=True)
-            (docs / "r" / f"{uid}.json").write_text(
-                json.dumps(encrypt(pdf, store.passphrase)))
         if out_dir:
             out_dir.mkdir(parents=True, exist_ok=True)
             (out_dir / fname).write_bytes(pdf)
@@ -449,8 +531,10 @@ def status_text(store: PrivateStore) -> str:
     lines = ["📊 <b>Your pipeline</b>", " · ".join(parts) or "Nothing tracked yet."]
     active = [r for r in store.jobs.values() if r.get("status") in ACTIVE]
     for r in sorted(active, key=lambda r: r.get("status")):
+        v = ledger.applied(r)
         lines.append(f"• {STATUS_LABEL[r['status']]}: <b>{_esc(r['company'])}</b>, "
-                     f'<a href="{_esc(r["url"])}">{_esc(r["title"][:60])}</a>')
+                     f'<a href="{_esc(r["url"])}">{_esc(r["title"][:60])}</a>'
+                     + (f" · 📄 v{v['v']}" if v else ""))
     lines.append(f"\n{SITE_URL}")
     return "\n".join(lines[:40])
 

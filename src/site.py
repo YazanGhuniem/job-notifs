@@ -18,6 +18,7 @@ import re
 from datetime import datetime, timezone
 from pathlib import Path
 
+from . import ledger
 from .vault import encrypt
 
 MONTHS = {
@@ -111,12 +112,21 @@ def write_private(store, out_dir: Path) -> bool:
         return False
     keep = ("company", "title", "url", "location", "status", "history",
             "resume_file", "resume_name", "fit", "note", "priority",
-            "first_seen")
+            "first_seen", "applied_with", "applied_at")
+    vkeep = ("v", "file", "name", "at", "src", "note", "pages")
+
+    def row(r: dict) -> dict:
+        out = {k: r.get(k) for k in keep if r.get(k) not in (None, "")}
+        vs = ledger.versions(r)
+        if vs:
+            out["resumes"] = [{k: v[k] for k in vkeep if v.get(k) not in (None, "")}
+                              for v in vs]
+        return out
+
     payload = {
         "fit": {u: [f.get("s"), f.get("st", ""), f.get("g", "")]
                 for u, f in store.fit.items()},
-        "jobs": {u: {k: r.get(k) for k in keep if r.get(k) not in (None, "")}
-                 for u, r in store.jobs.items()},
+        "jobs": {u: row(r) for u, r in store.jobs.items()},
     }
     raw = json.dumps(payload, sort_keys=True).encode()
     digest = hashlib.sha256(raw).hexdigest()

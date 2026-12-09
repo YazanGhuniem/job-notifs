@@ -33,6 +33,31 @@ new posting ──▶ fit score + ⭐ NYC/California badge ──▶ Telegram al
   experience file. It's gitignored and reaches CI through the `PROFILE_MD`
   secret (`tools/push_profile.sh`). The method is isolated in
   `src/resume.py` (`tailor()` + `render()`), so it can be swapped.
+- **Resume quality checks** (rules from Tech Interview Handbook, interviewing.io's
+  hiring data, the Ladders eye-tracking study and Google's X-Y-Z bullet formula).
+  After the AI drafts a resume, code checks it: no skill or number that isn't in
+  your profile, a language lint (weak openers, filler, pronouns, tense, repeated
+  verbs, punctuation; the safe fixes are applied automatically), **keyword
+  coverage** (posting asks you genuinely have vs. what the page shows, as
+  `🔑 n/m` on the Telegram caption), and an **ATS parse test** that reads the
+  finished PDF back as text. If the lint or coverage finds anything, the draft
+  goes back for one targeted revision. Body text never goes below 10pt; if it
+  still doesn't fit, the least important bullets are cut.
+- **Resume ledger** (`src/ledger.py`): every resume made for a job is kept
+  as a numbered version (v1, v2…), never overwritten. Each version keeps its
+  encrypted PDF, its exact text, your note, the model, and a fingerprint of the
+  profile it was built from (`docs/p/`). Tapping **✅ Applied** pins the version
+  you sent, and later rebuilds don't move it. Tapping **🎤 Interview** sends
+  that exact PDF back to you so you can review what you claimed.
+- **Your own edits count:** send a PDF to the bot as a reply to the job's
+  alert or resume, or with the job link in the caption. It's saved as a new
+  version. Put "applied" in the caption to log the application and pin it in
+  one go. This also covers jobs you found outside the pipeline.
+- **Look things up locally:** `python -m tools.resumes` lists every
+  application and the version you sent. `show <company>` prints it as text,
+  `get <company>` saves the PDF to `out/`, `find "vLLM"` lists which
+  applications claimed something, and `profile <company>` shows the master
+  file it was built from. Run `git pull` first, since Actions writes the state.
 - **Bot commands:** `/status`, `/recap`, `/digest`, `/help`.
 - **Privacy:** the repo and site are public, so everything personal (fit
   scores, statuses, resumes) is AES-encrypted with `SITE_PASSPHRASE`. The site
