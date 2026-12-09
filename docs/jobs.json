@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09 01:09 UTC",
- "count": 612,
+ "updated": "2026-12-09 13:01 UTC",
+ "count": 608,
  "jobs": [
   {
    "id": "032eda34f866710d",
@@ -315,15 +315,15 @@
    "phd": false
   },
   {
-   "id": "604c7805b2de895a",
-   "pri": "California",
+   "id": "921f8d749f8d7b61",
+   "pri": "",
    "src": "simplify",
    "title": "Product Operations Project Intern - Search Model Data",
    "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7715241627905100037",
+   "location": "SF",
+   "url": "https://lifeattiktok.com/search/7715247750312544517",
    "posted": "2026-12-04",
-   "found": "2026-12-05",
+   "found": "2026-12-09",
    "phd": false
   },
   {
@@ -336,30 +336,6 @@
    "url": "https://www.tesla.com/careers/search/job/291830",
    "posted": "2026-12-04",
    "found": "2026-12-04",
-   "phd": false
-  },
-  {
-   "id": "3f8bd6e93e50ca1f",
-   "pri": "NYC",
-   "src": "simplify",
-   "title": "Research Scientist Intern - Content Platform",
-   "company": "Spotify",
-   "location": "NYC",
-   "url": "https://jobs.lever.co/spotify/c71bde83-3569-4602-95ef-8bd438f24e56/apply",
-   "posted": "2026-12-04",
-   "found": "2026-12-05",
-   "phd": false
-  },
-  {
-   "id": "d094fdb4d24c4c82",
-   "pri": "NYC",
-   "src": "simplify",
-   "title": "Research Scientist Intern - Personalization",
-   "company": "Spotify",
-   "location": "NYC",
-   "url": "https://jobs.lever.co/spotify/47c5651e-c37c-4bcd-bee5-2a1e701b0c94/apply",
-   "posted": "2026-12-04",
-   "found": "2026-12-05",
    "phd": false
   },
   {
@@ -1059,18 +1035,6 @@
    "phd": false
   },
   {
-   "id": "055c992931fb5fb9",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Software Engineer Intern - Simulation Technology",
-   "company": "NVIDIA",
-   "location": "Canada | Santa Clara, CA | United States",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineering-Intern--Simulation-Technology---Summer-2027_JR2029531",
-   "posted": "2026-11-25",
-   "found": "2026-11-29",
-   "phd": false
-  },
-  {
    "id": "34c46a9cc01d7184",
    "pri": "California",
    "src": "simplify",
@@ -1164,18 +1128,6 @@
    "url": "https://www.metacareers.com/jobs/1165674205921515",
    "posted": "2026-11-24",
    "found": "2026-11-25",
-   "phd": false
-  },
-  {
-   "id": "02fc287166d8f696",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Client Security & Data Foundation Software Engineer Intern - BRIC",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7705023349533346101",
-   "posted": "2026-11-23",
-   "found": "2026-11-23",
    "phd": false
   },
   {
@@ -2139,18 +2091,6 @@
    "phd": false
   },
   {
-   "id": "de01ed399e4073e2",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "AI Research Intern (PhD)",
-   "company": "Duolingo",
-   "location": "New York, NY; Pittsburgh, PA",
-   "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8928923002",
-   "posted": "2026-11-06",
-   "found": "2026-12-06",
-   "phd": true
-  },
-  {
    "id": "18dfb0129d2c30e0",
    "pri": "NYC",
    "src": "greenhouse",
@@ -2160,6 +2100,18 @@
    "url": "https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002",
    "posted": "2026-11-06",
    "found": "2026-11-06",
+   "phd": true
+  },
+  {
+   "id": "de01ed399e4073e2",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "AI Research Intern (PhD)",
+   "company": "Duolingo",
+   "location": "New York, NY; Pittsburgh, PA",
+   "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8928923002",
+   "posted": "2026-11-06",
+   "found": "2026-12-06",
    "phd": true
   },
   {
@@ -3867,18 +3819,6 @@
    "phd": false
   },
   {
-   "id": "61ee6be5e9c2e416",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "Data Scientist, Intern (PhD)",
-   "company": "Duolingo",
-   "location": "Pittsburgh, PA; New York, NY",
-   "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8893030002",
-   "posted": "2026-10-15",
-   "found": "2026-12-06",
-   "phd": true
-  },
-  {
    "id": "968f6b5e14b1a5cc",
    "pri": "NYC",
    "src": "greenhouse",
@@ -3888,6 +3828,18 @@
    "url": "https://careers.duolingo.com/jobs/8888848002?gh_jid=8888848002",
    "posted": "2026-10-15",
    "found": "2026-10-15",
+   "phd": true
+  },
+  {
+   "id": "61ee6be5e9c2e416",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "Data Scientist, Intern (PhD)",
+   "company": "Duolingo",
+   "location": "Pittsburgh, PA; New York, NY",
+   "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8893030002",
+   "posted": "2026-10-15",
+   "found": "2026-12-06",
    "phd": true
   },
   {
@@ -3946,6 +3898,18 @@
    "company": "TikTok",
    "location": "Seattle, WA",
    "url": "https://lifeattiktok.com/search/7679220954338494773",
+   "posted": "2026-10-14",
+   "found": "2026-10-15",
+   "phd": false
+  },
+  {
+   "id": "f1b6990b4c23c414",
+   "pri": "",
+   "src": "simplify",
+   "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Mall",
+   "company": "TikTok",
+   "location": "Seattle, WA",
+   "url": "https://lifeattiktok.com/search/7694362229701069109",
    "posted": "2026-10-14",
    "found": "2026-10-15",
    "phd": false
@@ -4981,18 +4945,6 @@
    "posted": "2026-09-30",
    "found": "2026-09-30",
    "phd": true
-  },
-  {
-   "id": "8b160740d101dc59",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Embedded Software Engineer Intern - Silicon Development",
-   "company": "Tesla",
-   "location": "Palo Alto, CA",
-   "url": "https://www.tesla.com/careers/search/job/285084",
-   "posted": "2026-09-30",
-   "found": "2026-09-30",
-   "phd": false
   },
   {
    "id": "c716831785da2465",
