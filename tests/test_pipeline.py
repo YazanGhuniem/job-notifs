@@ -553,3 +553,21 @@ def test_link_plus_pasted_description_and_short_note(store, tmp_path):
     _cmd(store, tg, tmp_path, "https://jobs.x.com/2 lean on the ML work")
     rec2 = next(r for r in store.jobs.values() if r["url"] == "https://jobs.x.com/2")
     assert rec2["note"] == "lean on the ML work" and "desc" not in rec2
+
+
+def test_telegram_retries_a_dropped_connection(monkeypatch):
+    import requests
+    from src import notify
+    calls = []
+    class Ok:
+        status_code, ok = 200, True
+        def json(self):
+            return {"result": {"message_id": 9}}
+    def flaky(url, **kw):
+        calls.append(url)
+        if len(calls) == 1:
+            raise requests.ConnectionError("Connection reset by peer")
+        return Ok()
+    monkeypatch.setattr(notify.requests, "post", flaky)
+    monkeypatch.setattr(notify.time, "sleep", lambda s: None)
+    assert notify.Telegram("t", "1").send("hi") == 9 and len(calls) == 2
