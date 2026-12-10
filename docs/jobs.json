@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10 03:54 UTC",
- "count": 608,
+ "updated": "2026-12-10 19:02 UTC",
+ "count": 606,
  "jobs": [
   {
    "id": "c3fb23c07aa19af6",
@@ -1078,18 +1078,6 @@
    "company": "NVIDIA",
    "location": "Canada | Santa Clara, CA | United States",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineering-Intern---Summer-2027_JR2030517",
-   "posted": "2026-11-25",
-   "found": "2026-11-29",
-   "phd": false
-  },
-  {
-   "id": "e32d51746a4ebe63",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Developer Technology Intern",
-   "company": "NVIDIA",
-   "location": "Canada | Santa Clara, CA | United States",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Intern--AI---Summer-2027_JR2030178",
    "posted": "2026-11-25",
    "found": "2026-11-29",
    "phd": false
@@ -4119,18 +4107,6 @@
    "phd": false
   },
   {
-   "id": "84d644fa03573723",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Research Scientist Intern - Language and Agents",
-   "company": "Meta",
-   "location": "Menlo Park, CA | Bellevue, WA",
-   "url": "https://www.metacareers.com/jobs/2168438160696161",
-   "posted": "2026-10-13",
-   "found": "2026-10-13",
-   "phd": false
-  },
-  {
    "id": "e8cb3d750dddcc02",
    "pri": "California",
    "src": "simplify",
@@ -4527,18 +4503,6 @@
    "phd": false
   },
   {
-   "id": "668c944ca37dec17",
-   "pri": "California",
-   "src": "greenhouse",
-   "title": "AI/ML PhD Intern (Summer 2027)",
-   "company": "Sigma Computing",
-   "location": "San Francisco, CA",
-   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7861424003",
-   "posted": "2026-10-06",
-   "found": "2026-12-06",
-   "phd": true
-  },
-  {
    "id": "adca4998f01afade",
    "pri": "NYC",
    "src": "greenhouse",
@@ -4546,6 +4510,18 @@
    "company": "Sigma Computing",
    "location": "New York, New York",
    "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8015269003",
+   "posted": "2026-10-06",
+   "found": "2026-12-06",
+   "phd": true
+  },
+  {
+   "id": "668c944ca37dec17",
+   "pri": "California",
+   "src": "greenhouse",
+   "title": "AI/ML PhD Intern (Summer 2027)",
+   "company": "Sigma Computing",
+   "location": "San Francisco, CA",
+   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7861424003",
    "posted": "2026-10-06",
    "found": "2026-12-06",
    "phd": true
