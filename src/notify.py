@@ -32,11 +32,17 @@ class Telegram:
                 "(see README step 1-2)."
             )
         url = API.format(token=self.token, method=method)
-        for _ in range(3):
-            if files:
-                r = requests.post(url, data=payload, files=files, timeout=60)
-            else:
-                r = requests.post(url, json=payload or {}, timeout=timeout)
+        for attempt in range(3):
+            try:
+                if files:
+                    r = requests.post(url, data=payload, files=files, timeout=60)
+                else:
+                    r = requests.post(url, json=payload or {}, timeout=timeout)
+            except requests.RequestException as e:
+                # A dropped connection shouldn't kill the run; try again.
+                print(f"  ! telegram {method}: {type(e).__name__}, retrying")
+                time.sleep(2 * (attempt + 1))
+                continue
             if r.status_code == 429:
                 # Telegram tells us exactly how long to wait.
                 wait = r.json().get("parameters", {}).get("retry_after", 5)
