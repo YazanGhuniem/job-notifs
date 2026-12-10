@@ -43,6 +43,11 @@ new posting ──▶ fit score + ⭐ NYC/California badge ──▶ Telegram al
   finished PDF back as text. If the lint or coverage finds anything, the draft
   goes back for one targeted revision. Body text never goes below 10pt; if it
   still doesn't fit, the least important bullets are cut.
+- **Big tech vs. startups:** the AI judges the company type from the posting.
+  For big tech it leads with scale, recognizable technologies and CS depth; for
+  startups, with shipped, owned products. Experience is always sorted newest
+  first in code. A GPA under 3.5 is left off unless the posting asks for one.
+  Coursework is trimmed to the 4-5 courses most relevant to the posting.
 - **Resume ledger** (`src/ledger.py`): every resume made for a job is kept
   as a numbered version (v1, v2…), never overwritten. Each version keeps its
   encrypted PDF, its exact text, your note, the model, and a fingerprint of the
