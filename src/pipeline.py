@@ -51,10 +51,22 @@ HELP = (
     "new version. Add \"applied\" to the caption to log the application too.\n"
     "• Tapping ✅ Applied pins the exact resume you sent. 🎤 Interview sends it "
     "back to you to review.\n"
+    "• <b>/resume acme</b>: send the Acme resume again (the one you applied "
+    "with, else the newest; <code>/resume acme v1</code> for another). "
+    "<b>/resume</b> alone lists them all.\n"
     "• /status: your pipeline · /recap: weekly summary now · "
     "/digest: send the low-fit digest now\n"
     f"• Everything is on the site: {SITE_URL}"
 )
+
+
+COMMANDS = [
+    ("resume", "Get a resume again: /resume acme (or /resume for the list)"),
+    ("status", "Your application pipeline"),
+    ("recap", "Weekly summary now"),
+    ("digest", "Send the low-fit digest now"),
+    ("help", "What I understand"),
+]
 
 
 def _esc(s) -> str:
@@ -303,6 +315,43 @@ def send_applied_resume(tg, store: PrivateStore, rec: dict, docs: Path | None) -
                                  reply_to=rec.get("resume_msg")))
 
 
+def resend_resume(tg, store: PrivateStore, query: str, docs: Path | None) -> None:
+    """/resume [company] [vN]: any stored resume back on your phone, or a list."""
+    m = re.search(r"\s+v(\d+)$", query.strip(), re.I)
+    want_v = int(m.group(1)) if m else None
+    q = (query[:m.start()] if m else query).strip().lower()
+    have = [(u, r) for u, r in store.jobs.items() if ledger.versions(r)]
+    have.sort(key=lambda x: (ledger.latest(x[1]) or {}).get("at", ""), reverse=True)
+    hits = [(u, r) for u, r in have
+            if q in f"{r.get('company', '')} {r.get('title', '')} {r.get('url', '')}".lower()]
+    if not q or len(hits) > 1:
+        rows = (hits if q else have)[:15]
+        if not rows:
+            tg.send("No resumes yet. Tap 📝 on an alert or paste a job link.")
+            return
+        lines = [f"• <b>{_esc(r.get('company'))}</b>: {_esc((r.get('title') or '')[:50])} · "
+                 + " ".join(f"v{v['v']}{'✅' if (ledger.applied(r) or {}).get('v') == v['v'] else ''}"
+                            for v in ledger.versions(r)) for _u, r in rows]
+        head = f"{len(hits)} match {_esc(query)}; be more specific:" if q else "📄 <b>Your resumes</b> (✅ = sent)"
+        tg.send(head + "\n" + "\n".join(lines) + "\n\n<i>Send /resume company to get one.</i>")
+        return
+    if not hits:
+        tg.send(f"No resume for anything matching <b>{_esc(query)}</b>. /resume lists them all.")
+        return
+    _u, rec = hits[0]
+    v = ledger.get(rec, want_v) if want_v else (ledger.applied(rec) or ledger.latest(rec))
+    pdf = ledger.load_pdf(store, docs, v) if (v and docs is not None) else None
+    if not pdf:
+        tg.send("I have that resume on record but couldn't load the PDF." if v else
+                f"There's no v{want_v} for {_esc(rec.get('company'))}.")
+        return
+    sent = (ledger.applied(rec) or {}).get("v") == v["v"]
+    cap = (f"📄 <b>{_esc(rec.get('company'))}</b>: {_esc(rec.get('title'))} · v{v['v']}"
+           + (" · ✅ the one you sent" if sent else "") + "\n"
+           + (f'<a href="{_esc(rec.get("url"))}">Open posting →</a>' if rec.get("url") else ""))
+    tg.send_document(pdf, v.get("name") or "resume.pdf", cap)
+
+
 def _link_job(url: str) -> tuple[str, dict]:
     uid = hashlib.sha1(url.encode()).hexdigest()[:16]
     return uid, {"company": "", "title": "", "url": url, "location": "",
@@ -367,6 +416,8 @@ def handle_message(tg, store: PrivateStore, msg: dict, ai_cfg: dict,
     cmd = text.split()[0].lower().split("@")[0]
     if cmd in ("/start", "/help"):
         tg.send(HELP)
+        if hasattr(tg, "set_commands"):
+            tg.set_commands(COMMANDS)     # refresh the phone's "/" menu
         return
     if cmd == "/status":
         tg.send(status_text(store))
@@ -377,6 +428,9 @@ def handle_message(tg, store: PrivateStore, msg: dict, ai_cfg: dict,
     if cmd == "/digest":
         if not send_digest_queue(tg, store, force=True):
             tg.send("Digest queue is empty.")
+        return
+    if cmd == "/resume":
+        resend_resume(tg, store, text.split(None, 1)[1] if " " in text else "", docs)
         return
 
     reply_to = (msg.get("reply_to_message") or {}).get("message_id")

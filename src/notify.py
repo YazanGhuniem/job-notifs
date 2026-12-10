@@ -96,6 +96,11 @@ class Telegram:
             return None
         return r.content if r.ok else None
 
+    def set_commands(self, commands: list[tuple[str, str]]) -> bool:
+        """The menu Telegram shows when you type "/" on your phone."""
+        return self._call("setMyCommands", {"commands": [
+            {"command": c, "description": d} for c, d in commands]}) is not None
+
     def edit_buttons(self, message_id: int, buttons: list | None) -> bool:
         payload = {"chat_id": self.chat_id, "message_id": message_id,
                    "reply_markup": keyboard(buttons or [])}

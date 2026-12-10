@@ -431,3 +431,32 @@ def test_tailor_skips_revision_when_clean_and_keeps_draft_if_revision_is_worse()
                          _draft("Helped with a robust, innovative tool for us.", "Python"))
     r = tailor(worse, _PROFILE, company="A", title="T", description="Python and PyTorch.", model="m")
     assert r["experience"][0]["bullets"] == ["Built a tool."]
+
+
+def _cmd(store, tg, tmp_path, text):
+    pipeline.handle_message(tg, store, {"message_id": 1, "text": text}, {}, tmp_path)
+
+
+def test_resume_command_lists_and_resends_from_the_phone(store, tmp_path):
+    tg = FakeTG()
+    a, b = job("1", company="Acme"), job("2", company="Beta")
+    _built(store, tg, tmp_path, a, n=2)
+    _built(store, tg, tmp_path, b, n=1)
+    _tap(store, tg, f"a:{a.uid}", 555)              # applied to Acme with v2
+    tg.docs.clear()
+
+    _cmd(store, tg, tmp_path, "/resume")
+    listing = tg.sent[-1][1]
+    assert "Acme" in listing and "Beta" in listing and "v2✅" in listing
+
+    _cmd(store, tg, tmp_path, "/resume acme")
+    _mid, name, cap, _b = tg.docs[-1]
+    assert "v2" in cap and "the one you sent" in cap and "Open posting" in cap
+
+    _cmd(store, tg, tmp_path, "/resume ACME v1")
+    assert "v1" in tg.docs[-1][2] and "the one you sent" not in tg.docs[-1][2]
+
+    _cmd(store, tg, tmp_path, "/resume nobody")
+    assert "No resume" in tg.sent[-1][1]
+    _cmd(store, tg, tmp_path, "/resume acme v9")
+    assert "no v9" in tg.sent[-1][1]
