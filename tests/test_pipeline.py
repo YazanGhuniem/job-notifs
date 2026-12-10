@@ -497,3 +497,59 @@ def test_lint_flags_long_skill_lines():
          "experience": [{"heading": "I", "subheading": "", "dates": "Aug 2024 – Dec 2024",
                          "bullets": ["Built a tool."]}]}
     assert "AI/ML skills line" in lint(r)[0]
+
+
+_JD = ("Acme is hiring a Machine Learning Intern. You'll build LLM pipelines in Python and "
+       "PyTorch, ship features end to end, and work with a small team. ") * 4
+
+
+class _LLMOn:
+    available, error = True, ""
+
+
+def _build(monkeypatch, store, tg, tmp_path):
+    seen = {}
+    def fake_tailor(llm, profile, *, description, **kw):
+        seen["desc"] = description
+        return {"company": "Acme", "job_title": "ML Intern", "notes": "ok"}
+    monkeypatch.setattr(pipeline.resume_mod, "tailor", fake_tailor)
+    monkeypatch.setattr(pipeline.resume_mod, "render", lambda d: (b"%PDF x", 1))
+    monkeypatch.setattr(pipeline, "get_description", lambda s, j: "")   # page unreadable
+    pipeline.build_resumes(tg, store, _LLMOn(), "# profile", None, {}, {}, tmp_path, None)
+    return seen
+
+
+def test_pasted_description_builds_a_resume(store, tmp_path, monkeypatch):
+    tg = FakeTG()
+    _cmd(store, tg, tmp_path, _JD)
+    uid, rec = next(iter(store.jobs.items()))
+    assert rec["status"] == "approved" and rec["desc"].startswith("Acme is hiring")
+    assert "Got a job description" in tg.sent[-1][1]
+    seen = _build(monkeypatch, store, tg, tmp_path)
+    assert seen["desc"].startswith("Acme is hiring")
+    assert store.jobs[uid]["company"] == "Acme" and store.jobs[uid]["status"] == "ready"
+    assert "Open posting" not in tg.docs[-1][2]          # no empty link for pasted jobs
+
+
+def test_unreadable_link_then_reply_with_description(store, tmp_path, monkeypatch):
+    tg = FakeTG()
+    _cmd(store, tg, tmp_path, "https://linkedin.com/jobs/view/123")
+    _build(monkeypatch, store, tg, tmp_path)               # page can't be read
+    ask = tg.sent[-1]
+    assert "Reply to this message" in ask[1]
+    pipeline.handle_message(tg, store, {"message_id": 2, "text": _JD,
+                                        "reply_to_message": {"message_id": ask[0]}}, {}, tmp_path)
+    rec = next(iter(store.jobs.values()))
+    assert rec["status"] == "approved" and rec["desc"] == _JD.strip() and not rec.get("note")
+    seen = _build(monkeypatch, store, tg, tmp_path)
+    assert seen["desc"] == _JD.strip() and rec["status"] == "ready"
+
+
+def test_link_plus_pasted_description_and_short_note(store, tmp_path):
+    tg = FakeTG()
+    _cmd(store, tg, tmp_path, "https://jobs.x.com/1 " + _JD)
+    rec = next(r for r in store.jobs.values() if r["url"] == "https://jobs.x.com/1")
+    assert rec["desc"] == _JD.strip() and not rec.get("note")
+    _cmd(store, tg, tmp_path, "https://jobs.x.com/2 lean on the ML work")
+    rec2 = next(r for r in store.jobs.values() if r["url"] == "https://jobs.x.com/2")
+    assert rec2["note"] == "lean on the ML work" and "desc" not in rec2
