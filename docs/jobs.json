@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-09 13:01 UTC",
+ "updated": "2026-12-10 03:54 UTC",
  "count": 608,
  "jobs": [
+  {
+   "id": "c3fb23c07aa19af6",
+   "pri": "",
+   "src": "simplify",
+   "title": "Research Intern - Quantum Error Correction",
+   "company": "Microsoft",
+   "location": "Redmond, WA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557132215",
+   "posted": "2026-12-10",
+   "found": "2026-12-10",
+   "phd": false
+  },
+  {
+   "id": "86cb5a584b39f9a0",
+   "pri": "California",
+   "src": "greenhouse",
+   "title": "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation",
+   "company": "Waymo",
+   "location": "Mountain View, California, United States",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8465430",
+   "posted": "2026-12-09",
+   "found": "2026-12-10",
+   "phd": false
+  },
   {
    "id": "032eda34f866710d",
    "pri": "California",
@@ -37,6 +61,30 @@
    "posted": "2026-12-09",
    "found": "2026-12-09",
    "phd": true
+  },
+  {
+   "id": "73971e4fcaf244e4",
+   "pri": "",
+   "src": "simplify",
+   "title": "Research Scientist Intern - Image Sensor Design and Characterization",
+   "company": "Meta",
+   "location": "Redmond, WA",
+   "url": "https://www.metacareers.com/jobs/2317716962106354",
+   "posted": "2026-12-09",
+   "found": "2026-12-10",
+   "phd": false
+  },
+  {
+   "id": "78773da628e8248c",
+   "pri": "",
+   "src": "simplify",
+   "title": "Research Scientist Intern - Display Optics & Photonics",
+   "company": "Meta",
+   "location": "Redmond, WA",
+   "url": "https://www.metacareers.com/jobs/1816476056131136",
+   "posted": "2026-12-09",
+   "found": "2026-12-10",
+   "phd": false
   },
   {
    "id": "7f30afe0b7e5900f",
@@ -324,18 +372,6 @@
    "url": "https://lifeattiktok.com/search/7715247750312544517",
    "posted": "2026-12-04",
    "found": "2026-12-09",
-   "phd": false
-  },
-  {
-   "id": "b3dd27de3883d420",
-   "pri": "",
-   "src": "simplify",
-   "title": "Software Engineer Intern - Robotaxi",
-   "company": "Tesla",
-   "location": "Austin, TX",
-   "url": "https://www.tesla.com/careers/search/job/291830",
-   "posted": "2026-12-04",
-   "found": "2026-12-04",
    "phd": false
   },
   {
@@ -4515,18 +4551,6 @@
    "phd": true
   },
   {
-   "id": "1d584280fd68eba1",
-   "pri": "California",
-   "src": "simplify",
-   "title": "PhD Research Intern - Cross-Disciplinary Vision Science",
-   "company": "NVIDIA",
-   "location": "Santa Clara, CA | Durham, NC | Westford, MA",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Cross-Disciplinary-Vision-Science---Summer-2027_JR2026499",
-   "posted": "2026-10-06",
-   "found": "2026-11-29",
-   "phd": true
-  },
-  {
    "id": "335e6d71419f8541",
    "pri": "NYC",
    "src": "simplify",
@@ -6567,18 +6591,6 @@
    "phd": false
   },
   {
-   "id": "216227eb90a20215",
-   "pri": "California",
-   "src": "ashby",
-   "title": "Engineering Intern (Summer 2027)",
-   "company": "Decagon",
-   "location": "San Francisco | United States",
-   "url": "https://jobs.ashbyhq.com/decagon/16529089-a048-4bc3-8456-3f197135e00b",
-   "posted": "2026-08-20",
-   "found": "2026-12-06",
-   "phd": false
-  },
-  {
    "id": "ca8c37b93c1a4313",
    "pri": "California",
    "src": "simplify",
@@ -6768,18 +6780,6 @@
    "url": "https://jobs.apple.com/en-us/details/200673612",
    "posted": "2026-07-28",
    "found": "2026-11-26",
-   "phd": false
-  },
-  {
-   "id": "63bae45d469a6a7f",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "Campus AI Research Engineer - Deep Learning (Intern)",
-   "company": "Jump Trading",
-   "location": "Chicago; New York",
-   "url": "https://www.jumptrading.com/hr/job?gh_jid=8052338",
-   "posted": "2026-07-08",
-   "found": "2026-11-29",
    "phd": false
   },
   {
