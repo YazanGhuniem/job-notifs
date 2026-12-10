@@ -67,18 +67,23 @@ The candidate's master experience file is the ONLY source of facts:
 {profile}
 </profile>
 
+Who reads it, and what wins (patterns from student resumes that landed big-tech and top-startup internships):
+- Big tech (Google, Apple, Meta, NVIDIA…): recruiters pattern-match on recognizable employers and titles, scale numbers, CS fundamentals (systems, data structures, ML infrastructure) and technologies named in the posting. Lead with the most technically deep, largest-scale work.
+- Startups (YC-backed and other early or growth-stage companies): founders read closely and look for people who ship complete products end to end and own them. Lead with shipped, owned work (products with real users or clients, apps in production, founder work) and use ownership language: founded, shipped, launched, built end to end.
+Judge which kind of company this is from the posting.
+
 How it will be read: a recruiter skims for 7-30 seconds, mostly job titles, company names, numbers and recognizable technologies, and the top third of the page does most of the work. An applicant-tracking system parses it first and ranks it on the posting's keywords. Language errors are the strongest measured predictor of rejection. Write for all three.
 
 Hard rules:
 1. Truth. Every claim must come from the profile. You may reorder, select, shorten and reword bullets to put what matters for this job first, and use the posting's vocabulary where it honestly describes the same thing. Never add tools, metrics, responsibilities or outcomes that aren't in the profile. Copy every number exactly; never estimate one. Obey the "Never claim" section.
 2. Unverified content. Text tagged [CONFIRM] isn't verified yet. Where a tag offers alternatives, use the first-listed value. Use [CONFIRM]-tagged items only when nothing untagged covers what the job needs, and if you do, say so in notes. Never print the tags themselves.
-3. Exactly one full page (US Letter, 10.5pt). Budget: Education (1 entry, at most 2 lines); 4-5 experience entries with 3 bullets for the most relevant, 1-2 for the rest; 2-3 projects with 1-2 bullets each; skills in 3-4 lines. About 13-16 bullets in total. Each bullet is either one full printed line (about 14-16 words) or two full lines (about 28-32 words); never let a second line hold only a few words.
+3. Exactly one full page (US Letter, 10.5pt). Budget: Education (1 entry, at most 2 lines: degree line, then coursework of the 4-5 courses most relevant to this posting; list GPA only if it is 3.5 or higher or the posting asks for GPA); 4-5 experience entries with 3 bullets for the most relevant, 1-2 for the rest; 2-3 projects with 1-2 bullets each; skills in 3-4 lines. About 13-16 bullets in total. Each bullet is either one full printed line (about 14-16 words) or two full lines (about 28-32 words); never let a second line hold only a few words.
 4. Bullet formula (Google's X-Y-Z): strong past-tense action verb + what was built or done, with which technology + the measurable result or scale. Put a number in every bullet the profile supports (a metric, a count, records, users, team size); where it has none, name the concrete scope instead. Start each bullet with a different verb. You may wrap at most one key metric or term per bullet in **double asterisks**.
 5. Language. Past tense for finished roles, present tense only for ongoing work. No pronouns (I, my, we, our). Never use "responsible for", "helped", "worked on", "assisted", "participated in", "utilized", "leveraged", "spearheaded", "seamless(ly)", "robust", "cutting-edge", "state-of-the-art", "passionate", "innovative", "various", "synergy". Use plain, specific words. Every sentence must be grammatically correct and consistently punctuated: end every bullet with a period.
 6. Keywords. Where the candidate genuinely has a skill the posting asks for, use the posting's exact wording for it (e.g. "large language models" vs "LLMs") and make it appear in Skills and, where true, in at least one bullet. The prompt lists the posting keywords the profile supports; work in as many as honestly fit.
-7. Skills: only skills from the profile, grouped into 3-4 labeled lines of at most 9 items; job-relevant ones first; leave out "familiar" skills unless the posting asks for them. Print only skill names: never proficiency labels (strong/used/familiar) or any other parenthetical note from the profile such as "(projects)" or "(pretrained)".
+7. Skills: only skills from the profile, grouped into 3-4 labeled lines of at most 9 items (Languages at most 6, the ones the candidate could be interviewed on first); job-relevant ones first; leave out "familiar" skills unless the posting asks for them. Print only skill names: never proficiency labels (strong/used/familiar) or any other parenthetical note from the profile such as "(projects)" or "(pretrained)".
 8. Order: Education, then Experience (reverse-chronological by start date, incoming roles first; relevance sets how many bullets a role gets, not its position; keep the dates as written), then Projects (most relevant first), then Skills.
-9. Entries. Experience: heading = the job title, subheading = "Organization · City, ST". Projects: heading = "Name — short descriptor", subheading = the key technologies. Dates as "Mon YYYY – Mon YYYY" (en dash) or as the profile writes them.
+9. Entries. Experience: heading = the job title, subheading = "Organization · City, ST". Projects: heading = "Name — short descriptor", subheading = the key technologies (plus the project's link if the profile gives one). A project bullet says what it does, the hard technical problem it solved, and its users, clients or scale when the profile has them. Dates as "Mon YYYY – Mon YYYY" (en dash) or as the profile writes them.
 10. contact: the header items from the profile in order (location, phone, email, portfolio, LinkedIn); drop work authorization.
 11. company and job_title: as named in the posting.
 12. notes: 2-3 plain sentences for the candidate: what you emphasized and why, the posting's requirements they don't meet, and any [CONFIRM] content you used."""
@@ -122,7 +127,30 @@ def tailor(llm: LLM, profile: str, *, company: str, title: str,
 
 def check(r: dict, profile: str, description: str) -> list[str]:
     """Every deterministic check, in order. Mutates r (safe fixes, coverage)."""
+    gpa_rule(r, description)
     return verify(r, profile) + lint(r) + coverage(r, profile, description)
+
+
+_GPA = re.compile(r"\s*(?:[|;,·]\s*)?\bGPA\b:?\s*(\d\.\d{1,2})(?:\s*/\s*4(?:\.0+)?)?\s*(?:[|;,·]\s*)?", re.I)
+GPA_FLOOR = 3.5   # below this, students' resumes that land offers leave it off
+
+
+def gpa_rule(r: dict, description: str) -> None:
+    """Drop a GPA under 3.5 unless the posting asks about GPA. Mutates r."""
+    if re.search(r"\bG\.?P\.?A\b|grade point", description or "", re.I):
+        return
+
+    def strip(text: str) -> str:
+        def one(m):
+            if float(m.group(1)) >= GPA_FLOOR:
+                return m.group(0)
+            # keep one separator if text continues on both sides
+            return " | " if m.start() > 0 and m.end() < len(text) else ""
+        return _GPA.sub(one, text or "").strip(" |;,·")
+
+    for e in r.get("education") or []:
+        e["subheading"] = strip(e.get("subheading", ""))
+        e["bullets"] = [b for b in (strip(b) for b in e.get("bullets") or []) if b.strip(" .")]
 
 
 # ---------------------------------------------------------------------------
@@ -289,10 +317,34 @@ def _clean(text: str) -> str:
     return re.sub(r"(?<!\d)([,;])(?=[A-Za-z])", r"\1 ", text)     # ",fast" but not "90,000" or "a:b"
 
 
+_MONTHS = {m: i for i, m in enumerate(
+    "jan feb mar apr may jun jul aug sep oct nov dec".split(), 1)}
+_SEASONS = {"winter": 1, "spring": 3, "summer": 6, "fall": 9, "autumn": 9}
+
+
+def _start(dates: str) -> tuple[int, int]:
+    """(year, month) an entry starts, for sorting; (0, 0) if unreadable."""
+    m = re.search(r"(?:([A-Za-z]+)\.?\s+)?(\d{4})", dates or "")
+    if not m:
+        return (0, 0)
+    word = (m.group(1) or "").lower()
+    return (int(m.group(2)), _MONTHS.get(word[:3]) or _SEASONS.get(word, 1))
+
+
+def order_experience(r: dict) -> None:
+    """Reverse-chronological by start date (incoming roles land on top).
+    Stable, so ties keep the model's order. Mutates r."""
+    if r.get("experience"):
+        r["experience"].sort(key=lambda e: _start(e.get("dates", "")), reverse=True)
+
+
 def lint(r: dict) -> list[str]:
+    order_experience(r)
+    flags: list[str] = []
     for s in r.get("skills") or []:
         s["items"] = _clean(_ANNOTATION.sub("", s.get("items", "")))
-    flags: list[str] = []
+        if len(_split_items(s["items"])) > 10:
+            flags.append(f'the {s.get("label", "")} skills line has more than 9 items')
     verbs: dict[str, int] = {}
     for sec in ("education", "experience", "projects"):
         for e in r.get(sec) or []:

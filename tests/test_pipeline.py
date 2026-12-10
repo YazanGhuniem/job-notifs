@@ -460,3 +460,40 @@ def test_resume_command_lists_and_resends_from_the_phone(store, tmp_path):
     assert "No resume" in tg.sent[-1][1]
     _cmd(store, tg, tmp_path, "/resume acme v9")
     assert "no v9" in tg.sent[-1][1]
+
+
+def test_gpa_under_floor_is_dropped_unless_the_posting_asks():
+    from src.resume import gpa_rule
+    def edu(line):
+        return {"education": [{"heading": "UC", "subheading": "B.S. CS", "dates": "", "bullets": [line]}]}
+    r = edu("GPA: 3.4 | Relevant Coursework: DSA, Databases.")
+    gpa_rule(r, "Python, SQL.")
+    assert r["education"][0]["bullets"] == ["Relevant Coursework: DSA, Databases."]
+    r = edu("GPA: 3.4")
+    gpa_rule(r, "Python.")
+    assert r["education"][0]["bullets"] == []
+    r = edu("GPA: 3.8/4.0 | Coursework: X")
+    gpa_rule(r, "Python.")
+    assert "3.8" in r["education"][0]["bullets"][0]
+    r = edu("GPA: 3.4 | Coursework: X")
+    gpa_rule(r, "Minimum GPA of 3.0 required.")
+    assert "3.4" in r["education"][0]["bullets"][0]
+
+
+def test_experience_is_sorted_newest_first_with_incoming_on_top():
+    from src.resume import order_experience
+    r = {"experience": [{"heading": h, "dates": d} for h, d in [
+        ("NLign", "Aug 2026 – Dec 2026"), ("Headstarter", "Jul 2024 – Aug 2024"),
+        ("Tenet3", "Aug 2024 – Dec 2024"), ("Fifth Third", "Spring 2027"),
+        ("Freelance", "Sep 2024 – Present")]]}
+    order_experience(r)
+    assert [e["heading"] for e in r["experience"]] == \
+        ["Fifth Third", "NLign", "Freelance", "Tenet3", "Headstarter"]
+
+
+def test_lint_flags_long_skill_lines():
+    from src.resume import lint
+    r = {"skills": [{"label": "AI/ML", "items": ", ".join(f"s{i}" for i in range(12))}],
+         "experience": [{"heading": "I", "subheading": "", "dates": "Aug 2024 – Dec 2024",
+                         "bullets": ["Built a tool."]}]}
+    assert "AI/ML skills line" in lint(r)[0]
