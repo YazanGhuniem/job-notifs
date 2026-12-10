@@ -45,7 +45,8 @@ HELP = (
     "• <b>Reply</b> to an alert with a note (\"lean on the ML work\"). That "
     "approves it and passes the note to the resume. Reply to a resume to "
     "rebuild it with changes.\n"
-    "• <b>Paste any job link</b> and I'll tailor a resume for it.\n"
+    "• <b>Paste any job link</b> and I'll tailor a resume for it. Page won't "
+    "open? <b>Paste the job description</b> itself (or reply with it).\n"
     "• Edited a resume yourself? <b>Send the PDF</b> as a reply to the job's "
     "alert or resume (or with the job link in the caption). I'll save it as a "
     "new version. Add \"applied\" to the caption to log the application too.\n"
@@ -242,6 +243,7 @@ def send_digest_queue(tg, store: PrivateStore, force: bool = False,
 # Incoming: button taps, replies, links, commands
 # ---------------------------------------------------------------------------
 URL_RE = re.compile(r"https?://\S+")
+PASTE_MIN = 300   # chars: longer messages are job descriptions, shorter ones notes
 
 
 def _approve(tg, store: PrivateStore, uid: str, info: dict | None,
@@ -438,6 +440,12 @@ def handle_message(tg, store: PrivateStore, msg: dict, ai_cfg: dict,
     if uid:
         rec = store.jobs.get(uid) or {}
         redo = reply_to == rec.get("resume_msg")
+        if len(text) >= PASTE_MIN:          # a pasted job description, not a note
+            out = _approve(tg, store, uid, store.lookup(uid), redo=redo)
+            if uid in store.jobs:
+                store.jobs[uid]["desc"] = text[:15000]
+            tg.send(f"📄 Got the job description. {out}", reply_to=msg.get("message_id"))
+            return
         out = _approve(tg, store, uid, store.lookup(uid), note=text, redo=redo)
         if redo:
             out = "🔁 Rebuilding the resume with your note (~30 min)."
@@ -449,9 +457,23 @@ def handle_message(tg, store: PrivateStore, msg: dict, ai_cfg: dict,
     if m:
         url = m.group(0).rstrip(").,>")
         uid, info = _link_job(url)
-        note = (text[:m.start()] + text[m.end():]).strip()
-        out = _approve(tg, store, uid, info, note=note)
+        rest = (text[:m.start()] + text[m.end():]).strip()
+        pasted = len(rest) >= PASTE_MIN            # link + the description itself
+        out = _approve(tg, store, uid, info, note="" if pasted else rest)
+        if pasted and uid in store.jobs:
+            store.jobs[uid]["desc"] = rest[:15000]
         tg.send(out, reply_to=msg.get("message_id"))
+        return
+
+    if len(text) >= PASTE_MIN:
+        # A job description pasted on its own (e.g. a page I can't open).
+        uid = "t" + hashlib.sha1(text[:2000].encode()).hexdigest()[:15]
+        info = {"company": "", "title": "", "url": "", "location": "", "ats": "text",
+                "board": "", "job_id": uid, "priority": "",
+                "at": _now().isoformat(timespec="seconds")}
+        out = _approve(tg, store, uid, info)
+        store.jobs[uid]["desc"] = text[:15000]
+        tg.send(f"📄 Got a job description. {out}", reply_to=msg.get("message_id"))
         return
 
     tg.send(HELP)
@@ -505,10 +527,12 @@ def build_resumes(tg, store: PrivateStore, llm, profile: str, session,
     for uid in pending[: int(rcfg.get("max_per_run", 4))]:
         rec = store.jobs[uid]
         src = by_uid[uid][0] if uid in by_uid else rec
-        desc = get_description(session, src)
+        desc = rec.get("desc") or get_description(session, src)
         if not desc and rec.get("ats") == "link":
-            tg.send(f"⚠️ I couldn't read that page: {_esc(rec.get('url'))}\n"
-                    "Paste the job description as a message instead.")
+            mid = tg.send(f"⚠️ I couldn't read that page: {_esc(rec.get('url'))}\n"
+                          "<b>Reply to this message</b> with the job description "
+                          "(copy it from the posting) and I'll build from that.")
+            store.link_message(mid, uid)
             store.set_status(uid, "new")
             continue
         data = resume_mod.tailor(
@@ -542,8 +566,8 @@ def build_resumes(tg, store: PrivateStore, llm, profile: str, session,
         if cov.get("of"):
             tag += f" · 🔑 {cov['matched']}/{cov['of']} keywords"
         caption = (f"📄 <b>{_esc(rec['company'])}</b>: {_esc(rec['title'])}{tag}\n"
-                   f'<a href="{_esc(rec.get("url"))}">Open posting →</a>\n\n'
-                   f"<i>{_esc((data.get('notes') or '')[:600])}</i>")
+                   + (f'<a href="{_esc(rec.get("url"))}">Open posting →</a>\n' if rec.get("url") else "")
+                   + f"\n<i>{_esc((data.get('notes') or '')[:600])}</i>")
         if pages > 1:
             caption += f"\n⚠️ Runs to {pages} pages. Trim before sending."
         store.set_status(uid, "ready")
