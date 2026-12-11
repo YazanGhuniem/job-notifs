@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-11 02:13 UTC",
- "count": 604,
+ "updated": "2026-12-11 02:44 UTC",
+ "count": 606,
  "jobs": [
+  {
+   "id": "50a7e17b69167536",
+   "pri": "California",
+   "src": "ashby",
+   "title": "Systems Engineering Intern",
+   "company": "Skydio",
+   "location": "San Mateo, California, United States | United States | Remote",
+   "url": "https://jobs.ashbyhq.com/skydio/33f1f123-8cec-4e6a-b125-e8831603a62a",
+   "board": "Skydio",
+   "jid": "33f1f123-8cec-4e6a-b125-e8831603a62a",
+   "posted": "2026-12-11",
+   "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "860ef4650fde5f88",
+   "pri": "California",
+   "src": "simplify",
+   "title": "Research Intern - AI Agent Evaluation and Generation",
+   "company": "NVIDIA",
+   "location": "Canada | Santa Clara, CA | United States",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--AI-Agent-Evaluation-and-Generation---Summer-2027_JR2030956",
+   "board": "",
+   "jid": "e3b6108e-a803-4526-b91c-f09007a223a7",
+   "posted": "2026-12-10",
+   "found": "2026-12-11",
+   "phd": false
+  },
   {
    "id": "c3fb23c07aa19af6",
    "pri": "",
@@ -10,6 +38,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557132215",
+   "board": "",
+   "jid": "eebe6729-f113-46e2-9fef-3bef819df55d",
    "posted": "2026-12-10",
    "found": "2026-12-10",
    "phd": false
@@ -22,6 +52,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA | Mountain View, CA | United States",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557132582",
+   "board": "",
+   "jid": "cdbfcf0e-f9fa-42c7-8b9a-80937f4b28ce",
    "posted": "2026-12-10",
    "found": "2026-12-11",
    "phd": false
@@ -34,6 +66,8 @@
    "company": "Waymo",
    "location": "Mountain View, California, United States",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8465430",
+   "board": "waymo",
+   "jid": "8465430",
    "posted": "2026-12-09",
    "found": "2026-12-10",
    "phd": false
@@ -46,6 +80,8 @@
    "company": "TikTok",
    "location": "San Jose, CA",
    "url": "https://lifeattiktok.com/search/7714184011961010437",
+   "board": "",
+   "jid": "f01e3af2-afc9-4015-a06e-876e5f8cf4bb",
    "posted": "2026-12-09",
    "found": "2026-12-09",
    "phd": true
@@ -58,6 +94,8 @@
    "company": "Meta",
    "location": "Redmond, WA",
    "url": "https://www.metacareers.com/jobs/2406739783423460",
+   "board": "",
+   "jid": "712a5c64-601f-478b-ad71-6f88d2efce3b",
    "posted": "2026-12-09",
    "found": "2026-12-09",
    "phd": true
@@ -70,6 +108,8 @@
    "company": "Meta",
    "location": "Burlingame, CA",
    "url": "https://www.metacareers.com/jobs/1700962954937243",
+   "board": "",
+   "jid": "b0e87a85-6902-4d73-a900-815642d8b331",
    "posted": "2026-12-09",
    "found": "2026-12-09",
    "phd": true
@@ -82,6 +122,8 @@
    "company": "Meta",
    "location": "Redmond, WA",
    "url": "https://www.metacareers.com/jobs/2317716962106354",
+   "board": "",
+   "jid": "c855c088-a2d1-473c-9f10-18d9a6f70537",
    "posted": "2026-12-09",
    "found": "2026-12-10",
    "phd": false
@@ -94,6 +136,8 @@
    "company": "Meta",
    "location": "Redmond, WA",
    "url": "https://www.metacareers.com/jobs/1816476056131136",
+   "board": "",
+   "jid": "332118b6-4ccc-4c36-b28b-8465c86b49d2",
    "posted": "2026-12-09",
    "found": "2026-12-10",
    "phd": false
@@ -106,6 +150,8 @@
    "company": "Waymo",
    "location": "Mountain View, California",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8464008",
+   "board": "waymo",
+   "jid": "8464008",
    "posted": "2026-12-08",
    "found": "2026-12-09",
    "phd": false
@@ -118,6 +164,8 @@
    "company": "TransCore",
    "location": "Hybrid (Greater Atlanta Metro Area)",
    "url": "https://news.ycombinator.com/item?id=50813488",
+   "board": "",
+   "jid": "hn-transcore-multiple-roles-sre-senior-engineer-principal-engineer-intern",
    "posted": "2026-12-08",
    "found": "2026-12-09",
    "phd": false
@@ -130,6 +178,8 @@
    "company": "Tesla",
    "location": "Palo Alto, CA",
    "url": "https://www.tesla.com/careers/search/job/291573",
+   "board": "",
+   "jid": "386395a4-a0f7-4fd0-9a4f-8b4d10279c8e",
    "posted": "2026-12-08",
    "found": "2026-12-09",
    "phd": false
@@ -142,6 +192,8 @@
    "company": "Tesla",
    "location": "Palo Alto, CA | Fremont, CA | California",
    "url": "https://www.tesla.com/careers/search/job/291577",
+   "board": "",
+   "jid": "280e9ae1-d77e-4c80-b2db-6c5e063e2e48",
    "posted": "2026-12-08",
    "found": "2026-12-09",
    "phd": false
@@ -154,6 +206,8 @@
    "company": "Tesla",
    "location": "Palo Alto, CA",
    "url": "https://www.tesla.com/careers/search/job/292511",
+   "board": "",
+   "jid": "010e6455-86be-4519-b8c5-1333cb629853",
    "posted": "2026-12-08",
    "found": "2026-12-09",
    "phd": false
@@ -166,6 +220,8 @@
    "company": "Tesla",
    "location": "Fremont, CA",
    "url": "https://www.tesla.com/careers/search/job/291785",
+   "board": "",
+   "jid": "258f56ca-fb40-4057-9656-9cde682c1f96",
    "posted": "2026-12-08",
    "found": "2026-12-09",
    "phd": false
@@ -178,6 +234,8 @@
    "company": "Skydio",
    "location": "San Mateo, California, United States | United States | Remote",
    "url": "https://jobs.ashbyhq.com/skydio/36d75e36-eeb2-4399-8887-37c4a5ff5800",
+   "board": "Skydio",
+   "jid": "36d75e36-eeb2-4399-8887-37c4a5ff5800",
    "posted": "2026-12-08",
    "found": "2026-12-06",
    "phd": false
@@ -190,6 +248,8 @@
    "company": "NVIDIA",
    "location": "Durham, NC",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-NC-Durham/Research-Intern--MONAI-Physio---Summer-2027_JR2030436",
+   "board": "",
+   "jid": "baff9cfe-e20f-4d09-a6fd-3ae6f3e514e3",
    "posted": "2026-12-08",
    "found": "2026-12-09",
    "phd": false
@@ -202,6 +262,8 @@
    "company": "MongoDB",
    "location": "New York City",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8462940",
+   "board": "mongodb",
+   "jid": "8462940",
    "posted": "2026-12-08",
    "found": "2026-12-08",
    "phd": false
@@ -214,6 +276,8 @@
    "company": "Mercury",
    "location": "New York, NY or San Francisco, CA",
    "url": "https://job-boards.greenhouse.io/mercury/jobs/6284031004",
+   "board": "mercury",
+   "jid": "6284031004",
    "posted": "2026-12-08",
    "found": "2026-12-09",
    "phd": false
@@ -226,6 +290,8 @@
    "company": "Amazon",
    "location": "San Francisco, California, USA",
    "url": "https://www.amazon.jobs/en/jobs/10622153/software-engineering-intern",
+   "board": "",
+   "jid": "10622153",
    "posted": "2026-12-08",
    "found": "2026-12-09",
    "phd": false
@@ -238,6 +304,8 @@
    "company": "Amazon",
    "location": "San Francisco, California, USA",
    "url": "https://www.amazon.jobs/en/jobs/10622155/software-engineering-intern",
+   "board": "",
+   "jid": "10622155",
    "posted": "2026-12-08",
    "found": "2026-12-09",
    "phd": false
@@ -250,6 +318,8 @@
    "company": "Amazon",
    "location": "San Francisco, California, USA",
    "url": "https://www.amazon.jobs/en/jobs/10622152/software-engineering-intern",
+   "board": "",
+   "jid": "10622152",
    "posted": "2026-12-08",
    "found": "2026-12-09",
    "phd": false
@@ -262,6 +332,8 @@
    "company": "Amazon",
    "location": "San Francisco, California, USA",
    "url": "https://www.amazon.jobs/en/jobs/10622151/software-engineering-intern",
+   "board": "",
+   "jid": "10622151",
    "posted": "2026-12-08",
    "found": "2026-12-09",
    "phd": false
@@ -274,6 +346,8 @@
    "company": "Amazon",
    "location": "San Francisco, California, USA",
    "url": "https://www.amazon.jobs/en/jobs/10622150/software-engineering-intern",
+   "board": "",
+   "jid": "10622150",
    "posted": "2026-12-08",
    "found": "2026-12-09",
    "phd": false
@@ -286,6 +360,8 @@
    "company": "Amazon",
    "location": "San Francisco, California, USA",
    "url": "https://www.amazon.jobs/en/jobs/10622149/software-engineering-intern",
+   "board": "",
+   "jid": "10622149",
    "posted": "2026-12-08",
    "found": "2026-12-09",
    "phd": false
@@ -298,6 +374,8 @@
    "company": "Amazon",
    "location": "San Francisco, California, USA",
    "url": "https://www.amazon.jobs/en/jobs/10622148/software-engineering-intern",
+   "board": "",
+   "jid": "10622148",
    "posted": "2026-12-08",
    "found": "2026-12-09",
    "phd": false
@@ -310,6 +388,8 @@
    "company": "Amazon",
    "location": "Seattle, Washington, USA",
    "url": "https://www.amazon.jobs/en/jobs/10623992/applied-scientist-intern-prime-air-flight-sciences-vehicle-design-modeling-test-vehicle-design-test-prime-air-dev",
+   "board": "",
+   "jid": "10623992",
    "posted": "2026-12-08",
    "found": "2026-12-09",
    "phd": false
@@ -322,6 +402,8 @@
    "company": "Waymo",
    "location": "Mountain View, California",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8458009",
+   "board": "waymo",
+   "jid": "8458009",
    "posted": "2026-12-07",
    "found": "2026-12-08",
    "phd": true
@@ -334,6 +416,8 @@
    "company": "Pinterest",
    "location": "San Francisco, CA, US; Seattle, WA, US",
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043",
+   "board": "pinterest",
+   "jid": "8443043",
    "posted": "2026-12-07",
    "found": "2026-12-08",
    "phd": false
@@ -346,6 +430,8 @@
    "company": "Microsoft",
    "location": "SF | Redmond, WA | NYC",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+   "board": "",
+   "jid": "68caa801-ba48-4584-94dd-655e4aa29e97",
    "posted": "2026-12-07",
    "found": "2026-12-07",
    "phd": false
@@ -358,6 +444,8 @@
    "company": "Meta",
    "location": "Seattle, WA",
    "url": "https://www.metacareers.com/jobs/1788979895518004",
+   "board": "",
+   "jid": "6d6f1cdd-9da2-444d-b96e-c7d216ed182a",
    "posted": "2026-12-07",
    "found": "2026-12-08",
    "phd": false
@@ -370,6 +458,8 @@
    "company": "TikTok",
    "location": "San Jose, CA",
    "url": "https://lifeattiktok.com/search/7715237361527572741",
+   "board": "",
+   "jid": "3fe29fe8-4ebb-494c-b505-23364603acf6",
    "posted": "2026-12-04",
    "found": "2026-12-05",
    "phd": false
@@ -382,8 +472,24 @@
    "company": "TikTok",
    "location": "SF",
    "url": "https://lifeattiktok.com/search/7715247750312544517",
+   "board": "",
+   "jid": "848ed207-eb0f-4844-9f78-2f4090ddc535",
    "posted": "2026-12-04",
    "found": "2026-12-09",
+   "phd": false
+  },
+  {
+   "id": "b3dd27de3883d420",
+   "pri": "",
+   "src": "simplify",
+   "title": "Software Engineer Intern - Robotaxi",
+   "company": "Tesla",
+   "location": "Austin, TX",
+   "url": "https://www.tesla.com/careers/search/job/291830",
+   "board": "",
+   "jid": "11dd9b32-ae9e-460c-958f-69deff33ee49",
+   "posted": "2026-12-04",
+   "found": "2026-12-04",
    "phd": false
   },
   {
@@ -394,6 +500,8 @@
    "company": "Snap",
    "location": "Bellevue, WA",
    "url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689",
+   "board": "",
+   "jid": "13deec22-62db-4b11-acc6-91cc61cf63fc",
    "posted": "2026-12-04",
    "found": "2026-12-05",
    "phd": false
@@ -406,6 +514,8 @@
    "company": "NVIDIA",
    "location": "Canada | Santa Clara, CA | United States",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524",
+   "board": "",
+   "jid": "47254cbe-8e4e-4823-9498-2c31032a6739",
    "posted": "2026-12-04",
    "found": "2026-12-05",
    "phd": false
@@ -418,6 +528,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA | Hillsboro, OR",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557115280",
+   "board": "",
+   "jid": "ef8a61f9-888f-4e90-8516-8ee777851b21",
    "posted": "2026-12-04",
    "found": "2026-12-05",
    "phd": false
@@ -430,6 +542,8 @@
    "company": "Amazon",
    "location": "San Francisco, California, USA",
    "url": "https://www.amazon.jobs/en/jobs/10621267/software-engineering-intern",
+   "board": "",
+   "jid": "10621267",
    "posted": "2026-12-04",
    "found": "2026-12-05",
    "phd": false
@@ -442,6 +556,8 @@
    "company": "Amazon",
    "location": "San Francisco, California, USA",
    "url": "https://www.amazon.jobs/en/jobs/10621266/software-engineering-intern",
+   "board": "",
+   "jid": "10621266",
    "posted": "2026-12-04",
    "found": "2026-12-05",
    "phd": false
@@ -454,6 +570,8 @@
    "company": "Amazon",
    "location": "San Francisco, California, USA",
    "url": "https://www.amazon.jobs/en/jobs/10621265/software-engineering-intern",
+   "board": "",
+   "jid": "10621265",
    "posted": "2026-12-04",
    "found": "2026-12-05",
    "phd": false
@@ -466,6 +584,8 @@
    "company": "Amazon",
    "location": "San Francisco, California, USA",
    "url": "https://www.amazon.jobs/en/jobs/10621264/software-engineering-intern",
+   "board": "",
+   "jid": "10621264",
    "posted": "2026-12-04",
    "found": "2026-12-05",
    "phd": false
@@ -478,6 +598,8 @@
    "company": "Amazon",
    "location": "San Francisco, California, USA",
    "url": "https://www.amazon.jobs/en/jobs/10621263/software-engineering-intern",
+   "board": "",
+   "jid": "10621263",
    "posted": "2026-12-04",
    "found": "2026-12-05",
    "phd": false
@@ -490,6 +612,8 @@
    "company": "Amazon",
    "location": "San Francisco, California, USA",
    "url": "https://www.amazon.jobs/en/jobs/10621262/software-engineering-intern",
+   "board": "",
+   "jid": "10621262",
    "posted": "2026-12-04",
    "found": "2026-12-05",
    "phd": false
@@ -502,6 +626,8 @@
    "company": "Amazon",
    "location": "San Francisco, California, USA",
    "url": "https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern",
+   "board": "",
+   "jid": "10619681",
    "posted": "2026-12-04",
    "found": "2026-12-04",
    "phd": false
@@ -514,6 +640,8 @@
    "company": "NVIDIA",
    "location": "Canada | Santa Clara, CA | United States",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--User-Simulation-and-Advanced-Synthetic-Data-Generation---Summer-2027_JR2030933",
+   "board": "",
+   "jid": "bdaa16bf-f557-4450-b9c4-bf5a5f14b634",
    "posted": "2026-12-03",
    "found": "2026-12-04",
    "phd": true
@@ -526,6 +654,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114605",
+   "board": "",
+   "jid": "72a4a02d-2420-406e-a13b-ca4f937fa528",
    "posted": "2026-12-03",
    "found": "2026-12-04",
    "phd": false
@@ -538,6 +668,8 @@
    "company": "Meta",
    "location": "Redmond, WA",
    "url": "https://www.metacareers.com/jobs/2145755106044175",
+   "board": "",
+   "jid": "f2c9a375-f900-495f-8a2e-dce3d651f746",
    "posted": "2026-12-03",
    "found": "2026-12-04",
    "phd": false
@@ -550,6 +682,8 @@
    "company": "Meta",
    "location": "Redmond, WA",
    "url": "https://www.metacareers.com/jobs/2080894872740181",
+   "board": "",
+   "jid": "9d127811-bd27-4937-abfb-0232529b511a",
    "posted": "2026-12-03",
    "found": "2026-12-04",
    "phd": false
@@ -562,6 +696,8 @@
    "company": "Amazon",
    "location": "Austin, Texas, USA",
    "url": "https://www.amazon.jobs/en/jobs/10620592/robotics-system-admin-engineer-intern-2027",
+   "board": "",
+   "jid": "10620592",
    "posted": "2026-12-03",
    "found": "2026-12-04",
    "phd": false
@@ -574,6 +710,8 @@
    "company": "Tesla",
    "location": "Palo Alto, CA",
    "url": "https://www.tesla.com/careers/search/job/291556",
+   "board": "",
+   "jid": "cef5d03d-6ca0-4d34-8fe9-e017f393a0c0",
    "posted": "2026-12-02",
    "found": "2026-12-04",
    "phd": false
@@ -586,6 +724,8 @@
    "company": "Tesla",
    "location": "Palo Alto, CA",
    "url": "https://www.tesla.com/careers/search/job/291638",
+   "board": "",
+   "jid": "587fdaaa-ae51-41b4-838d-74d3631f8601",
    "posted": "2026-12-02",
    "found": "2026-12-04",
    "phd": false
@@ -598,6 +738,8 @@
    "company": "Tesla",
    "location": "Palo Alto, CA | Fremont, CA | California",
    "url": "https://www.tesla.com/careers/search/job/291555",
+   "board": "",
+   "jid": "48955f63-88cd-42c8-919b-0dbd3f1cd65e",
    "posted": "2026-12-02",
    "found": "2026-12-04",
    "phd": false
@@ -610,6 +752,8 @@
    "company": "Tesla",
    "location": "Palo Alto, CA",
    "url": "https://www.tesla.com/careers/search/job/291767",
+   "board": "",
+   "jid": "a3a86912-5f4e-4ac4-b6e0-69b086f9f010",
    "posted": "2026-12-02",
    "found": "2026-12-04",
    "phd": false
@@ -622,6 +766,8 @@
    "company": "Stellar Science",
    "location": "Hybrid (USA) Albuquerque NM, Washington DC (Tysons VA), Dayton OH",
    "url": "https://news.ycombinator.com/item?id=50736914",
+   "board": "",
+   "jid": "hn-stellar-science-software-engineering-intern",
    "posted": "2026-12-02",
    "found": "2026-12-06",
    "phd": false
@@ -634,6 +780,8 @@
    "company": "Robo OI",
    "location": "San Francisco, CA | ONSITE",
    "url": "https://news.ycombinator.com/item?id=50723980",
+   "board": "",
+   "jid": "hn-robo-oi-software-engineering-intern",
    "posted": "2026-12-02",
    "found": "2026-12-06",
    "phd": false
@@ -646,6 +794,8 @@
    "company": "Prior Labs",
    "location": "Berlin / Freiburg / NYC | ONSITE",
    "url": "https://news.ycombinator.com/item?id=50729361",
+   "board": "",
+   "jid": "hn-prior-labs-software-engineering-intern",
    "posted": "2026-12-02",
    "found": "2026-12-06",
    "phd": false
@@ -658,6 +808,8 @@
    "company": "NVIDIA",
    "location": "Canada | Remote in Canada",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447",
+   "board": "",
+   "jid": "adb4c290-c45c-4678-bc05-e62a33519a5d",
    "posted": "2026-12-02",
    "found": "2026-12-04",
    "phd": false
@@ -670,6 +822,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557113294",
+   "board": "",
+   "jid": "8e06a607-9399-48e5-8bf0-e469a69d5d8a",
    "posted": "2026-12-02",
    "found": "2026-12-04",
    "phd": false
@@ -682,6 +836,8 @@
    "company": "Atlassian",
    "location": "SF",
    "url": "https://careers-americas.icims.com/jobs/27403/financial-data-analyst-intern%2c-2027-summer-u.s./job",
+   "board": "",
+   "jid": "849caeb0-a9cf-4b33-8478-619fa608ce2f",
    "posted": "2026-12-02",
    "found": "2026-12-04",
    "phd": false
@@ -694,6 +850,8 @@
    "company": "Verkada",
    "location": "San Mateo, CA United States",
    "url": "https://job-boards.greenhouse.io/verkada/jobs/5298961007",
+   "board": "verkada",
+   "jid": "5298961007",
    "posted": "2026-12-01",
    "found": "2026-12-06",
    "phd": false
@@ -706,6 +864,8 @@
    "company": "Uncountable",
    "location": "NY, SF, London (UK) & Toronto (CA) (In-Person)",
    "url": "https://news.ycombinator.com/item?id=50720042",
+   "board": "",
+   "jid": "hn-uncountable-full-stack-engineering-intern",
    "posted": "2026-12-01",
    "found": "2026-12-06",
    "phd": false
@@ -718,6 +878,8 @@
    "company": "TikTok",
    "location": "San Jose, CA",
    "url": "https://lifeattiktok.com/search/7712474541516687621",
+   "board": "",
+   "jid": "262b80d8-2327-414d-acca-19c0a99325c7",
    "posted": "2026-12-01",
    "found": "2026-12-01",
    "phd": false
@@ -730,6 +892,8 @@
    "company": "TikTok",
    "location": "San Jose, CA",
    "url": "https://lifeattiktok.com/search/7712474642816764213",
+   "board": "",
+   "jid": "acc20cfa-5e62-4300-80ca-c587dcd3a2df",
    "posted": "2026-12-01",
    "found": "2026-12-01",
    "phd": false
@@ -742,6 +906,8 @@
    "company": "Tesla",
    "location": "Palo Alto, CA | Houston, TX | Fremont, CA | Austin, TX | Reno, NV | Buffalo, NY",
    "url": "https://www.tesla.com/careers/search/job/291706",
+   "board": "",
+   "jid": "a60a32a7-f699-448c-8f74-32ff0a3af96c",
    "posted": "2026-12-01",
    "found": "2026-12-04",
    "phd": false
@@ -754,6 +920,8 @@
    "company": "SwingVision",
    "location": "Berkeley, CA",
    "url": "https://news.ycombinator.com/item?id=50719309",
+   "board": "",
+   "jid": "hn-swingvision-software-engineering-intern",
    "posted": "2026-12-01",
    "found": "2026-12-06",
    "phd": false
@@ -766,6 +934,8 @@
    "company": "Snorkel AI",
    "location": "San Francisco, CA (Hybrid)",
    "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275583004",
+   "board": "snorkelai",
+   "jid": "6275583004",
    "posted": "2026-12-01",
    "found": "2026-12-06",
    "phd": false
@@ -778,6 +948,8 @@
    "company": "Snorkel AI",
    "location": "San Francisco, CA (Hybrid)",
    "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6277005004",
+   "board": "snorkelai",
+   "jid": "6277005004",
    "posted": "2026-12-01",
    "found": "2026-12-06",
    "phd": false
@@ -790,6 +962,8 @@
    "company": "Skydio",
    "location": "San Mateo, California, United States | United States",
    "url": "https://jobs.ashbyhq.com/skydio/ec82eb16-a5b4-46e7-827a-326b33d7d2cb",
+   "board": "Skydio",
+   "jid": "ec82eb16-a5b4-46e7-827a-326b33d7d2cb",
    "posted": "2026-12-01",
    "found": "2026-12-06",
    "phd": false
@@ -802,6 +976,8 @@
    "company": "Robinhood",
    "location": "Menlo Park, CA",
    "url": "https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312",
+   "board": "robinhood",
+   "jid": "8383312",
    "posted": "2026-12-01",
    "found": "2026-12-06",
    "phd": false
@@ -814,6 +990,8 @@
    "company": "Robinhood",
    "location": "Menlo Park, CA",
    "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735",
+   "board": "robinhood",
+   "jid": "8417735",
    "posted": "2026-12-01",
    "found": "2026-12-01",
    "phd": false
@@ -826,6 +1004,8 @@
    "company": "Prowork",
    "location": "NYC/SF ONSITE",
    "url": "https://news.ycombinator.com/item?id=50716855",
+   "board": "",
+   "jid": "hn-prowork-software-engineering-intern",
    "posted": "2026-12-01",
    "found": "2026-12-06",
    "phd": false
@@ -838,6 +1018,8 @@
    "company": "NVIDIA",
    "location": "Toronto, ON, Canada | Canada | Remote in Canada",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1",
+   "board": "",
+   "jid": "c3c4633b-4ed0-4909-b215-f1f701843bcf",
    "posted": "2026-12-01",
    "found": "2026-12-04",
    "phd": false
@@ -850,6 +1032,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557078228",
+   "board": "",
+   "jid": "661026a5-6eaa-4940-b86f-d31b43f67146",
    "posted": "2026-12-01",
    "found": "2026-12-01",
    "phd": false
@@ -862,6 +1046,8 @@
    "company": "Microsoft",
    "location": "Cambridge, MA | Redmond, WA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557109739",
+   "board": "",
+   "jid": "8d448037-87b0-4c21-af3f-a774ae5fe5ce",
    "posted": "2026-12-01",
    "found": "2026-12-04",
    "phd": false
@@ -874,6 +1060,8 @@
    "company": "Meta",
    "location": "Menlo Park, CA | NYC",
    "url": "https://www.metacareers.com/jobs/4748097332169551",
+   "board": "",
+   "jid": "764cf40b-f340-4e08-b750-522b43d29670",
    "posted": "2026-12-01",
    "found": "2026-12-01",
    "phd": false
@@ -886,6 +1074,8 @@
    "company": "Meta",
    "location": "Redmond, WA",
    "url": "https://www.metacareers.com/jobs/1416472113892601",
+   "board": "",
+   "jid": "928e3f08-11e3-47d7-ac91-784179cba266",
    "posted": "2026-12-01",
    "found": "2026-12-04",
    "phd": false
@@ -898,6 +1088,8 @@
    "company": "Affitor",
    "location": "San Francisco Bay Area | ONSITE (hybrid: remote most of the week, in person weekly) | https://affitor.com/careers/engineer-intern?utm_source=hn",
    "url": "https://news.ycombinator.com/item?id=50716810",
+   "board": "",
+   "jid": "hn-affitor-software-engineer-intern",
    "posted": "2026-12-01",
    "found": "2026-12-06",
    "phd": false
@@ -910,6 +1102,8 @@
    "company": "Zoox",
    "location": "Foster City, CA | Boston, MA | United States",
    "url": "https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d",
+   "board": "zoox",
+   "jid": "1e4756a9-74a7-4406-b5d5-6c708db9d92d",
    "posted": "2026-11-30",
    "found": "2026-12-06",
    "phd": true
@@ -922,6 +1116,8 @@
    "company": "Waymo",
    "location": "Mountain View, California, United States",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8414710",
+   "board": "waymo",
+   "jid": "8414710",
    "posted": "2026-11-30",
    "found": "2026-12-01",
    "phd": true
@@ -934,6 +1130,8 @@
    "company": "Waymo",
    "location": "Mountain View, CA, USA",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8418200",
+   "board": "waymo",
+   "jid": "8418200",
    "posted": "2026-11-30",
    "found": "2026-12-01",
    "phd": true
@@ -946,6 +1144,8 @@
    "company": "Snorkel AI",
    "location": "San Francisco, CA (Hybrid)",
    "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275141004",
+   "board": "snorkelai",
+   "jid": "6275141004",
    "posted": "2026-11-30",
    "found": "2026-12-06",
    "phd": false
@@ -958,6 +1158,8 @@
    "company": "Snorkel AI",
    "location": "San Francisco, CA (Hybrid)",
    "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275128004",
+   "board": "snorkelai",
+   "jid": "6275128004",
    "posted": "2026-11-30",
    "found": "2026-12-06",
    "phd": false
@@ -970,6 +1172,8 @@
    "company": "Netflix",
    "location": "Los Gatos,California,United States of America | Los Angeles,California,United States of America | New York,New York,United States of America",
    "url": "https://explore.jobs.netflix.net/careers/job/790319819644",
+   "board": "",
+   "jid": "JR43907",
    "posted": "2026-11-30",
    "found": "2026-12-04",
    "phd": true
@@ -982,6 +1186,8 @@
    "company": "Netflix",
    "location": "Los Gatos,California,United States of America | Los Angeles,California,United States of America | New York,New York,United States of America",
    "url": "https://explore.jobs.netflix.net/careers/job/790319819645",
+   "board": "",
+   "jid": "JR43905",
    "posted": "2026-11-30",
    "found": "2026-12-04",
    "phd": true
@@ -994,6 +1200,8 @@
    "company": "NVIDIA",
    "location": "Santa Clara, CA",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120",
+   "board": "",
+   "jid": "9042cfb3-f0e9-47a9-8d98-cdf1a189a03f",
    "posted": "2026-11-30",
    "found": "2026-12-01",
    "phd": false
@@ -1006,6 +1214,8 @@
    "company": "Meta",
    "location": "NYC",
    "url": "https://www.metacareers.com/jobs/2725531314532977",
+   "board": "",
+   "jid": "cf49f96a-ec34-4c82-85ad-6214ed997331",
    "posted": "2026-11-30",
    "found": "2026-12-01",
    "phd": false
@@ -1018,6 +1228,8 @@
    "company": "Anduril",
    "location": "Costa Mesa, California, United States",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5275848007?gh_jid=5275848007",
+   "board": "andurilindustries",
+   "jid": "5275848007",
    "posted": "2026-11-30",
    "found": "2026-12-01",
    "phd": false
@@ -1030,6 +1242,8 @@
    "company": "Meta",
    "location": "Menlo Park, CA",
    "url": "https://www.metacareers.com/jobs/1446699654285629",
+   "board": "",
+   "jid": "b71d0248-c58c-4ea6-ac3f-a086a68eec41",
    "posted": "2026-11-29",
    "found": "2026-11-30",
    "phd": true
@@ -1042,6 +1256,8 @@
    "company": "TikTok",
    "location": "Seattle, WA",
    "url": "https://lifeattiktok.com/search/7712192759532357893",
+   "board": "",
+   "jid": "fbf4266e-b848-473e-8302-c9828621276d",
    "posted": "2026-11-26",
    "found": "2026-11-26",
    "phd": true
@@ -1054,6 +1270,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557097217",
+   "board": "",
+   "jid": "18d68763-3c47-4ab5-b01f-6be06b7897f9",
    "posted": "2026-11-26",
    "found": "2026-11-26",
    "phd": false
@@ -1066,6 +1284,8 @@
    "company": "Tesla",
    "location": "Palo Alto, CA",
    "url": "https://www.tesla.com/careers/search/job/291227",
+   "board": "",
+   "jid": "e3e053b8-8e7b-4690-9875-c136637ed047",
    "posted": "2026-11-25",
    "found": "2026-11-25",
    "phd": false
@@ -1078,6 +1298,8 @@
    "company": "NVIDIA",
    "location": "Canada | Santa Clara, CA | United States",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Finance-AI-Engineering-Intern---Summer-2027_JR2029131",
+   "board": "",
+   "jid": "7bf38ba6-b6d7-419e-9045-6bc3cf1391d4",
    "posted": "2026-11-25",
    "found": "2026-12-06",
    "phd": false
@@ -1090,6 +1312,8 @@
    "company": "NVIDIA",
    "location": "Canada | Santa Clara, CA | United States",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineering-Intern---Summer-2027_JR2030517",
+   "board": "",
+   "jid": "0088827d-b7eb-43e6-859e-8a9dc7b56bc7",
    "posted": "2026-11-25",
    "found": "2026-11-29",
    "phd": false
@@ -1102,6 +1326,8 @@
    "company": "Microsoft",
    "location": "Mountain View, CA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557079448",
+   "board": "",
+   "jid": "e5e856c3-4982-40e5-92e4-b5dae10efbab",
    "posted": "2026-11-25",
    "found": "2026-11-25",
    "phd": false
@@ -1114,6 +1340,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557079428",
+   "board": "",
+   "jid": "8b4b2bce-20ad-45a0-bf4e-a27a396c5f72",
    "posted": "2026-11-25",
    "found": "2026-11-25",
    "phd": false
@@ -1126,6 +1354,8 @@
    "company": "Microsoft",
    "location": "Mountain View, CA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557079445",
+   "board": "",
+   "jid": "a25c6fcf-1b2b-4b7f-be99-31a8e0e14608",
    "posted": "2026-11-25",
    "found": "2026-11-25",
    "phd": false
@@ -1138,6 +1368,8 @@
    "company": "Coinbase",
    "location": "Hybrid - New York, NY",
    "url": "https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869",
+   "board": "coinbase",
+   "jid": "8415869",
    "posted": "2026-11-25",
    "found": "2026-11-25",
    "phd": false
@@ -1150,6 +1382,8 @@
    "company": "Meta",
    "location": "Redmond, WA",
    "url": "https://www.metacareers.com/jobs/1482835147112669",
+   "board": "",
+   "jid": "347de250-7760-4abd-a7c2-f89f2b261f3c",
    "posted": "2026-11-24",
    "found": "2026-11-25",
    "phd": false
@@ -1162,6 +1396,8 @@
    "company": "Meta",
    "location": "Sunnyvale, CA",
    "url": "https://www.metacareers.com/jobs/1165674205921515",
+   "board": "",
+   "jid": "da151fb0-478a-4dc8-a909-d1d905f8c391",
    "posted": "2026-11-24",
    "found": "2026-11-25",
    "phd": false
@@ -1174,6 +1410,8 @@
    "company": "Meta",
    "location": "Redmond, WA",
    "url": "https://www.metacareers.com/jobs/2357948038329505",
+   "board": "",
+   "jid": "29b21ac0-b37f-4d26-b196-d238a0c90ce2",
    "posted": "2026-11-23",
    "found": "2026-11-24",
    "phd": false
@@ -1186,6 +1424,8 @@
    "company": "Benchling",
    "location": "San Francisco, CA | United States | Remote",
    "url": "https://jobs.ashbyhq.com/benchling/96370d1b-d35e-446b-8e26-dce088860099",
+   "board": "Benchling",
+   "jid": "96370d1b-d35e-446b-8e26-dce088860099",
    "posted": "2026-11-23",
    "found": "2026-12-06",
    "phd": false
@@ -1198,6 +1438,8 @@
    "company": "Microsoft",
    "location": "Hillsboro, OR",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557077583",
+   "board": "",
+   "jid": "16db2d2f-ebe2-4ccb-8526-7d28df513068",
    "posted": "2026-11-21",
    "found": "2026-11-21",
    "phd": false
@@ -1210,6 +1452,8 @@
    "company": "Tesla",
    "location": "Palo Alto, CA",
    "url": "https://www.tesla.com/careers/search/job/290756",
+   "board": "",
+   "jid": "9c50d6d5-ef29-435d-8941-7d083495ada7",
    "posted": "2026-11-20",
    "found": "2026-11-21",
    "phd": false
@@ -1222,6 +1466,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557076525",
+   "board": "",
+   "jid": "64a27bb1-56d9-4534-a69b-3c743cf72633",
    "posted": "2026-11-20",
    "found": "2026-11-21",
    "phd": false
@@ -1234,6 +1480,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA | Mountain View, CA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557076215",
+   "board": "",
+   "jid": "345f4ca0-e9df-4ce7-8726-b732420f841d",
    "posted": "2026-11-20",
    "found": "2026-11-21",
    "phd": false
@@ -1246,6 +1494,8 @@
    "company": "LinkedIn",
    "location": "Mountain View, CA",
    "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000162623639",
+   "board": "",
+   "jid": "ae87e9d7-6095-4858-ad45-3e454d66d799",
    "posted": "2026-11-20",
    "found": "2026-11-20",
    "phd": false
@@ -1258,6 +1508,8 @@
    "company": "LinkedIn",
    "location": "Mountain View, CA",
    "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000162628808",
+   "board": "",
+   "jid": "c267ac77-cf36-46c9-8ade-0c7e564d152e",
    "posted": "2026-11-20",
    "found": "2026-11-20",
    "phd": false
@@ -1270,6 +1522,8 @@
    "company": "LinkedIn",
    "location": "Mountain View, CA",
    "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000162623368",
+   "board": "",
+   "jid": "b80c73b2-8965-4d66-bb3b-ade96bd3a1f3",
    "posted": "2026-11-20",
    "found": "2026-11-20",
    "phd": false
@@ -1282,6 +1536,8 @@
    "company": "Amazon",
    "location": "Seattle, Washington, USA",
    "url": "https://www.amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us",
+   "board": "",
+   "jid": "10609992",
    "posted": "2026-11-20",
    "found": "2026-11-24",
    "phd": false
@@ -1294,6 +1550,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA | Mountain View, CA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557076142",
+   "board": "",
+   "jid": "ecdc0b9f-9d54-4907-b060-93493d0650bd",
    "posted": "2026-11-19",
    "found": "2026-11-20",
    "phd": false
@@ -1306,6 +1564,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557076095",
+   "board": "",
+   "jid": "a25956ba-3ed6-4f4c-86b1-999dbee31f1e",
    "posted": "2026-11-19",
    "found": "2026-11-20",
    "phd": false
@@ -1318,6 +1578,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA | Mountain View, CA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557076159",
+   "board": "",
+   "jid": "b4dd516e-0f31-4c31-a6e3-d5560a9ea552",
    "posted": "2026-11-19",
    "found": "2026-11-20",
    "phd": false
@@ -1330,6 +1592,8 @@
    "company": "Meta",
    "location": "Redmond, WA",
    "url": "https://www.metacareers.com/jobs/994911809842621",
+   "board": "",
+   "jid": "e8bbf313-db80-4a1b-b1fd-6c7cb8eb3583",
    "posted": "2026-11-19",
    "found": "2026-11-19",
    "phd": false
@@ -1342,6 +1606,8 @@
    "company": "Meta",
    "location": "Redmond, WA",
    "url": "https://www.metacareers.com/jobs/29481973694788756",
+   "board": "",
+   "jid": "1d7c2362-8833-4c90-9f1d-acd69b406cf7",
    "posted": "2026-11-19",
    "found": "2026-11-20",
    "phd": false
@@ -1354,6 +1620,8 @@
    "company": "Meta",
    "location": "Burlingame, CA",
    "url": "https://www.metacareers.com/jobs/1766347491109788",
+   "board": "",
+   "jid": "eb47b4bd-478d-4927-b07e-73fddb9c1edd",
    "posted": "2026-11-19",
    "found": "2026-11-20",
    "phd": true
@@ -1366,6 +1634,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557075140",
+   "board": "",
+   "jid": "9a47f7a1-f214-444d-99aa-90af3e2efe5c",
    "posted": "2026-11-18",
    "found": "2026-11-18",
    "phd": false
@@ -1378,6 +1648,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557075527",
+   "board": "",
+   "jid": "eb52e15d-a3e3-4233-8b3c-d5b48aac5b3b",
    "posted": "2026-11-18",
    "found": "2026-11-19",
    "phd": false
@@ -1390,6 +1662,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557075490",
+   "board": "",
+   "jid": "d16f4e61-d921-404b-a8b6-2ab3cdad885e",
    "posted": "2026-11-18",
    "found": "2026-11-19",
    "phd": false
@@ -1402,6 +1676,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557075136",
+   "board": "",
+   "jid": "ba01acfc-f330-48b0-a332-bdd38db24456",
    "posted": "2026-11-18",
    "found": "2026-11-19",
    "phd": false
@@ -1414,6 +1690,8 @@
    "company": "Anduril",
    "location": "Costa Mesa, California, United States",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5300647007?gh_jid=5300647007",
+   "board": "andurilindustries",
+   "jid": "5300647007",
    "posted": "2026-11-18",
    "found": "2026-11-19",
    "phd": false
@@ -1426,6 +1704,8 @@
    "company": "TikTok",
    "location": "San Jose, CA",
    "url": "https://lifeattiktok.com/search/7703923326767483141",
+   "board": "",
+   "jid": "e9dbab50-28ba-4352-8794-b48f5a64b318",
    "posted": "2026-11-17",
    "found": "2026-11-17",
    "phd": false
@@ -1438,6 +1718,8 @@
    "company": "Microsoft",
    "location": "Boston, MA | SF | Redmond, WA | NYC | Sunnyvale, CA | Mountain View, CA | Baltimore, MD",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557075074",
+   "board": "",
+   "jid": "b0a65ac1-33c7-4ae4-a6e5-f8891c8b8bb2",
    "posted": "2026-11-17",
    "found": "2026-11-18",
    "phd": false
@@ -1450,6 +1732,8 @@
    "company": "Anduril",
    "location": "Santa Ana, California, United States",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5274037007?gh_jid=5274037007",
+   "board": "andurilindustries",
+   "jid": "5274037007",
    "posted": "2026-11-17",
    "found": "2026-11-17",
    "phd": false
@@ -1462,6 +1746,8 @@
    "company": "Amazon",
    "location": "Sunnyvale, California, USA",
    "url": "https://www.amazon.jobs/en/jobs/10606968/software-development-engineer-intern-artificial-general-intelligence-summer-2027",
+   "board": "",
+   "jid": "10606968",
    "posted": "2026-11-17",
    "found": "2026-11-24",
    "phd": false
@@ -1474,6 +1760,8 @@
    "company": "TikTok",
    "location": "San Jose, CA",
    "url": "https://lifeattiktok.com/search/7708750900450134325",
+   "board": "",
+   "jid": "411d0068-e3dc-4f32-ba5d-69e7b4649fb8",
    "posted": "2026-11-16",
    "found": "2026-11-17",
    "phd": false
@@ -1486,6 +1774,8 @@
    "company": "Meta",
    "location": "Redmond, WA",
    "url": "https://www.metacareers.com/jobs/971210335715482",
+   "board": "",
+   "jid": "8ce107ef-76f8-4eb0-8088-c8fbdc876812",
    "posted": "2026-11-16",
    "found": "2026-11-17",
    "phd": false
@@ -1498,6 +1788,8 @@
    "company": "Meta",
    "location": "Sunnyvale, CA",
    "url": "https://www.metacareers.com/jobs/1500136678656794",
+   "board": "",
+   "jid": "589a7388-e840-4761-93bd-fd0c1df06b38",
    "posted": "2026-11-16",
    "found": "2026-11-17",
    "phd": false
@@ -1510,6 +1802,8 @@
    "company": "Meta",
    "location": "Seattle, WA | SF | Menlo Park, CA | NYC | Bellevue, WA",
    "url": "https://www.metacareers.com/jobs/4529244430625751",
+   "board": "",
+   "jid": "2f47adc5-27b6-4476-85f7-6dff444004b3",
    "posted": "2026-11-16",
    "found": "2026-11-17",
    "phd": false
@@ -1522,6 +1816,8 @@
    "company": "Anduril",
    "location": "Honolulu, Hawaii, United States; Washington, District of Columbia, United States",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5297134007?gh_jid=5297134007",
+   "board": "andurilindustries",
+   "jid": "5297134007",
    "posted": "2026-11-16",
    "found": "2026-11-17",
    "phd": false
@@ -1534,6 +1830,8 @@
    "company": "Amazon",
    "location": "Herndon, Virginia, USA",
    "url": "https://www.amazon.jobs/en/jobs/10605141/data-center-infrastructure-engineer-intern-summer-2027-east",
+   "board": "",
+   "jid": "10605141",
    "posted": "2026-11-14",
    "found": "2026-12-06",
    "phd": false
@@ -1546,6 +1844,8 @@
    "company": "Amazon",
    "location": "Umatilla, Oregon, USA",
    "url": "https://www.amazon.jobs/en/jobs/10605132/data-center-infrastructure-engineer-intern-summer-2027-west-coast",
+   "board": "",
+   "jid": "10605132",
    "posted": "2026-11-14",
    "found": "2026-12-06",
    "phd": false
@@ -1558,6 +1858,8 @@
    "company": "TikTok",
    "location": "San Jose, CA",
    "url": "https://lifeattiktok.com/search/7698822572474583301",
+   "board": "",
+   "jid": "8f47d73c-faa0-4332-89e2-eebc74191786",
    "posted": "2026-11-13",
    "found": "2026-11-13",
    "phd": false
@@ -1570,6 +1872,8 @@
    "company": "TikTok",
    "location": "San Jose, CA",
    "url": "https://lifeattiktok.com/search/7707222170826623285",
+   "board": "",
+   "jid": "98dc807a-1c66-4aa7-be8a-e92415806904",
    "posted": "2026-11-13",
    "found": "2026-11-13",
    "phd": false
@@ -1582,6 +1886,8 @@
    "company": "TikTok",
    "location": "San Jose, CA",
    "url": "https://lifeattiktok.com/search/7703925583541979445",
+   "board": "",
+   "jid": "0a8f361d-eac9-4e93-9219-0611e828cf85",
    "posted": "2026-11-13",
    "found": "2026-11-13",
    "phd": false
@@ -1594,6 +1900,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557073455",
+   "board": "",
+   "jid": "6b73a3bf-eeb9-4318-84af-2f7f53519b89",
    "posted": "2026-11-13",
    "found": "2026-11-14",
    "phd": false
@@ -1606,6 +1914,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557073416",
+   "board": "",
+   "jid": "c68b88e0-4d45-43f7-b99f-cf02ddad18c3",
    "posted": "2026-11-13",
    "found": "2026-11-14",
    "phd": false
@@ -1618,6 +1928,8 @@
    "company": "Meta",
    "location": "Redmond, WA",
    "url": "https://www.metacareers.com/jobs/1158829233342350",
+   "board": "",
+   "jid": "1c21b84c-49d3-4c76-93cb-4433ffa3743c",
    "posted": "2026-11-13",
    "found": "2026-11-14",
    "phd": false
@@ -1630,6 +1942,8 @@
    "company": "Genentech",
    "location": "ONSITE (South San Francisco, CA USA)",
    "url": "https://news.ycombinator.com/item?id=50477398",
+   "board": "",
+   "jid": "hn-genentech-pd-data-sciences-analytics-intern",
    "posted": "2026-11-13",
    "found": "2026-12-06",
    "phd": false
@@ -1642,6 +1956,8 @@
    "company": "Amazon",
    "location": "North Reading, Massachusetts, USA",
    "url": "https://www.amazon.jobs/en/jobs/10604778/2027-applied-science-internship-robotics-united-states",
+   "board": "",
+   "jid": "10604778",
    "posted": "2026-11-13",
    "found": "2026-11-13",
    "phd": false
@@ -1654,6 +1970,8 @@
    "company": "Zoox",
    "location": "Foster City, CA | United States",
    "url": "https://jobs.lever.co/zoox/0f42ac76-3821-4805-8b59-446477d1e1db",
+   "board": "zoox",
+   "jid": "0f42ac76-3821-4805-8b59-446477d1e1db",
    "posted": "2026-11-12",
    "found": "2026-12-06",
    "phd": false
@@ -1666,6 +1984,8 @@
    "company": "Zoox",
    "location": "Foster City, CA | United States",
    "url": "https://jobs.lever.co/zoox/442845d1-33b0-4801-a553-7fd9b806e46f",
+   "board": "zoox",
+   "jid": "442845d1-33b0-4801-a553-7fd9b806e46f",
    "posted": "2026-11-12",
    "found": "2026-12-06",
    "phd": false
@@ -1678,6 +1998,8 @@
    "company": "TikTok",
    "location": "San Jose, CA",
    "url": "https://lifeattiktok.com/search/7704696088079010053",
+   "board": "",
+   "jid": "7be3b067-334e-4e71-9af4-fa7933195bdb",
    "posted": "2026-11-12",
    "found": "2026-11-12",
    "phd": false
@@ -1690,6 +2012,8 @@
    "company": "Meta",
    "location": "Menlo Park, CA",
    "url": "https://www.metacareers.com/jobs/2690374264750493",
+   "board": "",
+   "jid": "cfdccbd3-a69e-4b33-a025-344e263dac2d",
    "posted": "2026-11-12",
    "found": "2026-11-12",
    "phd": false
@@ -1702,6 +2026,8 @@
    "company": "TikTok",
    "location": "Seattle, WA",
    "url": "https://lifeattiktok.com/search/7706422460086159669",
+   "board": "",
+   "jid": "895887b9-4d2a-4f50-bc34-3b9a8b82d541",
    "posted": "2026-11-11",
    "found": "2026-11-11",
    "phd": false
@@ -1714,6 +2040,8 @@
    "company": "TikTok",
    "location": "San Jose, CA",
    "url": "https://lifeattiktok.com/search/7706693387932633397",
+   "board": "",
+   "jid": "35deb214-2c24-48d6-997e-01fca6eab130",
    "posted": "2026-11-11",
    "found": "2026-11-11",
    "phd": false
@@ -1726,6 +2054,8 @@
    "company": "Riot Games",
    "location": "Los Angeles, USA",
    "url": "https://www.riotgames.com/en/work-with-us/job/8356789?gh_jid=8356789",
+   "board": "riotgames",
+   "jid": "8356789",
    "posted": "2026-11-11",
    "found": "2026-12-06",
    "phd": true
@@ -1738,6 +2068,8 @@
    "company": "Riot Games",
    "location": "Los Angeles, USA",
    "url": "https://www.riotgames.com/en/work-with-us/job/8356771?gh_jid=8356771",
+   "board": "riotgames",
+   "jid": "8356771",
    "posted": "2026-11-11",
    "found": "2026-12-06",
    "phd": true
@@ -1750,6 +2082,8 @@
    "company": "Meta",
    "location": "Seattle, WA | NYC | Bellevue, WA",
    "url": "https://www.metacareers.com/jobs/1676116714093186",
+   "board": "",
+   "jid": "36e6d23c-4ded-42d3-b2a4-30e860836348",
    "posted": "2026-11-11",
    "found": "2026-11-12",
    "phd": false
@@ -1762,6 +2096,8 @@
    "company": "Tesla",
    "location": "Palo Alto, CA",
    "url": "https://www.tesla.com/careers/search/job/289480",
+   "board": "",
+   "jid": "e6830c63-857b-4f03-83ac-bb0149515d2d",
    "posted": "2026-11-10",
    "found": "2026-11-10",
    "phd": false
@@ -1774,6 +2110,8 @@
    "company": "Skydio",
    "location": "San Mateo, California, United States | United States | Remote",
    "url": "https://jobs.ashbyhq.com/skydio/add7fd86-78e6-483e-98cd-cdfc1029fded",
+   "board": "Skydio",
+   "jid": "add7fd86-78e6-483e-98cd-cdfc1029fded",
    "posted": "2026-11-10",
    "found": "2026-12-06",
    "phd": false
@@ -1786,6 +2124,8 @@
    "company": "Skydio",
    "location": "San Mateo, California, United States | United States | Remote",
    "url": "https://jobs.ashbyhq.com/skydio/c85af510-9fe4-4167-a914-c3ab344bef03",
+   "board": "Skydio",
+   "jid": "c85af510-9fe4-4167-a914-c3ab344bef03",
    "posted": "2026-11-10",
    "found": "2026-12-06",
    "phd": false
@@ -1798,6 +2138,8 @@
    "company": "Riot Games",
    "location": "Los Angeles, USA",
    "url": "https://www.riotgames.com/en/work-with-us/job/8356716?gh_jid=8356716",
+   "board": "riotgames",
+   "jid": "8356716",
    "posted": "2026-11-10",
    "found": "2026-12-06",
    "phd": false
@@ -1810,6 +2152,8 @@
    "company": "Palantir",
    "location": "Denver, CO | United States",
    "url": "https://jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e",
+   "board": "palantir",
+   "jid": "eb496d6a-a960-43d3-a09b-e3843052f54e",
    "posted": "2026-11-10",
    "found": "2026-11-10",
    "phd": false
@@ -1822,6 +2166,8 @@
    "company": "NVIDIA",
    "location": "Canada | Santa Clara, CA | United States",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Performance-Engineering-Intern--Platform-Performance-and-Power----Spring-2027_JR2029541",
+   "board": "",
+   "jid": "2650678d-3f99-42a2-abb7-04d07ba29368",
    "posted": "2026-11-10",
    "found": "2026-11-29",
    "phd": false
@@ -1834,6 +2180,8 @@
    "company": "Meta",
    "location": "Menlo Park, CA | Sunnyvale, CA",
    "url": "https://www.metacareers.com/jobs/2432079507324778",
+   "board": "",
+   "jid": "b3e89ddd-515c-4ce7-84f8-ff431f3da807",
    "posted": "2026-11-10",
    "found": "2026-11-10",
    "phd": false
@@ -1846,6 +2194,8 @@
    "company": "Meta",
    "location": "Burlingame, CA | Menlo Park, CA | Sunnyvale, CA",
    "url": "https://www.metacareers.com/jobs/997597222780035",
+   "board": "",
+   "jid": "626d4952-bced-472c-a267-7aaf06e5a54f",
    "posted": "2026-11-10",
    "found": "2026-11-10",
    "phd": false
@@ -1858,6 +2208,8 @@
    "company": "Meta",
    "location": "Sunnyvale, CA",
    "url": "https://www.metacareers.com/jobs/1100150399514897",
+   "board": "",
+   "jid": "68aba6ff-9ce9-41ef-aa64-76db72db0379",
    "posted": "2026-11-10",
    "found": "2026-11-10",
    "phd": false
@@ -1870,6 +2222,8 @@
    "company": "Meta",
    "location": "Redmond, WA",
    "url": "https://www.metacareers.com/jobs/1560905132724186",
+   "board": "",
+   "jid": "b6640bbb-3cf3-4d86-9a7e-903895a5d6cb",
    "posted": "2026-11-10",
    "found": "2026-11-10",
    "phd": false
@@ -1882,20 +2236,10 @@
    "company": "TikTok",
    "location": "San Jose, CA",
    "url": "https://lifeattiktok.com/search/7704986879082907909",
+   "board": "",
+   "jid": "037bf10a-d9b6-4735-a4b0-9100908f3657",
    "posted": "2026-11-09",
    "found": "2026-11-09",
-   "phd": false
-  },
-  {
-   "id": "50a7e17b69167536",
-   "pri": "California",
-   "src": "ashby",
-   "title": "Systems Engineering Intern",
-   "company": "Skydio",
-   "location": "San Mateo, California, United States | United States | Remote",
-   "url": "https://jobs.ashbyhq.com/skydio/33f1f123-8cec-4e6a-b125-e8831603a62a",
-   "posted": "2026-11-09",
-   "found": "2026-12-06",
    "phd": false
   },
   {
@@ -1906,6 +2250,8 @@
    "company": "NVIDIA",
    "location": "Canada | Santa Clara, CA | United States",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Systems-Research-Intern--Observability---Summer-2027_JR2026644",
+   "board": "",
+   "jid": "db183b6e-7d41-477f-9b23-f7e8518745e7",
    "posted": "2026-11-09",
    "found": "2026-11-29",
    "phd": false
@@ -1918,6 +2264,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557070079",
+   "board": "",
+   "jid": "cdd157c9-0e3a-4484-8da7-4b22e771dd2b",
    "posted": "2026-11-09",
    "found": "2026-11-10",
    "phd": false
@@ -1930,6 +2278,8 @@
    "company": "Meta",
    "location": "Redmond, WA",
    "url": "https://www.metacareers.com/jobs/1670489511324528",
+   "board": "",
+   "jid": "90b5d92f-64d7-4ce9-a653-023885a5846a",
    "posted": "2026-11-09",
    "found": "2026-11-10",
    "phd": false
@@ -1942,6 +2292,8 @@
    "company": "Zoox",
    "location": "Foster City, CA | United States",
    "url": "https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1",
+   "board": "zoox",
+   "jid": "0168ad29-2fd8-4c91-865c-b9fff8aa30c1",
    "posted": "2026-11-07",
    "found": "2026-12-06",
    "phd": false
@@ -1954,6 +2306,8 @@
    "company": "TikTok",
    "location": "LA",
    "url": "https://lifeattiktok.com/search/7704912455690504453",
+   "board": "",
+   "jid": "b21b1dd0-f3e1-498f-b48e-8ca16e2503a8",
    "posted": "2026-11-07",
    "found": "2026-11-07",
    "phd": false
@@ -1966,6 +2320,8 @@
    "company": "TikTok",
    "location": "San Jose, CA",
    "url": "https://lifeattiktok.com/search/7705012688944810245",
+   "board": "",
+   "jid": "9c92be34-fc24-4149-8e94-eea572329c07",
    "posted": "2026-11-07",
    "found": "2026-11-07",
    "phd": false
@@ -1978,6 +2334,8 @@
    "company": "TikTok",
    "location": "San Jose, CA",
    "url": "https://lifeattiktok.com/search/7704981006856145205",
+   "board": "",
+   "jid": "269361e6-7489-4a2a-96a6-4cf863538625",
    "posted": "2026-11-07",
    "found": "2026-11-07",
    "phd": false
@@ -1990,6 +2348,8 @@
    "company": "Tesla",
    "location": "Palo Alto, CA",
    "url": "https://www.tesla.com/careers/search/job/289241",
+   "board": "",
+   "jid": "60fd1301-4412-4891-b853-6eec26f242df",
    "posted": "2026-11-07",
    "found": "2026-11-07",
    "phd": false
@@ -2002,6 +2362,8 @@
    "company": "Zoox",
    "location": "Foster City, CA | Boston, MA | United States",
    "url": "https://jobs.lever.co/zoox/85c6aec7-8da2-445d-9c4d-812365dbce97",
+   "board": "zoox",
+   "jid": "85c6aec7-8da2-445d-9c4d-812365dbce97",
    "posted": "2026-11-06",
    "found": "2026-12-06",
    "phd": false
@@ -2014,6 +2376,8 @@
    "company": "Waymo",
    "location": "San Francisco, California, USA",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8350832",
+   "board": "waymo",
+   "jid": "8350832",
    "posted": "2026-11-06",
    "found": "2026-11-06",
    "phd": false
@@ -2026,6 +2390,8 @@
    "company": "Waymo",
    "location": "Mountain View, California, United States",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8358262",
+   "board": "waymo",
+   "jid": "8358262",
    "posted": "2026-11-06",
    "found": "2026-11-06",
    "phd": true
@@ -2038,6 +2404,8 @@
    "company": "Waymo",
    "location": "Mountain View, California, United States",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8351210",
+   "board": "waymo",
+   "jid": "8351210",
    "posted": "2026-11-06",
    "found": "2026-11-07",
    "phd": true
@@ -2050,6 +2418,8 @@
    "company": "Tesla",
    "location": "Palo Alto, CA",
    "url": "https://www.tesla.com/careers/search/job/289240",
+   "board": "",
+   "jid": "8c8362c9-f137-4db2-bae1-421d4b24b60c",
    "posted": "2026-11-06",
    "found": "2026-11-07",
    "phd": false
@@ -2062,6 +2432,8 @@
    "company": "Skydio",
    "location": "San Mateo, California, United States | United States | Remote",
    "url": "https://jobs.ashbyhq.com/skydio/1f3826bd-12da-41c5-a8ad-7b4efc9483b1",
+   "board": "Skydio",
+   "jid": "1f3826bd-12da-41c5-a8ad-7b4efc9483b1",
    "posted": "2026-11-06",
    "found": "2026-12-06",
    "phd": false
@@ -2074,6 +2446,8 @@
    "company": "Notion",
    "location": "New York, New York | San Francisco, California | United States | Remote",
    "url": "https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413",
+   "board": "notion",
+   "jid": "43ffba97-b64a-4c6a-ac13-c803253c9413",
    "posted": "2026-11-06",
    "found": "2026-11-06",
    "phd": false
@@ -2086,6 +2460,8 @@
    "company": "Notion",
    "location": "New York, New York | United States",
    "url": "https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947",
+   "board": "notion",
+   "jid": "27090d0f-07d3-419b-adaa-837b5e22f947",
    "posted": "2026-11-06",
    "found": "2026-11-06",
    "phd": false
@@ -2098,6 +2474,8 @@
    "company": "Meta",
    "location": "Burlingame, CA",
    "url": "https://www.metacareers.com/jobs/1406087328180524",
+   "board": "",
+   "jid": "91f8c203-61ee-41ea-9dfd-cb9d9f2a8e9b",
    "posted": "2026-11-06",
    "found": "2026-11-07",
    "phd": false
@@ -2110,6 +2488,8 @@
    "company": "Meta",
    "location": "Menlo Park, CA",
    "url": "https://www.metacareers.com/jobs/1414987577372371",
+   "board": "",
+   "jid": "d4373beb-9b94-4d3e-8145-7efff9fd8b79",
    "posted": "2026-11-06",
    "found": "2026-11-07",
    "phd": false
@@ -2122,6 +2502,8 @@
    "company": "Meta",
    "location": "Menlo Park, CA | Sunnyvale, CA",
    "url": "https://www.metacareers.com/jobs/1826604892017856",
+   "board": "",
+   "jid": "96dafcaa-2476-4a84-96ac-a87e54927f0c",
    "posted": "2026-11-06",
    "found": "2026-11-07",
    "phd": false
@@ -2134,6 +2516,8 @@
    "company": "Duolingo",
    "location": "New York, NY; Pittsburgh, PA",
    "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8928923002",
+   "board": "duolingounirecruitment",
+   "jid": "8928923002",
    "posted": "2026-11-06",
    "found": "2026-12-06",
    "phd": true
@@ -2146,6 +2530,8 @@
    "company": "Duolingo",
    "location": "New York, NY; Pittsburgh, PA",
    "url": "https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002",
+   "board": "duolingo",
+   "jid": "8928712002",
    "posted": "2026-11-06",
    "found": "2026-11-06",
    "phd": true
@@ -2158,6 +2544,8 @@
    "company": "Amazon",
    "location": "Pasadena, California, USA",
    "url": "https://www.amazon.jobs/en/jobs/10598841/2027-quantum-science-internship-masters-quantum-technologies-team",
+   "board": "",
+   "jid": "10598841",
    "posted": "2026-11-06",
    "found": "2026-11-06",
    "phd": false
@@ -2170,6 +2558,8 @@
    "company": "TikTok",
    "location": "San Jose, CA",
    "url": "https://lifeattiktok.com/search/7703777085291415813",
+   "board": "",
+   "jid": "34d5b977-2661-420f-8b7b-cd912b8eecb7",
    "posted": "2026-11-05",
    "found": "2026-11-05",
    "phd": false
@@ -2182,6 +2572,8 @@
    "company": "PayPal",
    "location": "San Jose, CA",
    "url": "https://paypal.eightfold.ai/careers/job/274922983152",
+   "board": "",
+   "jid": "29d1ca4c-8aae-42e9-8f47-ad9a51a8afe4",
    "posted": "2026-11-05",
    "found": "2026-11-05",
    "phd": true
@@ -2194,6 +2586,8 @@
    "company": "PayPal",
    "location": "San Jose, CA",
    "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer-PhD-Intern---Summer-2027_R0138579",
+   "board": "",
+   "jid": "ee578e09-1e96-42a3-a37f-d4edd2f67f02",
    "posted": "2026-11-05",
    "found": "2026-11-29",
    "phd": true
@@ -2206,6 +2600,8 @@
    "company": "Palantir",
    "location": "New York, NY | United States",
    "url": "https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312",
+   "board": "palantir",
+   "jid": "cd64bcd4-50bb-4aeb-a135-4e0487ffd312",
    "posted": "2026-11-05",
    "found": "2026-11-05",
    "phd": false
@@ -2218,6 +2614,8 @@
    "company": "NVIDIA",
    "location": "Austin, TX | Redmond, WA | Santa Clara, CA",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-and-Engineering-Intern--Agentic-Systems-Intelligence---Summer-2027_JR2028260",
+   "board": "",
+   "jid": "0c7e5252-d2b8-45c7-880c-9923fc29984a",
    "posted": "2026-11-05",
    "found": "2026-11-29",
    "phd": false
@@ -2230,6 +2628,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557054069",
+   "board": "",
+   "jid": "769407b8-2e91-43e9-ab04-5f4eab5bf5e3",
    "posted": "2026-11-05",
    "found": "2026-11-05",
    "phd": false
@@ -2242,6 +2642,8 @@
    "company": "Meta",
    "location": "Menlo Park, CA | Sunnyvale, CA",
    "url": "https://www.metacareers.com/jobs/1920724172670221",
+   "board": "",
+   "jid": "929a4211-aa7e-4011-9c18-b021c6b75c2c",
    "posted": "2026-11-05",
    "found": "2026-11-05",
    "phd": false
@@ -2254,6 +2656,8 @@
    "company": "Meta",
    "location": "Redmond, WA",
    "url": "https://www.metacareers.com/jobs/2862704290847533",
+   "board": "",
+   "jid": "b18ff132-aa14-44b4-be12-11abaa64b110",
    "posted": "2026-11-05",
    "found": "2026-11-05",
    "phd": false
@@ -2266,6 +2670,8 @@
    "company": "Meta",
    "location": "Seattle, WA",
    "url": "https://www.metacareers.com/jobs/2439439363131036",
+   "board": "",
+   "jid": "acc1d10c-9e3b-4cd5-a018-7fba5b2fe664",
    "posted": "2026-11-05",
    "found": "2026-11-05",
    "phd": false
@@ -2278,6 +2684,8 @@
    "company": "Meta",
    "location": "Cambridge, MA | Burlingame, CA | Redmond, WA | Sunnyvale, CA",
    "url": "https://www.metacareers.com/jobs/2572072169967580",
+   "board": "",
+   "jid": "df8b9abb-bf4b-429e-bea4-1f4446146ba3",
    "posted": "2026-11-05",
    "found": "2026-11-05",
    "phd": false
@@ -2290,6 +2698,8 @@
    "company": "Meta",
    "location": "Boston, MA | Redmond, WA",
    "url": "https://www.metacareers.com/jobs/1218542847568705",
+   "board": "",
+   "jid": "2829786f-ab16-4e99-ae3e-e89a46653381",
    "posted": "2026-11-05",
    "found": "2026-11-05",
    "phd": false
@@ -2302,6 +2712,8 @@
    "company": "Amazon",
    "location": "Seattle, Washington, USA",
    "url": "https://www.amazon.jobs/en/jobs/10597127/2027-applied-scientist-intern-phd-student-science-recruiting",
+   "board": "",
+   "jid": "10597127",
    "posted": "2026-11-05",
    "found": "2026-12-11",
    "phd": true
@@ -2314,6 +2726,8 @@
    "company": "Procter & Gamble",
    "location": "Cincinnati, OH",
    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Intern--Talent-Analytics---Assessment-Science_R000162095",
+   "board": "",
+   "jid": "fb1eee1b-8a4b-4970-81f3-b7fc07d40a5f",
    "posted": "2026-11-04",
    "found": "2026-11-29",
    "phd": false
@@ -2326,6 +2740,8 @@
    "company": "Palantir",
    "location": "New York, NY | United States",
    "url": "https://jobs.lever.co/palantir/130ee501-bd22-4d44-b651-39581ef97743",
+   "board": "palantir",
+   "jid": "130ee501-bd22-4d44-b651-39581ef97743",
    "posted": "2026-11-04",
    "found": "2026-11-10",
    "phd": false
@@ -2338,6 +2754,8 @@
    "company": "Palantir",
    "location": "New York, NY | United States",
    "url": "https://jobs.lever.co/palantir/45e4617d-d658-4b30-8dc9-378ca84a027a",
+   "board": "palantir",
+   "jid": "45e4617d-d658-4b30-8dc9-378ca84a027a",
    "posted": "2026-11-04",
    "found": "2026-11-10",
    "phd": false
@@ -2350,6 +2768,8 @@
    "company": "NVIDIA",
    "location": "Canada | Santa Clara, CA | United States",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Scientist-Intern--LLM--Multimodal-and-Agentic-AI---Summer-2027_JR2027548",
+   "board": "",
+   "jid": "6c1ee26b-247c-49d8-b539-c99c9800e8fa",
    "posted": "2026-11-04",
    "found": "2026-11-29",
    "phd": false
@@ -2362,6 +2782,8 @@
    "company": "Figma",
    "location": "San Francisco, CA \u2022 New York, NY",
    "url": "https://boards.greenhouse.io/figma/jobs/6241542004?gh_jid=6241542004",
+   "board": "figma",
+   "jid": "6241542004",
    "posted": "2026-11-04",
    "found": "2026-11-04",
    "phd": true
@@ -2374,6 +2796,8 @@
    "company": "TikTok",
    "location": "San Jose, CA",
    "url": "https://lifeattiktok.com/search/7703899923206867205",
+   "board": "",
+   "jid": "559f2104-6ca2-4331-8157-be28b1324602",
    "posted": "2026-11-03",
    "found": "2026-11-03",
    "phd": false
@@ -2386,6 +2810,8 @@
    "company": "Meta",
    "location": "Menlo Park, CA | NYC",
    "url": "https://www.metacareers.com/jobs/1903232531024141",
+   "board": "",
+   "jid": "94f5d650-2aac-40c3-bdbc-886bc1214826",
    "posted": "2026-11-03",
    "found": "2026-11-03",
    "phd": false
@@ -2398,6 +2824,8 @@
    "company": "Meta",
    "location": "Menlo Park, CA",
    "url": "https://www.metacareers.com/jobs/1125383989877928",
+   "board": "",
+   "jid": "e2bae655-ca7c-44a9-9d27-68eb9e0e23c6",
    "posted": "2026-11-03",
    "found": "2026-11-03",
    "phd": false
@@ -2410,6 +2838,8 @@
    "company": "Meta",
    "location": "SF | Menlo Park, CA",
    "url": "https://www.metacareers.com/jobs/993713283787464",
+   "board": "",
+   "jid": "628318f8-ee8f-45d1-9737-0c3b6ca4a924",
    "posted": "2026-11-03",
    "found": "2026-11-03",
    "phd": false
@@ -2422,6 +2852,8 @@
    "company": "Meta",
    "location": "Menlo Park, CA",
    "url": "https://www.metacareers.com/jobs/1838454487574865",
+   "board": "",
+   "jid": "a871d722-9d14-49a3-83dd-5709c50771fb",
    "posted": "2026-11-03",
    "found": "2026-11-03",
    "phd": true
@@ -2434,6 +2866,8 @@
    "company": "Zoox",
    "location": "Foster City, CA | United States",
    "url": "https://jobs.lever.co/zoox/f35b2447-360f-4945-8ae8-16870e8d7558",
+   "board": "zoox",
+   "jid": "f35b2447-360f-4945-8ae8-16870e8d7558",
    "posted": "2026-11-02",
    "found": "2026-12-06",
    "phd": false
@@ -2446,6 +2880,8 @@
    "company": "Verkada",
    "location": "San Mateo, CA United States",
    "url": "https://job-boards.greenhouse.io/verkada/jobs/5280545007",
+   "board": "verkada",
+   "jid": "5280545007",
    "posted": "2026-11-02",
    "found": "2026-12-06",
    "phd": false
@@ -2458,6 +2894,8 @@
    "company": "United Risk",
    "location": "New York, NY | HYBRID (2 days/week in office)",
    "url": "https://news.ycombinator.com/item?id=50338822",
+   "board": "",
+   "jid": "hn-united-risk-early-career-ai-engineers-full-stack-data-science-infrastructure-devops-10-openings-intern",
    "posted": "2026-11-02",
    "found": "2026-12-06",
    "phd": false
@@ -2470,6 +2908,8 @@
    "company": "NVIDIA",
    "location": "Canada | Santa Clara, CA | United States",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Math-Libraries-Intern--cuEST---Summer-2027_JR2028449",
+   "board": "",
+   "jid": "a76e7223-bb98-4ed6-af28-3ae42d23856a",
    "posted": "2026-11-02",
    "found": "2026-11-29",
    "phd": false
@@ -2482,6 +2922,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557053024",
+   "board": "",
+   "jid": "846c4e5a-933d-4167-b1ad-a14e3c158e99",
    "posted": "2026-11-02",
    "found": "2026-11-03",
    "phd": false
@@ -2494,6 +2936,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557052982",
+   "board": "",
+   "jid": "5cbbef3c-c5a1-47a0-9772-22bb958a3000",
    "posted": "2026-11-02",
    "found": "2026-11-03",
    "phd": false
@@ -2506,6 +2950,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557053016",
+   "board": "",
+   "jid": "d0d38c94-eddc-4343-a7da-74408530f7d4",
    "posted": "2026-11-02",
    "found": "2026-11-03",
    "phd": false
@@ -2518,6 +2964,8 @@
    "company": "Meta",
    "location": "Redmond, WA",
    "url": "https://www.metacareers.com/jobs/1872420890835857",
+   "board": "",
+   "jid": "6ec1e81b-4fcc-4f96-8e08-01f231df526c",
    "posted": "2026-11-02",
    "found": "2026-11-03",
    "phd": false
@@ -2530,6 +2978,8 @@
    "company": "CNH",
    "location": "Tempe, AZ, USA | ON-SITE",
    "url": "https://news.ycombinator.com/item?id=50339641",
+   "board": "",
+   "jid": "hn-cnh-ai-engineer-intern",
    "posted": "2026-11-02",
    "found": "2026-12-06",
    "phd": false
@@ -2542,6 +2992,8 @@
    "company": "Sierra",
    "location": "San Francisco, CA | United States",
    "url": "https://jobs.ashbyhq.com/Sierra/ef896ee9-e903-4a1f-84c2-537373cb9081",
+   "board": "sierra",
+   "jid": "ef896ee9-e903-4a1f-84c2-537373cb9081",
    "posted": "2026-10-31",
    "found": "2026-12-06",
    "phd": false
@@ -2554,6 +3006,8 @@
    "company": "Meta",
    "location": "Menlo Park, CA",
    "url": "https://www.metacareers.com/jobs/1553890293163197",
+   "board": "",
+   "jid": "e985983d-927d-468b-9444-57275a4b4f73",
    "posted": "2026-10-31",
    "found": "2026-10-31",
    "phd": false
@@ -2566,6 +3020,8 @@
    "company": "Zoox",
    "location": "Foster City, CA | United States",
    "url": "https://jobs.lever.co/zoox/7b20b929-d9a4-4995-a472-16cd4925a877",
+   "board": "zoox",
+   "jid": "7b20b929-d9a4-4995-a472-16cd4925a877",
    "posted": "2026-10-30",
    "found": "2026-12-06",
    "phd": true
@@ -2578,6 +3034,8 @@
    "company": "Zoox",
    "location": "Foster City, CA | United States",
    "url": "https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520",
+   "board": "zoox",
+   "jid": "88f6cb68-1534-44af-80db-10e43c203520",
    "posted": "2026-10-30",
    "found": "2026-12-06",
    "phd": false
@@ -2590,6 +3048,8 @@
    "company": "Zoox",
    "location": "Foster City, CA | United States",
    "url": "https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20",
+   "board": "zoox",
+   "jid": "8b32157b-ab44-4078-85ea-1d8d7b747a20",
    "posted": "2026-10-30",
    "found": "2026-12-06",
    "phd": false
@@ -2602,6 +3062,8 @@
    "company": "Waymo",
    "location": "Mountain View, CA, USA",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8337719",
+   "board": "waymo",
+   "jid": "8337719",
    "posted": "2026-10-30",
    "found": "2026-10-30",
    "phd": true
@@ -2614,6 +3076,8 @@
    "company": "Stripe",
    "location": "San Francisco, New York City, Seattle",
    "url": "https://stripe.com/jobs/search?gh_jid=8333074",
+   "board": "stripe",
+   "jid": "8333074",
    "posted": "2026-10-30",
    "found": "2026-10-30",
    "phd": false
@@ -2626,6 +3090,8 @@
    "company": "Stripe",
    "location": "San Francisco, New York City, Seattle",
    "url": "https://stripe.com/jobs/search?gh_jid=8328662",
+   "board": "stripe",
+   "jid": "8328662",
    "posted": "2026-10-30",
    "found": "2026-10-30",
    "phd": true
@@ -2638,6 +3104,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA | NYC",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557051409",
+   "board": "",
+   "jid": "65c35c20-efcf-4c73-8b69-84bf4f90577b",
    "posted": "2026-10-30",
    "found": "2026-10-31",
    "phd": false
@@ -2650,6 +3118,8 @@
    "company": "Meta",
    "location": "Redmond, WA | Pittsburgh, PA",
    "url": "https://www.metacareers.com/jobs/1358944629494375",
+   "board": "",
+   "jid": "3e1eb658-735d-4768-9b73-ba22a1206ce2",
    "posted": "2026-10-30",
    "found": "2026-10-30",
    "phd": false
@@ -2662,6 +3132,8 @@
    "company": "Meta",
    "location": "Burlingame, CA",
    "url": "https://www.metacareers.com/jobs/957720287051540",
+   "board": "",
+   "jid": "7c1d9eb5-415e-482b-9ba1-a227941d3a5c",
    "posted": "2026-10-30",
    "found": "2026-10-31",
    "phd": true
@@ -2674,6 +3146,8 @@
    "company": "Meta",
    "location": "Menlo Park, CA",
    "url": "https://www.metacareers.com/jobs/1126899676481179",
+   "board": "",
+   "jid": "c377db53-8ac8-4722-9d47-25b0df53eac6",
    "posted": "2026-10-30",
    "found": "2026-10-31",
    "phd": false
@@ -2686,6 +3160,8 @@
    "company": "Amazon",
    "location": "Seattle, Washington, USA",
    "url": "https://www.amazon.jobs/en/jobs/10593521/software-development-engineer-intern-machine-learning-automated-reasoning-summer-2027",
+   "board": "",
+   "jid": "10593521",
    "posted": "2026-10-30",
    "found": "2026-10-30",
    "phd": false
@@ -2698,6 +3174,8 @@
    "company": "NVIDIA",
    "location": "Redmond, WA",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Redmond/Compiler-Software-Engineering-Intern---Summer-2027_JR2028607",
+   "board": "",
+   "jid": "e01f6d33-bc5a-49f1-b93b-27f40c1eba9b",
    "posted": "2026-10-29",
    "found": "2026-11-29",
    "phd": false
@@ -2710,6 +3188,8 @@
    "company": "NVIDIA",
    "location": "Santa Clara, CA | United States",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/VLSI-CAD-Timing-Intern--Applied-AI---Summer-2027_JR2026799",
+   "board": "",
+   "jid": "6ba1d622-dff1-406f-b2d2-00d66540c3f3",
    "posted": "2026-10-29",
    "found": "2026-11-29",
    "phd": false
@@ -2722,6 +3202,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557050154",
+   "board": "",
+   "jid": "1f1a4ec9-6b11-40b4-9bcd-f8fd1b305d61",
    "posted": "2026-10-29",
    "found": "2026-10-29",
    "phd": true
@@ -2734,6 +3216,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557050150",
+   "board": "",
+   "jid": "174d8f03-3985-4a53-9676-969637ea6ea3",
    "posted": "2026-10-29",
    "found": "2026-10-29",
    "phd": false
@@ -2746,6 +3230,8 @@
    "company": "Meta",
    "location": "Seattle, WA | Bellevue, WA",
    "url": "https://www.metacareers.com/jobs/1105933535765181",
+   "board": "",
+   "jid": "863aa53a-69a4-4402-8157-d1656030c5bf",
    "posted": "2026-10-29",
    "found": "2026-10-29",
    "phd": false
@@ -2758,6 +3244,8 @@
    "company": "Amazon",
    "location": "Austin, Texas, USA",
    "url": "https://www.amazon.jobs/en/jobs/10593054/data-center-infrastructure-engineer-intern-summer-2027-midwest-southeast",
+   "board": "",
+   "jid": "10593054",
    "posted": "2026-10-29",
    "found": "2026-12-06",
    "phd": false
@@ -2770,6 +3258,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557050039",
+   "board": "",
+   "jid": "cc95f424-ceae-43ca-95ba-0cc276090f2a",
    "posted": "2026-10-28",
    "found": "2026-10-29",
    "phd": false
@@ -2782,6 +3272,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557049981",
+   "board": "",
+   "jid": "b2d678a2-878e-4693-b3c8-b8bdd80450aa",
    "posted": "2026-10-28",
    "found": "2026-10-29",
    "phd": false
@@ -2794,6 +3286,8 @@
    "company": "Meta",
    "location": "Menlo Park, CA",
    "url": "https://www.metacareers.com/jobs/1691709792593561",
+   "board": "",
+   "jid": "3ca07823-9706-45cc-8542-c0aa2140bda4",
    "posted": "2026-10-28",
    "found": "2026-10-28",
    "phd": false
@@ -2806,6 +3300,8 @@
    "company": "Figma",
    "location": "San Francisco, CA \u2022 New York, NY",
    "url": "https://boards.greenhouse.io/figma/jobs/6238015004?gh_jid=6238015004",
+   "board": "figma",
+   "jid": "6238015004",
    "posted": "2026-10-28",
    "found": "2026-10-29",
    "phd": true
@@ -2818,6 +3314,8 @@
    "company": "Waymo",
    "location": "Mountain View, CA, USA ",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8319171",
+   "board": "waymo",
+   "jid": "8319171",
    "posted": "2026-10-27",
    "found": "2026-10-27",
    "phd": true
@@ -2830,6 +3328,8 @@
    "company": "Meta",
    "location": "Menlo Park, CA",
    "url": "https://www.metacareers.com/jobs/2171476533578976",
+   "board": "",
+   "jid": "ae277909-103c-4d44-9947-224d2c430997",
    "posted": "2026-10-27",
    "found": "2026-10-27",
    "phd": false
@@ -2842,6 +3342,8 @@
    "company": "Meta",
    "location": "Seattle, WA | Menlo Park, CA",
    "url": "https://www.metacareers.com/jobs/29358420983776961",
+   "board": "",
+   "jid": "e50fa178-851f-4e56-89df-f9ac78ff23a4",
    "posted": "2026-10-27",
    "found": "2026-10-27",
    "phd": false
@@ -2854,6 +3356,8 @@
    "company": "Meta",
    "location": "Menlo Park, CA | Bellevue, WA",
    "url": "https://www.metacareers.com/jobs/1751935042548465",
+   "board": "",
+   "jid": "52bb0456-c8fe-4699-804e-064d6345b807",
    "posted": "2026-10-27",
    "found": "2026-10-27",
    "phd": false
@@ -2866,6 +3370,8 @@
    "company": "Meta",
    "location": "Menlo Park, CA | NYC | Bellevue, WA",
    "url": "https://www.metacareers.com/jobs/1625515955324134",
+   "board": "",
+   "jid": "fb1efed5-e5b8-4edc-9882-521268ea88b5",
    "posted": "2026-10-27",
    "found": "2026-10-27",
    "phd": false
@@ -2878,6 +3384,8 @@
    "company": "Meta",
    "location": "Redmond, WA",
    "url": "https://www.metacareers.com/jobs/2368433610564528",
+   "board": "",
+   "jid": "f6b2ba47-0f93-4363-9f77-04ac9d5960b0",
    "posted": "2026-10-27",
    "found": "2026-10-27",
    "phd": false
@@ -2890,6 +3398,8 @@
    "company": "Meta",
    "location": "Menlo Park, CA | NYC",
    "url": "https://www.metacareers.com/jobs/1567168005156007",
+   "board": "",
+   "jid": "5fe56478-a22c-43a2-aed6-425c37548138",
    "posted": "2026-10-27",
    "found": "2026-10-27",
    "phd": false
@@ -2902,6 +3412,8 @@
    "company": "Meta",
    "location": "Menlo Park, CA | Bellevue, WA",
    "url": "https://www.metacareers.com/jobs/1789380188995838",
+   "board": "",
+   "jid": "f06da939-6e73-41c9-9766-fed55a5b7627",
    "posted": "2026-10-27",
    "found": "2026-10-27",
    "phd": false
@@ -2914,6 +3426,8 @@
    "company": "Amazon",
    "location": "Seattle, Washington, USA",
    "url": "https://www.amazon.jobs/en/jobs/10590368/network-development-engineer-intern-2027-summer",
+   "board": "",
+   "jid": "10590368",
    "posted": "2026-10-27",
    "found": "2026-10-27",
    "phd": false
@@ -2926,6 +3440,8 @@
    "company": "Meta",
    "location": "Menlo Park, CA",
    "url": "https://www.metacareers.com/jobs/3265378000517806",
+   "board": "",
+   "jid": "8c576146-a50e-4813-b614-0c79d712f8fe",
    "posted": "2026-10-26",
    "found": "2026-10-26",
    "phd": false
@@ -2938,6 +3454,8 @@
    "company": "Meta",
    "location": "Burlingame, CA",
    "url": "https://www.metacareers.com/jobs/1471718241508516",
+   "board": "",
+   "jid": "92e8fd7c-adad-452b-b860-8c155f7b905d",
    "posted": "2026-10-26",
    "found": "2026-10-26",
    "phd": false
@@ -2950,6 +3468,8 @@
    "company": "Meta",
    "location": "Menlo Park, CA | Bellevue, WA",
    "url": "https://www.metacareers.com/jobs/1160814043168431",
+   "board": "",
+   "jid": "69f26bd4-eb39-4c53-9e7b-4d9600cd9f82",
    "posted": "2026-10-26",
    "found": "2026-10-26",
    "phd": false
@@ -2962,6 +3482,8 @@
    "company": "Meta",
    "location": "Sunnyvale, CA",
    "url": "https://www.metacareers.com/jobs/938682979075854",
+   "board": "",
+   "jid": "2cec1cec-b0bf-46a3-9d1b-24fd23b3e0f1",
    "posted": "2026-10-26",
    "found": "2026-10-26",
    "phd": false
@@ -2974,6 +3496,8 @@
    "company": "Atlassian",
    "location": "Seattle, WA | SF",
    "url": "https://campus-americas.icims.com/jobs/26246/ai-researcher-%28phd%29%2c-2027-graduate-u.s./job",
+   "board": "",
+   "jid": "634443fc-4a58-4ac7-8515-ba7138c1a4d6",
    "posted": "2026-10-26",
    "found": "2026-11-05",
    "phd": false
@@ -2986,6 +3510,8 @@
    "company": "Atlassian",
    "location": "SF",
    "url": "https://campus-americas.icims.com/jobs/26269/ai-research-intern-%28phd%29%2c-2027-summer-u.s./job",
+   "board": "",
+   "jid": "47844ec4-47df-4eab-b49c-c2dabea703ec",
    "posted": "2026-10-26",
    "found": "2026-11-05",
    "phd": false
@@ -2998,6 +3524,8 @@
    "company": "Amazon",
    "location": "San Diego, California, USA",
    "url": "https://www.amazon.jobs/en/jobs/10588969/tech-ops-engineer-intern-2027-tech-ops-intern",
+   "board": "",
+   "jid": "10588969",
    "posted": "2026-10-26",
    "found": "2026-10-26",
    "phd": false
@@ -3010,6 +3538,8 @@
    "company": "Skydio",
    "location": "San Mateo, California, United States | United States",
    "url": "https://jobs.ashbyhq.com/skydio/f1a72f5b-6157-47c1-8de9-379a32c7419f",
+   "board": "Skydio",
+   "jid": "f1a72f5b-6157-47c1-8de9-379a32c7419f",
    "posted": "2026-10-25",
    "found": "2026-12-06",
    "phd": true
@@ -3022,6 +3552,8 @@
    "company": "Skydio",
    "location": "San Mateo, California, United States | United States",
    "url": "https://jobs.ashbyhq.com/skydio/fe26fdf8-15b2-44e6-8e43-ace13431453c",
+   "board": "Skydio",
+   "jid": "fe26fdf8-15b2-44e6-8e43-ace13431453c",
    "posted": "2026-10-25",
    "found": "2026-12-06",
    "phd": true
@@ -3034,6 +3566,8 @@
    "company": "Skydio",
    "location": "San Mateo, California, United States | United States",
    "url": "https://jobs.ashbyhq.com/skydio/d39c46ce-a4e9-45d2-99bf-17e3b7dac34b",
+   "board": "Skydio",
+   "jid": "d39c46ce-a4e9-45d2-99bf-17e3b7dac34b",
    "posted": "2026-10-25",
    "found": "2026-12-06",
    "phd": false
@@ -3046,6 +3580,8 @@
    "company": "Waymo",
    "location": "San Francisco, CA, USA",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8304574",
+   "board": "waymo",
+   "jid": "8304574",
    "posted": "2026-10-23",
    "found": "2026-10-24",
    "phd": true
@@ -3058,6 +3594,8 @@
    "company": "Waymo",
    "location": "Mountain View, CA, USA",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8287385",
+   "board": "waymo",
+   "jid": "8287385",
    "posted": "2026-10-23",
    "found": "2026-10-23",
    "phd": true
@@ -3070,6 +3608,8 @@
    "company": "TikTok",
    "location": "LA",
    "url": "https://lifeattiktok.com/search/7699387964317600053",
+   "board": "",
+   "jid": "9e4636b4-4768-4f2d-9f37-957a86be35e0",
    "posted": "2026-10-23",
    "found": "2026-10-23",
    "phd": false
@@ -3082,6 +3622,8 @@
    "company": "TikTok",
    "location": "NYC",
    "url": "https://lifeattiktok.com/search/7699388672743950645",
+   "board": "",
+   "jid": "281c0af5-17e1-496d-ad14-165ab03654b9",
    "posted": "2026-10-23",
    "found": "2026-10-23",
    "phd": false
@@ -3094,6 +3636,8 @@
    "company": "Skydio",
    "location": "San Mateo, California, United States | United States | Remote",
    "url": "https://jobs.ashbyhq.com/skydio/d79ccbaa-2901-4303-bd90-675db7802366",
+   "board": "Skydio",
+   "jid": "d79ccbaa-2901-4303-bd90-675db7802366",
    "posted": "2026-10-23",
    "found": "2026-12-06",
    "phd": false
@@ -3106,6 +3650,8 @@
    "company": "MongoDB",
    "location": "Austin; New York City; San Francisco",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8209134",
+   "board": "mongodb",
+   "jid": "8209134",
    "posted": "2026-10-23",
    "found": "2026-10-23",
    "phd": false
@@ -3118,6 +3664,8 @@
    "company": "Meta",
    "location": "Menlo Park, CA | Bellevue, WA",
    "url": "https://www.metacareers.com/jobs/932919123033502",
+   "board": "",
+   "jid": "209aa727-6bcb-42b1-9742-62a7ae3e1466",
    "posted": "2026-10-23",
    "found": "2026-10-23",
    "phd": true
@@ -3130,6 +3678,8 @@
    "company": "Meta",
    "location": "Seattle, WA | Bellevue, WA | Sunnyvale, CA",
    "url": "https://www.metacareers.com/jobs/1648122343381284",
+   "board": "",
+   "jid": "9ee09be0-74d4-4f17-be8c-6ee90eefdb45",
    "posted": "2026-10-23",
    "found": "2026-10-23",
    "phd": false
@@ -3142,6 +3692,8 @@
    "company": "Meta",
    "location": "Seattle, WA | Menlo Park, CA | Bellevue, WA",
    "url": "https://www.metacareers.com/jobs/1023154190171838",
+   "board": "",
+   "jid": "7d4bf842-2fbf-45b5-b64b-b5a0bd04af70",
    "posted": "2026-10-23",
    "found": "2026-10-23",
    "phd": false
@@ -3154,6 +3706,8 @@
    "company": "Meta",
    "location": "Menlo Park, CA",
    "url": "https://www.metacareers.com/jobs/1416549056773684",
+   "board": "",
+   "jid": "d8a2bb53-0733-45f9-96f0-7ef095d82520",
    "posted": "2026-10-23",
    "found": "2026-10-23",
    "phd": true
@@ -3166,6 +3720,8 @@
    "company": "Amazon",
    "location": "Redmond, Washington, USA",
    "url": "https://www.amazon.jobs/en/jobs/10587999/software-development-engineer-intern-amazon-leo-summer-2027-usa",
+   "board": "",
+   "jid": "10587999",
    "posted": "2026-10-23",
    "found": "2026-10-23",
    "phd": false
@@ -3178,6 +3734,8 @@
    "company": "Waymo",
    "location": "Mountain View, CA, USA",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8306841",
+   "board": "waymo",
+   "jid": "8306841",
    "posted": "2026-10-22",
    "found": "2026-10-22",
    "phd": true
@@ -3190,6 +3748,8 @@
    "company": "Waymo",
    "location": "Mountain View, CA, USA",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8306867",
+   "board": "waymo",
+   "jid": "8306867",
    "posted": "2026-10-22",
    "found": "2026-12-06",
    "phd": true
@@ -3202,6 +3762,8 @@
    "company": "Twitch",
    "location": "San Francisco, CA",
    "url": "https://job-boards.greenhouse.io/twitch/jobs/8886748002",
+   "board": "twitch",
+   "jid": "8886748002",
    "posted": "2026-10-22",
    "found": "2026-10-22",
    "phd": false
@@ -3214,6 +3776,8 @@
    "company": "Twitch",
    "location": "San Francisco, CA",
    "url": "https://job-boards.greenhouse.io/twitch/jobs/8886605002",
+   "board": "twitch",
+   "jid": "8886605002",
    "posted": "2026-10-22",
    "found": "2026-10-22",
    "phd": false
@@ -3226,6 +3790,8 @@
    "company": "Skydio",
    "location": "San Mateo, California, United States | United States | Remote",
    "url": "https://jobs.ashbyhq.com/skydio/89bb6fee-3cd2-4e0b-a1c2-c73de8c1f9bd",
+   "board": "Skydio",
+   "jid": "89bb6fee-3cd2-4e0b-a1c2-c73de8c1f9bd",
    "posted": "2026-10-22",
    "found": "2026-12-06",
    "phd": false
@@ -3238,6 +3804,8 @@
    "company": "Palantir",
    "location": "New York, NY | United States",
    "url": "https://jobs.lever.co/palantir/b3d81928-6c26-432f-8a0a-36602c2eefcb",
+   "board": "palantir",
+   "jid": "b3d81928-6c26-432f-8a0a-36602c2eefcb",
    "posted": "2026-10-22",
    "found": "2026-10-22",
    "phd": false
@@ -3250,6 +3818,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA | Mountain View, CA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557045445",
+   "board": "",
+   "jid": "6fd97bab-5b56-4ecc-bdb4-b88b61b70ede",
    "posted": "2026-10-22",
    "found": "2026-10-22",
    "phd": false
@@ -3262,6 +3832,8 @@
    "company": "Meta",
    "location": "Menlo Park, CA | NYC",
    "url": "https://www.metacareers.com/jobs/1582569213186235",
+   "board": "",
+   "jid": "770d0c2e-5cd5-4716-b307-3db3d3f8e1ce",
    "posted": "2026-10-22",
    "found": "2026-10-22",
    "phd": false
@@ -3274,6 +3846,8 @@
    "company": "Meta",
    "location": "Bellevue, WA",
    "url": "https://www.metacareers.com/jobs/29044546168568671",
+   "board": "",
+   "jid": "e890215c-7b5f-43f6-8251-c07fdd2c0345",
    "posted": "2026-10-22",
    "found": "2026-10-22",
    "phd": false
@@ -3286,6 +3860,8 @@
    "company": "Meta",
    "location": "Menlo Park, CA",
    "url": "https://www.metacareers.com/jobs/1136354555738164",
+   "board": "",
+   "jid": "dca7d97a-dc6c-49b6-b8b0-d3f9d677edd3",
    "posted": "2026-10-22",
    "found": "2026-10-22",
    "phd": false
@@ -3298,6 +3874,8 @@
    "company": "Meta",
    "location": "Boston, MA | SF | Menlo Park, CA | NYC | Bellevue, WA",
    "url": "https://www.metacareers.com/jobs/2322361288548512",
+   "board": "",
+   "jid": "b98975bd-f371-4245-ab31-468762e056c6",
    "posted": "2026-10-22",
    "found": "2026-10-22",
    "phd": false
@@ -3310,6 +3888,8 @@
    "company": "Meta",
    "location": "Seattle, WA | NYC | Bellevue, WA",
    "url": "https://www.metacareers.com/jobs/2615214025585454",
+   "board": "",
+   "jid": "8b599158-a049-4b75-ae8c-b77507baaa9a",
    "posted": "2026-10-22",
    "found": "2026-10-22",
    "phd": false
@@ -3322,6 +3902,8 @@
    "company": "Meta",
    "location": "Seattle, WA | NYC",
    "url": "https://www.metacareers.com/jobs/1081255008061721",
+   "board": "",
+   "jid": "98a4f1e7-ff51-4d1a-9395-cf93c25f6f14",
    "posted": "2026-10-22",
    "found": "2026-10-22",
    "phd": false
@@ -3334,6 +3916,8 @@
    "company": "Meta",
    "location": "Boston, MA | Seattle, WA | SF | Menlo Park, CA | NYC",
    "url": "https://www.metacareers.com/jobs/2356892281747003",
+   "board": "",
+   "jid": "30ef7e36-6232-4c97-a0a2-f1e7acec8ee7",
    "posted": "2026-10-22",
    "found": "2026-10-22",
    "phd": false
@@ -3346,6 +3930,8 @@
    "company": "Meta",
    "location": "SF",
    "url": "https://www.metacareers.com/jobs/2162858564439476",
+   "board": "",
+   "jid": "1d987e0c-f34d-40f3-9d6b-aac26b690333",
    "posted": "2026-10-22",
    "found": "2026-10-22",
    "phd": false
@@ -3358,6 +3944,8 @@
    "company": "Amazon",
    "location": "North Reading, Massachusetts, USA",
    "url": "https://www.amazon.jobs/en/jobs/10587087/system-development-engineer-intern-co-op-robotics-2027",
+   "board": "",
+   "jid": "10587087",
    "posted": "2026-10-22",
    "found": "2026-10-22",
    "phd": false
@@ -3370,6 +3958,8 @@
    "company": "Uber",
    "location": "Seattle, WA | SF | Sunnyvale, CA",
    "url": "https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/303922",
+   "board": "",
+   "jid": "f8f882fd-ee8e-4b25-ae90-0f2a5746e3ed",
    "posted": "2026-10-21",
    "found": "2026-10-21",
    "phd": false
@@ -3382,6 +3972,8 @@
    "company": "NVIDIA",
    "location": "Seattle, WA | Redmond, WA | Santa Clara, CA",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Redmond/PhD-Research-Intern--Robotic-Perception-and-Learning---2027_JR2027089",
+   "board": "",
+   "jid": "70557434-b7bd-444b-9ab3-93a161ec0253",
    "posted": "2026-10-21",
    "found": "2026-11-29",
    "phd": false
@@ -3394,6 +3986,8 @@
    "company": "NVIDIA",
    "location": "Canada | Santa Clara, CA | United States",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--AI-for-Climate-and-Weather-Simulation---2027_JR2026949",
+   "board": "",
+   "jid": "a9c9cf9c-258b-4ff1-aef0-78b8aad48de7",
    "posted": "2026-10-21",
    "found": "2026-11-29",
    "phd": true
@@ -3406,6 +4000,8 @@
    "company": "Meta",
    "location": "Menlo Park, CA",
    "url": "https://www.metacareers.com/jobs/1510576574212840",
+   "board": "",
+   "jid": "ee44b333-d82d-4c69-8df1-fb3bb9a942ba",
    "posted": "2026-10-21",
    "found": "2026-10-21",
    "phd": false
@@ -3418,6 +4014,8 @@
    "company": "Meta",
    "location": "Burlingame, CA",
    "url": "https://www.metacareers.com/jobs/1656954472496223",
+   "board": "",
+   "jid": "b63c4110-277f-4996-b55f-2ae481bcaac2",
    "posted": "2026-10-21",
    "found": "2026-10-22",
    "phd": true
@@ -3430,6 +4028,8 @@
    "company": "Meta",
    "location": "Redmond, WA",
    "url": "https://www.metacareers.com/jobs/1445807477756644",
+   "board": "",
+   "jid": "250b02be-a1c4-4629-937c-bcba947df550",
    "posted": "2026-10-21",
    "found": "2026-10-22",
    "phd": false
@@ -3442,6 +4042,8 @@
    "company": "Anduril",
    "location": "Costa Mesa, California, United States; Irvine, California, United States; Santa Ana, California, United States",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5271285007?gh_jid=5271285007",
+   "board": "andurilindustries",
+   "jid": "5271285007",
    "posted": "2026-10-21",
    "found": "2026-10-21",
    "phd": false
@@ -3454,6 +4056,8 @@
    "company": "Skydio",
    "location": "San Mateo, California, United States | United States | Remote",
    "url": "https://jobs.ashbyhq.com/skydio/8a237302-3fe8-4403-b32b-7690f333ba52",
+   "board": "Skydio",
+   "jid": "8a237302-3fe8-4403-b32b-7690f333ba52",
    "posted": "2026-10-20",
    "found": "2026-12-06",
    "phd": false
@@ -3466,6 +4070,8 @@
    "company": "Salesforce",
    "location": "Palo Alto, CA",
    "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---Palo-Alto/Summer-2027-Intern---AI-Research_JR365111",
+   "board": "",
+   "jid": "ea35e6ba-134e-48fe-b946-e6109877602e",
    "posted": "2026-10-20",
    "found": "2026-10-21",
    "phd": false
@@ -3478,6 +4084,8 @@
    "company": "Salesforce",
    "location": "Palo Alto, CA",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---AI-Research_JR365111-1",
+   "board": "",
+   "jid": "df54723a-af5c-4a60-bdf7-9724974c60a7",
    "posted": "2026-10-20",
    "found": "2026-10-21",
    "phd": false
@@ -3490,6 +4098,8 @@
    "company": "Meta",
    "location": "Burlingame, CA | Menlo Park, CA | NYC",
    "url": "https://www.metacareers.com/jobs/1436615821934863",
+   "board": "",
+   "jid": "623c1200-4c4d-442b-9cbb-d063a413ba1b",
    "posted": "2026-10-20",
    "found": "2026-10-21",
    "phd": false
@@ -3502,6 +4112,8 @@
    "company": "Meta",
    "location": "Redmond, WA",
    "url": "https://www.metacareers.com/jobs/1428978125312655",
+   "board": "",
+   "jid": "35a618f9-3e92-414f-9b23-8d8d2130672d",
    "posted": "2026-10-20",
    "found": "2026-10-21",
    "phd": false
@@ -3514,6 +4126,8 @@
    "company": "Amazon",
    "location": "Bellevue, Washington, USA",
    "url": "https://www.amazon.jobs/en/jobs/10584122/industrial-design-engineer-intern-summer-2027",
+   "board": "",
+   "jid": "10584122",
    "posted": "2026-10-20",
    "found": "2026-10-20",
    "phd": false
@@ -3526,6 +4140,8 @@
    "company": "Waymo",
    "location": "Mountain View, California, United States",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8283558",
+   "board": "waymo",
+   "jid": "8283558",
    "posted": "2026-10-19",
    "found": "2026-10-19",
    "phd": true
@@ -3538,6 +4154,8 @@
    "company": "Waymo",
    "location": "Mountain View, CA, USA",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8292367",
+   "board": "waymo",
+   "jid": "8292367",
    "posted": "2026-10-19",
    "found": "2026-10-19",
    "phd": true
@@ -3550,6 +4168,8 @@
    "company": "Scale AI",
    "location": "New York, NY; San Francisco, CA",
    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4735665005",
+   "board": "scaleai",
+   "jid": "4735665005",
    "posted": "2026-10-19",
    "found": "2026-10-19",
    "phd": false
@@ -3562,6 +4182,8 @@
    "company": "Salesforce",
    "location": "SF | Bellevue, WA",
    "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911",
+   "board": "",
+   "jid": "c87cc8c3-da35-4f50-9ee0-cc9cac12c4b0",
    "posted": "2026-10-19",
    "found": "2026-10-19",
    "phd": false
@@ -3574,6 +4196,8 @@
    "company": "Salesforce",
    "location": "SF | Bellevue, WA",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911-1",
+   "board": "",
+   "jid": "46965922-9d94-4b6d-9e87-ff3889d5d343",
    "posted": "2026-10-19",
    "found": "2026-10-20",
    "phd": false
@@ -3586,6 +4210,8 @@
    "company": "Palantir",
    "location": "New York, NY | United States",
    "url": "https://jobs.lever.co/palantir/da774f81-c98c-4dcf-9b9c-949fd7d90a13",
+   "board": "palantir",
+   "jid": "da774f81-c98c-4dcf-9b9c-949fd7d90a13",
    "posted": "2026-10-19",
    "found": "2026-10-19",
    "phd": false
@@ -3598,6 +4224,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557043740",
+   "board": "",
+   "jid": "9a83a82e-0789-4e56-8944-40f3428f8630",
    "posted": "2026-10-19",
    "found": "2026-10-19",
    "phd": false
@@ -3610,6 +4238,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557043754",
+   "board": "",
+   "jid": "a6a45fbf-b6a2-4f6b-8387-744c60b29d18",
    "posted": "2026-10-19",
    "found": "2026-10-24",
    "phd": false
@@ -3622,6 +4252,8 @@
    "company": "Meta",
    "location": "Burlingame, CA | Menlo Park, CA",
    "url": "https://www.metacareers.com/jobs/1584033410435097",
+   "board": "",
+   "jid": "f6f20555-4a84-437d-b1a6-7fd9a56e0046",
    "posted": "2026-10-19",
    "found": "2026-10-19",
    "phd": false
@@ -3634,6 +4266,8 @@
    "company": "Meta",
    "location": "Burlingame, CA | Menlo Park, CA",
    "url": "https://www.metacareers.com/jobs/4455569504707135",
+   "board": "",
+   "jid": "abd48bad-7181-4021-98c1-4b911cecfb7c",
    "posted": "2026-10-19",
    "found": "2026-10-19",
    "phd": false
@@ -3646,6 +4280,8 @@
    "company": "Meta",
    "location": "Sunnyvale, CA",
    "url": "https://www.metacareers.com/jobs/1851348099357899",
+   "board": "",
+   "jid": "96db4785-95a0-4cfc-8f96-5a0905a25309",
    "posted": "2026-10-19",
    "found": "2026-10-19",
    "phd": false
@@ -3658,6 +4294,8 @@
    "company": "Meta",
    "location": "Redmond, WA",
    "url": "https://www.metacareers.com/jobs/2105411693413958",
+   "board": "",
+   "jid": "a889da3c-0293-4e84-82f0-2a1461d9ef61",
    "posted": "2026-10-19",
    "found": "2026-10-19",
    "phd": false
@@ -3670,6 +4308,8 @@
    "company": "Meta",
    "location": "Redmond, WA",
    "url": "https://www.metacareers.com/jobs/4723409617931131",
+   "board": "",
+   "jid": "25f07d22-2f89-46ac-9f25-c3134e08b023",
    "posted": "2026-10-19",
    "found": "2026-10-19",
    "phd": true
@@ -3682,6 +4322,8 @@
    "company": "DoorDash",
    "location": "Sunnyvale, CA",
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8273965",
+   "board": "doordashusa",
+   "jid": "8273965",
    "posted": "2026-10-19",
    "found": "2026-10-22",
    "phd": true
@@ -3694,6 +4336,8 @@
    "company": "Braze",
    "location": "New York City",
    "url": "https://job-boards.greenhouse.io/braze/jobs/8301086",
+   "board": "braze",
+   "jid": "8301086",
    "posted": "2026-10-19",
    "found": "2026-11-29",
    "phd": false
@@ -3706,6 +4350,8 @@
    "company": "Anduril",
    "location": "Costa Mesa, California, United States; Quincy, Massachusetts, United States",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5268689007?gh_jid=5268689007",
+   "board": "andurilindustries",
+   "jid": "5268689007",
    "posted": "2026-10-19",
    "found": "2026-10-19",
    "phd": false
@@ -3718,6 +4364,8 @@
    "company": "Anduril",
    "location": "Costa Mesa, California, United States",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5268736007?gh_jid=5268736007",
+   "board": "andurilindustries",
+   "jid": "5268736007",
    "posted": "2026-10-19",
    "found": "2026-10-19",
    "phd": false
@@ -3730,6 +4378,8 @@
    "company": "Anduril",
    "location": "Costa Mesa, California, United States",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5268752007?gh_jid=5268752007",
+   "board": "andurilindustries",
+   "jid": "5268752007",
    "posted": "2026-10-19",
    "found": "2026-10-19",
    "phd": false
@@ -3742,6 +4392,8 @@
    "company": "Adobe",
    "location": "San Jose, CA",
    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---AI---Architecture_R172998",
+   "board": "",
+   "jid": "31ee782b-3421-455d-9cc1-e5c1fc84b692",
    "posted": "2026-10-19",
    "found": "2026-10-23",
    "phd": false
@@ -3754,6 +4406,8 @@
    "company": "TikTok",
    "location": "San Jose, CA",
    "url": "https://lifeattiktok.com/search/7673636206961641781",
+   "board": "",
+   "jid": "c6cf89af-fd3e-48e3-b886-b14efade21e6",
    "posted": "2026-10-16",
    "found": "2026-10-16",
    "phd": false
@@ -3766,6 +4420,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557041731",
+   "board": "",
+   "jid": "07e0bf88-e6fa-4fba-b37a-bcd7c39532ea",
    "posted": "2026-10-16",
    "found": "2026-10-16",
    "phd": false
@@ -3778,6 +4434,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA | NYC",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557042156",
+   "board": "",
+   "jid": "f33e2c12-8c3e-48b4-9cb5-8e6a6b1a22ff",
    "posted": "2026-10-16",
    "found": "2026-10-16",
    "phd": false
@@ -3790,6 +4448,8 @@
    "company": "Microsoft",
    "location": "Cambridge, MA | NYC",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557042145",
+   "board": "",
+   "jid": "5771f38d-2069-4503-b8b4-3e17a6228ede",
    "posted": "2026-10-16",
    "found": "2026-10-16",
    "phd": false
@@ -3802,6 +4462,8 @@
    "company": "Meta",
    "location": "Redmond, WA",
    "url": "https://www.metacareers.com/jobs/1141752241867684",
+   "board": "",
+   "jid": "d406eb27-7b16-48d4-a6b9-5dc91655644c",
    "posted": "2026-10-16",
    "found": "2026-10-16",
    "phd": false
@@ -3814,6 +4476,8 @@
    "company": "Meta",
    "location": "Menlo Park, CA",
    "url": "https://www.metacareers.com/jobs/4536253699919879",
+   "board": "",
+   "jid": "c72ef85b-a00c-46b0-86b5-08d0b3e8e75d",
    "posted": "2026-10-16",
    "found": "2026-10-16",
    "phd": false
@@ -3826,6 +4490,8 @@
    "company": "TikTok",
    "location": "San Diego, CA",
    "url": "https://lifeattiktok.com/search/7696664743112788277",
+   "board": "",
+   "jid": "9425b93f-c2dd-40f3-8335-c8ee684f4bf8",
    "posted": "2026-10-15",
    "found": "2026-10-15",
    "phd": false
@@ -3838,6 +4504,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA | Mountain View, CA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557027387",
+   "board": "",
+   "jid": "2f809092-b7fc-460f-a4e3-0bb90bdac60b",
    "posted": "2026-10-15",
    "found": "2026-10-15",
    "phd": false
@@ -3850,6 +4518,8 @@
    "company": "Meta",
    "location": "Sunnyvale, CA",
    "url": "https://www.metacareers.com/jobs/1624891432439039",
+   "board": "",
+   "jid": "145ea10f-04ec-4b67-829b-db26a57c67cd",
    "posted": "2026-10-15",
    "found": "2026-10-16",
    "phd": false
@@ -3862,6 +4532,8 @@
    "company": "Duolingo",
    "location": "Pittsburgh, PA; New York, NY",
    "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8893030002",
+   "board": "duolingounirecruitment",
+   "jid": "8893030002",
    "posted": "2026-10-15",
    "found": "2026-12-06",
    "phd": true
@@ -3874,6 +4546,8 @@
    "company": "Duolingo",
    "location": "New York, NY; Pittsburgh, PA",
    "url": "https://careers.duolingo.com/jobs/8888848002?gh_jid=8888848002",
+   "board": "duolingo",
+   "jid": "8888848002",
    "posted": "2026-10-15",
    "found": "2026-10-15",
    "phd": true
@@ -3886,6 +4560,8 @@
    "company": "TikTok",
    "location": "Seattle, WA",
    "url": "https://lifeattiktok.com/search/7694357619162532149",
+   "board": "",
+   "jid": "82b6632f-b168-481a-8a24-958666999060",
    "posted": "2026-10-14",
    "found": "2026-10-14",
    "phd": false
@@ -3898,6 +4574,8 @@
    "company": "TikTok",
    "location": "Seattle, WA",
    "url": "https://lifeattiktok.com/search/7694360101507762485",
+   "board": "",
+   "jid": "b7a2ad59-b10e-44b4-bc5c-53410f04e335",
    "posted": "2026-10-14",
    "found": "2026-10-15",
    "phd": false
@@ -3910,6 +4588,8 @@
    "company": "TikTok",
    "location": "Seattle, WA",
    "url": "https://lifeattiktok.com/search/7694362230074673461",
+   "board": "",
+   "jid": "6a52bbeb-8e4d-4bdc-a47d-146909ee1af7",
    "posted": "2026-10-14",
    "found": "2026-10-15",
    "phd": false
@@ -3922,6 +4602,8 @@
    "company": "TikTok",
    "location": "Seattle, WA",
    "url": "https://lifeattiktok.com/search/7694360097210861829",
+   "board": "",
+   "jid": "e8eec34a-bd13-454c-b322-cab784a820fa",
    "posted": "2026-10-14",
    "found": "2026-10-15",
    "phd": false
@@ -3934,6 +4616,8 @@
    "company": "TikTok",
    "location": "Seattle, WA",
    "url": "https://lifeattiktok.com/search/7679220954338494773",
+   "board": "",
+   "jid": "d55e2c80-cc43-4f0d-b77b-2bb8884e57b0",
    "posted": "2026-10-14",
    "found": "2026-10-15",
    "phd": false
@@ -3946,6 +4630,8 @@
    "company": "TikTok",
    "location": "Seattle, WA",
    "url": "https://lifeattiktok.com/search/7694362229701069109",
+   "board": "",
+   "jid": "5dc52d6c-5a68-444c-93ad-dada1108efae",
    "posted": "2026-10-14",
    "found": "2026-10-15",
    "phd": false
@@ -3958,6 +4644,8 @@
    "company": "Snap",
    "location": "LA",
    "url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/XMLNAME-2027-Generative-Media-Researc_R0047179",
+   "board": "",
+   "jid": "f04054a0-44e5-4124-8d75-b21d9ccaed4b",
    "posted": "2026-10-14",
    "found": "2026-10-15",
    "phd": false
@@ -3970,6 +4658,8 @@
    "company": "Skydio",
    "location": "Hayward, California, United States | United States",
    "url": "https://jobs.ashbyhq.com/skydio/6e76d5fa-981e-4986-955b-602aa6ddcb1b",
+   "board": "Skydio",
+   "jid": "6e76d5fa-981e-4986-955b-602aa6ddcb1b",
    "posted": "2026-10-14",
    "found": "2026-12-06",
    "phd": false
@@ -3982,6 +4672,8 @@
    "company": "Microsoft",
    "location": "Cambridge, MA | Redmond, WA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557040502",
+   "board": "",
+   "jid": "a1c55b73-73c9-45c2-955d-be598673876c",
    "posted": "2026-10-14",
    "found": "2026-10-14",
    "phd": false
@@ -3994,6 +4686,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557041012",
+   "board": "",
+   "jid": "92c6c447-d7fb-4cd9-9aa9-9cfbf26ab161",
    "posted": "2026-10-14",
    "found": "2026-10-15",
    "phd": false
@@ -4006,6 +4700,8 @@
    "company": "Meta",
    "location": "Sunnyvale, CA",
    "url": "https://www.metacareers.com/jobs/2773227806411499",
+   "board": "",
+   "jid": "0e475b18-f88f-4d64-85ff-cdf2f7c6190c",
    "posted": "2026-10-14",
    "found": "2026-10-15",
    "phd": false
@@ -4018,6 +4714,8 @@
    "company": "Figure AI",
    "location": "San Jose, CA",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4722086006",
+   "board": "figureai",
+   "jid": "4722086006",
    "posted": "2026-10-14",
    "found": "2026-10-14",
    "phd": false
@@ -4030,6 +4728,8 @@
    "company": "Anduril",
    "location": "Costa Mesa, California, United States",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5257709007?gh_jid=5257709007",
+   "board": "andurilindustries",
+   "jid": "5257709007",
    "posted": "2026-10-14",
    "found": "2026-10-14",
    "phd": false
@@ -4042,6 +4742,8 @@
    "company": "Waymo",
    "location": "Mountain View, CA, USA",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8279620",
+   "board": "waymo",
+   "jid": "8279620",
    "posted": "2026-10-13",
    "found": "2026-10-14",
    "phd": true
@@ -4054,6 +4756,8 @@
    "company": "Skydio",
    "location": "San Mateo, California, United States | United States | Remote",
    "url": "https://jobs.ashbyhq.com/skydio/79fdda46-4ff5-42c7-b208-55f2084cdb8c",
+   "board": "Skydio",
+   "jid": "79fdda46-4ff5-42c7-b208-55f2084cdb8c",
    "posted": "2026-10-13",
    "found": "2026-12-06",
    "phd": false
@@ -4066,6 +4770,8 @@
    "company": "Netflix",
    "location": "Los Gatos,California,United States of America",
    "url": "https://explore.jobs.netflix.net/careers/job/790318904468",
+   "board": "",
+   "jid": "JR42989",
    "posted": "2026-10-13",
    "found": "2026-10-19",
    "phd": false
@@ -4078,6 +4784,8 @@
    "company": "NVIDIA",
    "location": "Santa Clara, CA",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Sparse-Linear-Algebra-Libraries-Intern---Summer-2027_JR2027429",
+   "board": "",
+   "jid": "41449f01-bdeb-458c-9422-d62de8a1f245",
    "posted": "2026-10-13",
    "found": "2026-11-29",
    "phd": false
@@ -4090,6 +4798,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557039243",
+   "board": "",
+   "jid": "3bd2d84e-91bd-4fff-98d3-0336ba44f6d0",
    "posted": "2026-10-13",
    "found": "2026-10-13",
    "phd": false
@@ -4102,6 +4812,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557040344",
+   "board": "",
+   "jid": "aa14d682-dee4-485b-afd9-989398c047be",
    "posted": "2026-10-13",
    "found": "2026-10-14",
    "phd": false
@@ -4114,6 +4826,8 @@
    "company": "Microsoft",
    "location": "Cambridge, MA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557040333",
+   "board": "",
+   "jid": "88c5a395-c548-42ca-a91a-698827c2c32c",
    "posted": "2026-10-13",
    "found": "2026-10-14",
    "phd": false
@@ -4126,6 +4840,8 @@
    "company": "Meta",
    "location": "Sunnyvale, CA",
    "url": "https://www.metacareers.com/jobs/2988199118196184",
+   "board": "",
+   "jid": "7084a49e-3850-40ca-983c-00543e76c91a",
    "posted": "2026-10-13",
    "found": "2026-10-14",
    "phd": false
@@ -4138,6 +4854,8 @@
    "company": "Meta",
    "location": "Redmond, WA | Sunnyvale, CA",
    "url": "https://www.metacareers.com/jobs/1139865145249047",
+   "board": "",
+   "jid": "f2895a6a-273a-415c-b0e0-977de7af90e6",
    "posted": "2026-10-13",
    "found": "2026-10-14",
    "phd": false
@@ -4150,6 +4868,8 @@
    "company": "Meta",
    "location": "Burlingame, CA | Redmond, WA | Sunnyvale, CA",
    "url": "https://www.metacareers.com/jobs/1839680137188723",
+   "board": "",
+   "jid": "d6a59007-c376-4c64-b058-0ba8d130fb04",
    "posted": "2026-10-13",
    "found": "2026-10-14",
    "phd": false
@@ -4162,6 +4882,8 @@
    "company": "Meta",
    "location": "Menlo Park, CA",
    "url": "https://www.metacareers.com/jobs/1062032900196411",
+   "board": "",
+   "jid": "f891cd20-6938-4a8d-8079-4f5f42c0048e",
    "posted": "2026-10-13",
    "found": "2026-10-14",
    "phd": false
@@ -4174,6 +4896,8 @@
    "company": "Meta",
    "location": "Redmond, WA | Sunnyvale, CA",
    "url": "https://www.metacareers.com/jobs/2067000203934229",
+   "board": "",
+   "jid": "16f3944c-2006-402c-b670-5e04679732c3",
    "posted": "2026-10-13",
    "found": "2026-10-14",
    "phd": false
@@ -4186,6 +4910,8 @@
    "company": "Meta",
    "location": "Menlo Park, CA",
    "url": "https://www.metacareers.com/jobs/1866761794487684",
+   "board": "",
+   "jid": "074d9b09-f0c7-418f-b609-8f4b443a2fea",
    "posted": "2026-10-13",
    "found": "2026-10-14",
    "phd": false
@@ -4198,6 +4924,8 @@
    "company": "Anduril",
    "location": "Costa Mesa, California, United States",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5265158007?gh_jid=5265158007",
+   "board": "andurilindustries",
+   "jid": "5265158007",
    "posted": "2026-10-13",
    "found": "2026-10-14",
    "phd": false
@@ -4210,6 +4938,8 @@
    "company": "Meta",
    "location": "Redmond, WA",
    "url": "https://www.metacareers.com/jobs/2586686598441521",
+   "board": "",
+   "jid": "64637111-fb7f-4295-8b83-7b7151491131",
    "posted": "2026-10-12",
    "found": "2026-10-13",
    "phd": false
@@ -4222,6 +4952,8 @@
    "company": "Hex",
    "location": "San Francisco | United States | Remote",
    "url": "https://jobs.ashbyhq.com/hex/f2562cd7-abf2-434b-85ff-0a5016fbf0d6",
+   "board": "hex",
+   "jid": "f2562cd7-abf2-434b-85ff-0a5016fbf0d6",
    "posted": "2026-10-12",
    "found": "2026-12-06",
    "phd": false
@@ -4234,6 +4966,8 @@
    "company": "Tesla",
    "location": "Palo Alto, CA",
    "url": "https://www.tesla.com/careers/search/job/286261",
+   "board": "",
+   "jid": "065e5232-bc79-44a9-ad83-20b9e3e240b2",
    "posted": "2026-10-09",
    "found": "2026-10-29",
    "phd": false
@@ -4246,6 +4980,8 @@
    "company": "NVIDIA",
    "location": "Santa Clara, CA",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--World-Models-and-Synthetic-Data-for-Autonomous-Driving---Summer-2027_JR2026839-1",
+   "board": "",
+   "jid": "dcc47656-238c-4190-a9a0-2dba499a3a07",
    "posted": "2026-10-09",
    "found": "2026-11-29",
    "phd": false
@@ -4258,6 +4994,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557037649",
+   "board": "",
+   "jid": "2388f5c0-f4ed-4f97-a130-7d2b82020b8f",
    "posted": "2026-10-09",
    "found": "2026-10-09",
    "phd": false
@@ -4270,6 +5008,8 @@
    "company": "Meta",
    "location": "Burlingame, CA | Redmond, WA",
    "url": "https://www.metacareers.com/jobs/2211974449401350",
+   "board": "",
+   "jid": "babf8103-ce88-446d-ae83-d600bf03ebdc",
    "posted": "2026-10-09",
    "found": "2026-10-09",
    "phd": false
@@ -4282,6 +5022,8 @@
    "company": "Meta",
    "location": "Redmond, WA",
    "url": "https://www.metacareers.com/jobs/1674394627579563",
+   "board": "",
+   "jid": "87c12d78-b4ea-404f-bbdb-ed520fbd0363",
    "posted": "2026-10-09",
    "found": "2026-10-09",
    "phd": false
@@ -4294,6 +5036,8 @@
    "company": "Coinbase",
    "location": "Hybrid - New York, NY",
    "url": "https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510",
+   "board": "coinbase",
+   "jid": "8175510",
    "posted": "2026-10-09",
    "found": "2026-10-09",
    "phd": false
@@ -4306,6 +5050,8 @@
    "company": "Affirm",
    "location": "San Francisco, California, United States",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8011375003",
+   "board": "affirm",
+   "jid": "8011375003",
    "posted": "2026-10-09",
    "found": "2026-10-09",
    "phd": false
@@ -4318,6 +5064,8 @@
    "company": "Waymo",
    "location": "Mountain View, CA, USA",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8262154",
+   "board": "waymo",
+   "jid": "8262154",
    "posted": "2026-10-08",
    "found": "2026-10-08",
    "phd": true
@@ -4330,6 +5078,8 @@
    "company": "Waymo",
    "location": "Mountain View, CA, USA",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8265173",
+   "board": "waymo",
+   "jid": "8265173",
    "posted": "2026-10-08",
    "found": "2026-12-06",
    "phd": true
@@ -4342,6 +5092,8 @@
    "company": "Tesla",
    "location": "Palo Alto, CA | Austin, TX",
    "url": "https://www.tesla.com/careers/search/job/286085",
+   "board": "",
+   "jid": "433f257b-7e1a-4be0-a120-7ade784bff78",
    "posted": "2026-10-08",
    "found": "2026-10-08",
    "phd": false
@@ -4354,6 +5106,8 @@
    "company": "Roblox",
    "location": "San Mateo, CA, United States",
    "url": "https://careers.roblox.com/jobs/8242621?gh_jid=8242621",
+   "board": "roblox",
+   "jid": "8242621",
    "posted": "2026-10-08",
    "found": "2026-10-08",
    "phd": true
@@ -4366,6 +5120,8 @@
    "company": "Roblox",
    "location": "San Mateo, CA, United States",
    "url": "https://careers.roblox.com/jobs/8242619?gh_jid=8242619",
+   "board": "roblox",
+   "jid": "8242619",
    "posted": "2026-10-08",
    "found": "2026-10-08",
    "phd": true
@@ -4378,6 +5134,8 @@
    "company": "Pinterest",
    "location": "San Francisco, CA, US; Remote, US",
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8214788",
+   "board": "pinterest",
+   "jid": "8214788",
    "posted": "2026-10-08",
    "found": "2026-10-08",
    "phd": false
@@ -4390,6 +5148,8 @@
    "company": "NVIDIA",
    "location": "Santa Clara, CA",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--Spatial-Intelligence---Summer-2027_JR2027305",
+   "board": "",
+   "jid": "453db16f-11ff-4cf7-85fb-5f41453a4483",
    "posted": "2026-10-08",
    "found": "2026-11-29",
    "phd": false
@@ -4402,6 +5162,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557027378",
+   "board": "",
+   "jid": "b217e2af-9105-4579-b5e6-4e5e7a8bd904",
    "posted": "2026-10-08",
    "found": "2026-10-09",
    "phd": false
@@ -4414,6 +5176,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557027326",
+   "board": "",
+   "jid": "73991760-c68e-4b47-874e-ec12e4f7e356",
    "posted": "2026-10-08",
    "found": "2026-10-09",
    "phd": false
@@ -4426,6 +5190,8 @@
    "company": "DoorDash",
    "location": " San Francisco, CA; Sunnyvale, CA",
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8263774",
+   "board": "doordashusa",
+   "jid": "8263774",
    "posted": "2026-10-08",
    "found": "2026-10-08",
    "phd": false
@@ -4438,6 +5204,8 @@
    "company": "Waymo",
    "location": "Mountain View, CA, USA",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8257801",
+   "board": "waymo",
+   "jid": "8257801",
    "posted": "2026-10-07",
    "found": "2026-12-06",
    "phd": true
@@ -4450,6 +5218,8 @@
    "company": "Salesforce",
    "location": "Palo Alto, CA | Seattle, WA",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---Tableau-Research_JR363252-1",
+   "board": "",
+   "jid": "69466e79-6419-41e0-9f96-b3560e811b54",
    "posted": "2026-10-07",
    "found": "2026-10-08",
    "phd": false
@@ -4462,6 +5232,8 @@
    "company": "Salesforce",
    "location": "Palo Alto, CA | Seattle, WA",
    "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---Palo-Alto/Summer-2027-Intern---Tableau-Research_JR363252",
+   "board": "",
+   "jid": "59e8e5c0-e495-4bf8-b281-4b11abaa4653",
    "posted": "2026-10-07",
    "found": "2026-10-08",
    "phd": false
@@ -4474,6 +5246,8 @@
    "company": "NVIDIA",
    "location": "Santa Clara, CA",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--AI-Aided-Engineering---2027_JR2026940",
+   "board": "",
+   "jid": "03d5a8d4-9286-47ee-8f02-5ab44a800d4e",
    "posted": "2026-10-07",
    "found": "2026-11-29",
    "phd": true
@@ -4486,6 +5260,8 @@
    "company": "Meta",
    "location": "Menlo Park, CA",
    "url": "https://www.metacareers.com/jobs/929757023499411",
+   "board": "",
+   "jid": "bb6a3336-da15-4b50-b989-9e84766d0e86",
    "posted": "2026-10-07",
    "found": "2026-10-07",
    "phd": false
@@ -4498,21 +5274,11 @@
    "company": "Amazon",
    "location": "Redmond, Washington, USA",
    "url": "https://www.amazon.jobs/en/jobs/10571374/software-development-engineer-embedded-systems-intern-amazon-leo-summer-2027-usa",
+   "board": "",
+   "jid": "10571374",
    "posted": "2026-10-07",
    "found": "2026-10-07",
    "phd": false
-  },
-  {
-   "id": "668c944ca37dec17",
-   "pri": "California",
-   "src": "greenhouse",
-   "title": "AI/ML PhD Intern (Summer 2027)",
-   "company": "Sigma Computing",
-   "location": "San Francisco, CA",
-   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7861424003",
-   "posted": "2026-10-06",
-   "found": "2026-12-06",
-   "phd": true
   },
   {
    "id": "adca4998f01afade",
@@ -4522,6 +5288,22 @@
    "company": "Sigma Computing",
    "location": "New York, New York",
    "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8015269003",
+   "board": "sigmacomputing",
+   "jid": "8015269003",
+   "posted": "2026-10-06",
+   "found": "2026-12-06",
+   "phd": true
+  },
+  {
+   "id": "668c944ca37dec17",
+   "pri": "California",
+   "src": "greenhouse",
+   "title": "AI/ML PhD Intern (Summer 2027)",
+   "company": "Sigma Computing",
+   "location": "San Francisco, CA",
+   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7861424003",
+   "board": "sigmacomputing",
+   "jid": "7861424003",
    "posted": "2026-10-06",
    "found": "2026-12-06",
    "phd": true
@@ -4534,6 +5316,8 @@
    "company": "Meta",
    "location": "Seattle, WA | Menlo Park, CA | NYC | Bellevue, WA",
    "url": "https://www.metacareers.com/jobs/1952991802037374",
+   "board": "",
+   "jid": "913185e4-c0b8-46bb-add7-d4de9eb77339",
    "posted": "2026-10-06",
    "found": "2026-10-06",
    "phd": false
@@ -4546,6 +5330,8 @@
    "company": "Meta",
    "location": "Menlo Park, CA | NYC",
    "url": "https://www.metacareers.com/jobs/1633096478817942",
+   "board": "",
+   "jid": "7f1252c2-2dd8-4334-9c9c-8ace10b21273",
    "posted": "2026-10-06",
    "found": "2026-10-06",
    "phd": false
@@ -4558,6 +5344,8 @@
    "company": "Meta",
    "location": "Seattle, WA | Burlingame, CA | Redmond, WA | Menlo Park, CA | NYC | Bellevue, WA | Sunnyvale, CA",
    "url": "https://www.metacareers.com/jobs/2180490782513668",
+   "board": "",
+   "jid": "e458bd10-4f0d-449d-9f51-dcb595087eb9",
    "posted": "2026-10-06",
    "found": "2026-10-06",
    "phd": false
@@ -4570,6 +5358,8 @@
    "company": "Lyft",
    "location": "San Francisco, CA",
    "url": "https://app.careerpuck.com/job-board/lyft/job/8817974002?gh_jid=8817974002",
+   "board": "Lyft",
+   "jid": "8817974002",
    "posted": "2026-10-06",
    "found": "2026-10-06",
    "phd": true
@@ -4582,6 +5372,8 @@
    "company": "Waymo",
    "location": "Mountain View, CA, USA",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8257205",
+   "board": "waymo",
+   "jid": "8257205",
    "posted": "2026-10-05",
    "found": "2026-10-05",
    "phd": true
@@ -4594,6 +5386,8 @@
    "company": "Tesla",
    "location": "Palo Alto, CA",
    "url": "https://www.tesla.com/careers/search/job/285797",
+   "board": "",
+   "jid": "3dd4ed62-80e7-46c2-8715-1c3475c26f4f",
    "posted": "2026-10-05",
    "found": "2026-10-06",
    "phd": false
@@ -4606,6 +5400,8 @@
    "company": "NVIDIA",
    "location": "Remote in USA | Santa Clara, CA",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--Efficient-Deep-Learning---2027_JR2025478",
+   "board": "",
+   "jid": "eaae45a5-af50-478c-8625-bd6b63b17181",
    "posted": "2026-10-05",
    "found": "2026-11-29",
    "phd": false
@@ -4618,6 +5414,8 @@
    "company": "Figma",
    "location": "San Francisco, CA \u2022 New York, NY",
    "url": "https://boards.greenhouse.io/figma/jobs/6207801004?gh_jid=6207801004",
+   "board": "figma",
+   "jid": "6207801004",
    "posted": "2026-10-05",
    "found": "2026-10-05",
    "phd": true
@@ -4630,6 +5428,8 @@
    "company": "Cloudflare",
    "location": "In-Office",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8245197?gh_jid=8245197",
+   "board": "Cloudflare",
+   "jid": "8245197",
    "posted": "2026-10-05",
    "found": "2026-10-06",
    "phd": false
@@ -4642,6 +5442,8 @@
    "company": "Cloudflare",
    "location": "In-Office",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8245211?gh_jid=8245211",
+   "board": "Cloudflare",
+   "jid": "8245211",
    "posted": "2026-10-05",
    "found": "2026-10-06",
    "phd": false
@@ -4654,6 +5456,8 @@
    "company": "Atlassian",
    "location": "Seattle, WA",
    "url": "https://campus-americas.icims.com/jobs/26272/data-engineer-intern%2c-2027-summer-u.s./job",
+   "board": "",
+   "jid": "2d3cd1b8-063f-41a1-a9ba-c834e3114c68",
    "posted": "2026-10-05",
    "found": "2026-10-06",
    "phd": false
@@ -4666,6 +5470,8 @@
    "company": "Anduril",
    "location": "Ashville, Ohio, United States; Costa Mesa, California, United States; Irvine, California, United States; Quonset, Rhode Island, United States; Santa Ana, California, United States",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5257674007?gh_jid=5257674007",
+   "board": "andurilindustries",
+   "jid": "5257674007",
    "posted": "2026-10-05",
    "found": "2026-10-06",
    "phd": false
@@ -4678,6 +5484,8 @@
    "company": "Anduril",
    "location": "Costa Mesa, California, United States",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5257682007?gh_jid=5257682007",
+   "board": "andurilindustries",
+   "jid": "5257682007",
    "posted": "2026-10-05",
    "found": "2026-10-06",
    "phd": false
@@ -4690,6 +5498,8 @@
    "company": "Anduril",
    "location": "Boston, Massachusetts, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Reston, Virginia, United States; Seattle, Washington, United States",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5257690007?gh_jid=5257690007",
+   "board": "andurilindustries",
+   "jid": "5257690007",
    "posted": "2026-10-05",
    "found": "2026-10-06",
    "phd": false
@@ -4702,6 +5512,8 @@
    "company": "Adobe",
    "location": "Cambridge, MA | Seattle, WA | College Park, MD | SF | San Jose, CA | NYC",
    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Applied-and-Research-Scientist-Engineer_R172064",
+   "board": "",
+   "jid": "f9901050-1d31-45ee-b404-d04b7838e9c6",
    "posted": "2026-10-05",
    "found": "2026-10-06",
    "phd": false
@@ -4714,6 +5526,8 @@
    "company": "NVIDIA",
    "location": "California | Santa Clara, CA",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Embodied-and-Agentic-AI---2027_JR2025792",
+   "board": "",
+   "jid": "0c8d5691-6532-406a-8a25-f4032b51809e",
    "posted": "2026-10-02",
    "found": "2026-11-29",
    "phd": true
@@ -4726,6 +5540,8 @@
    "company": "Anduril",
    "location": "Ashville, Ohio, United States; Costa Mesa, California, United States",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5255593007?gh_jid=5255593007",
+   "board": "andurilindustries",
+   "jid": "5255593007",
    "posted": "2026-10-02",
    "found": "2026-10-02",
    "phd": false
@@ -4738,6 +5554,8 @@
    "company": "Amazon",
    "location": "Seattle, Washington, USA",
    "url": "https://www.amazon.jobs/en/jobs/10567914/software-development-engineer-intern-embedded-systems-summer-2027-usa",
+   "board": "",
+   "jid": "10567914",
    "posted": "2026-10-02",
    "found": "2026-10-02",
    "phd": false
@@ -4750,6 +5568,8 @@
    "company": "Affirm",
    "location": "San Francisco, California, United States",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8008645003",
+   "board": "affirm",
+   "jid": "8008645003",
    "posted": "2026-10-02",
    "found": "2026-10-02",
    "phd": false
@@ -4762,6 +5582,8 @@
    "company": "Affirm",
    "location": "San Francisco, California, United States",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8011590003",
+   "board": "affirm",
+   "jid": "8011590003",
    "posted": "2026-10-02",
    "found": "2026-10-02",
    "phd": false
@@ -4774,6 +5596,8 @@
    "company": "Waymo",
    "location": "Mountain View, CA, USA",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8243556",
+   "board": "waymo",
+   "jid": "8243556",
    "posted": "2026-10-01",
    "found": "2026-10-01",
    "phd": true
@@ -4786,6 +5610,8 @@
    "company": "Tesla",
    "location": "Fremont, CA",
    "url": "https://www.tesla.com/careers/search/job/285179",
+   "board": "",
+   "jid": "080ae983-f3c6-404a-9df2-ba7e7c54506e",
    "posted": "2026-10-01",
    "found": "2026-10-01",
    "phd": false
@@ -4798,6 +5624,8 @@
    "company": "Tesla",
    "location": "Fremont, CA",
    "url": "https://www.tesla.com/careers/search/job/285291",
+   "board": "",
+   "jid": "df5171fa-1ddf-43a0-ad02-00788d2705f3",
    "posted": "2026-10-01",
    "found": "2026-10-01",
    "phd": false
@@ -4810,6 +5638,8 @@
    "company": "Stripe",
    "location": "New York, Seattle, South San Francisco HQ",
    "url": "https://stripe.com/jobs/search?gh_jid=8194291",
+   "board": "stripe",
+   "jid": "8194291",
    "posted": "2026-10-01",
    "found": "2026-10-01",
    "phd": false
@@ -4822,6 +5652,8 @@
    "company": "Stripe",
    "location": "New York, Seattle, South San Francisco HQ",
    "url": "https://stripe.com/jobs/search?gh_jid=8194283",
+   "board": "stripe",
+   "jid": "8194283",
    "posted": "2026-10-01",
    "found": "2026-10-01",
    "phd": true
@@ -4834,6 +5666,8 @@
    "company": "Pinterest",
    "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US",
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138097",
+   "board": "pinterest",
+   "jid": "8138097",
    "posted": "2026-10-01",
    "found": "2026-10-01",
    "phd": false
@@ -4846,6 +5680,8 @@
    "company": "Pinterest",
    "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US",
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138090",
+   "board": "pinterest",
+   "jid": "8138090",
    "posted": "2026-10-01",
    "found": "2026-10-01",
    "phd": false
@@ -4858,6 +5694,8 @@
    "company": "Pinterest",
    "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US",
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140169",
+   "board": "pinterest",
+   "jid": "8140169",
    "posted": "2026-10-01",
    "found": "2026-10-01",
    "phd": true
@@ -4870,6 +5708,8 @@
    "company": "Pinterest",
    "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US",
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140140",
+   "board": "pinterest",
+   "jid": "8140140",
    "posted": "2026-10-01",
    "found": "2026-10-01",
    "phd": true
@@ -4882,6 +5722,8 @@
    "company": "Pinterest",
    "location": "Toronto, ON, CA",
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138039",
+   "board": "pinterest",
+   "jid": "8138039",
    "posted": "2026-10-01",
    "found": "2026-10-01",
    "phd": false
@@ -4894,6 +5736,8 @@
    "company": "Pinterest",
    "location": "Remote, US; San Francisco, CA, US; Seattle, WA, US; New York, NY, US",
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140217",
+   "board": "pinterest",
+   "jid": "8140217",
    "posted": "2026-10-01",
    "found": "2026-10-01",
    "phd": false
@@ -4906,6 +5750,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557021663",
+   "board": "",
+   "jid": "d7ab1759-a0d7-497e-a48c-0a4d84524626",
    "posted": "2026-10-01",
    "found": "2026-10-01",
    "phd": false
@@ -4918,6 +5764,8 @@
    "company": "Meta",
    "location": "Menlo Park, CA",
    "url": "https://www.metacareers.com/jobs/1940312740718917",
+   "board": "",
+   "jid": "d08c50c3-35d4-45a8-b1ab-041d0b5a5a3a",
    "posted": "2026-10-01",
    "found": "2026-10-01",
    "phd": false
@@ -4930,6 +5778,8 @@
    "company": "Waymo",
    "location": "Mountain View, CA, USA",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8240198",
+   "board": "waymo",
+   "jid": "8240198",
    "posted": "2026-09-30",
    "found": "2026-09-30",
    "phd": true
@@ -4942,6 +5792,8 @@
    "company": "Tesla",
    "location": "Palo Alto, CA",
    "url": "https://www.tesla.com/careers/search/job/285153",
+   "board": "",
+   "jid": "bc9e8818-9f8f-4083-9d35-d8f57bc2ddfb",
    "posted": "2026-09-30",
    "found": "2026-09-30",
    "phd": false
@@ -4954,6 +5806,8 @@
    "company": "Tesla",
    "location": "Palo Alto, CA",
    "url": "https://www.tesla.com/careers/search/job/284924",
+   "board": "",
+   "jid": "4cfc6f1c-ae9e-447d-8980-a90e98153e86",
    "posted": "2026-09-30",
    "found": "2026-09-30",
    "phd": false
@@ -4966,6 +5820,8 @@
    "company": "Stripe",
    "location": "Seattle, San Francisco",
    "url": "https://stripe.com/jobs/search?gh_jid=8241260",
+   "board": "stripe",
+   "jid": "8241260",
    "posted": "2026-09-30",
    "found": "2026-09-30",
    "phd": false
@@ -4978,6 +5834,8 @@
    "company": "NVIDIA",
    "location": "Santa Clara, CA",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Programming-Systems---2027_JR2025379",
+   "board": "",
+   "jid": "6eed7061-5a5f-4b68-98e6-bdfe0e5d31c2",
    "posted": "2026-09-30",
    "found": "2026-11-29",
    "phd": true
@@ -4990,6 +5848,8 @@
    "company": "Amazon",
    "location": "Seattle, Washington, USA",
    "url": "https://www.amazon.jobs/en/jobs/10565667/software-development-engineer-intern-aws-database-2027-us",
+   "board": "",
+   "jid": "10565667",
    "posted": "2026-09-30",
    "found": "2026-09-30",
    "phd": false
@@ -5002,6 +5862,8 @@
    "company": "Amazon",
    "location": "Seattle, Washington, USA",
    "url": "https://www.amazon.jobs/en/jobs/10564601/2027-applied-science-internship-computer-vision-united-states-phd-student-science-recruiting",
+   "board": "",
+   "jid": "10564601",
    "posted": "2026-09-30",
    "found": "2026-09-30",
    "phd": true
@@ -5014,6 +5876,8 @@
    "company": "Amazon",
    "location": "San Francisco, California, USA",
    "url": "https://www.amazon.jobs/en/jobs/10564600/2027-applied-science-internship-united-states-phd-student-science-recruiting-frontier-ai-robotics-frontier-ai-robotics",
+   "board": "",
+   "jid": "10564600",
    "posted": "2026-09-30",
    "found": "2026-12-06",
    "phd": true
@@ -5026,6 +5890,8 @@
    "company": "Amazon",
    "location": "San Francisco, California, USA",
    "url": "https://www.amazon.jobs/en/jobs/10564599/2027-frontier-ai-robotics-internship-undergraduate-united-states-frontier-ai-robotics-frontier-ai-robotics",
+   "board": "",
+   "jid": "10564599",
    "posted": "2026-09-30",
    "found": "2026-10-22",
    "phd": false
@@ -5038,6 +5904,8 @@
    "company": "Amazon",
    "location": "Seattle, Washington, USA",
    "url": "https://www.amazon.jobs/en/jobs/10564598/2027-applied-science-internship-recommender-systems-information-retrieval-machine-learning-united-states-phd-student-science-recruiting",
+   "board": "",
+   "jid": "10564598",
    "posted": "2026-09-30",
    "found": "2026-09-30",
    "phd": true
@@ -5050,6 +5918,8 @@
    "company": "Amazon",
    "location": "Seattle, Washington, USA",
    "url": "https://www.amazon.jobs/en/jobs/10564597/2027-applied-science-internship-reinforcement-learning-optimization-machine-learning-united-states-phd-student-science-recruiting",
+   "board": "",
+   "jid": "10564597",
    "posted": "2026-09-30",
    "found": "2026-09-30",
    "phd": true
@@ -5062,6 +5932,8 @@
    "company": "Amazon",
    "location": "Seattle, Washington, USA",
    "url": "https://www.amazon.jobs/en/jobs/10564593/2027-applied-science-internship-natural-language-processing-and-speech-technologies-united-states-phd-student-science-recruiting",
+   "board": "",
+   "jid": "10564593",
    "posted": "2026-09-30",
    "found": "2026-12-06",
    "phd": true
@@ -5074,6 +5946,8 @@
    "company": "Amazon",
    "location": "Seattle, Washington, USA",
    "url": "https://www.amazon.jobs/en/jobs/10564589/2027-applied-science-internship-gen-ai-large-language-models-united-states-phd-student-science-recruiting",
+   "board": "",
+   "jid": "10564589",
    "posted": "2026-09-30",
    "found": "2026-12-06",
    "phd": true
@@ -5086,6 +5960,8 @@
    "company": "Amazon",
    "location": "Seattle, Washington, USA",
    "url": "https://www.amazon.jobs/en/jobs/10564586/2027-applied-science-internship-united-states-master-s-student-science-recruiting",
+   "board": "",
+   "jid": "10564586",
    "posted": "2026-09-30",
    "found": "2026-12-06",
    "phd": false
@@ -5098,6 +5974,8 @@
    "company": "Amazon",
    "location": "Seattle, Washington, USA",
    "url": "https://www.amazon.jobs/en/jobs/10564585/2027-summer-applied-science-internship-information-knowledge-management-machine-learning-united-states-phd-student-science-recruiting",
+   "board": "",
+   "jid": "10564585",
    "posted": "2026-09-30",
    "found": "2026-09-30",
    "phd": true
@@ -5110,6 +5988,8 @@
    "company": "Tesla",
    "location": "Palo Alto, CA | Austin, TX",
    "url": "https://www.tesla.com/careers/search/job/285089",
+   "board": "",
+   "jid": "5128ff22-0d67-4cac-b57c-437fd5ab220d",
    "posted": "2026-09-29",
    "found": "2026-09-29",
    "phd": false
@@ -5122,6 +6002,8 @@
    "company": "Tesla",
    "location": "Palo Alto, CA | Austin, TX",
    "url": "https://www.tesla.com/careers/search/job/285120",
+   "board": "",
+   "jid": "fbc605f2-1c14-4f86-b047-d9e7c04be13a",
    "posted": "2026-09-29",
    "found": "2026-09-29",
    "phd": false
@@ -5134,6 +6016,8 @@
    "company": "NVIDIA",
    "location": "Santa Clara, CA",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--AI-Accelerator-Design-and-VLSI---2027_JR2026584-1",
+   "board": "",
+   "jid": "b2b7e2a7-9e82-4ddc-a910-d256f40be96a",
    "posted": "2026-09-29",
    "found": "2026-11-29",
    "phd": true
@@ -5146,6 +6030,8 @@
    "company": "Waymo",
    "location": "Mountain View, CA, USA",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8237997",
+   "board": "waymo",
+   "jid": "8237997",
    "posted": "2026-09-28",
    "found": "2026-09-28",
    "phd": true
@@ -5158,6 +6044,8 @@
    "company": "Lyft",
    "location": "San Francisco, CA",
    "url": "https://app.careerpuck.com/job-board/lyft/job/8843341002?gh_jid=8843341002",
+   "board": "Lyft",
+   "jid": "8843341002",
    "posted": "2026-09-28",
    "found": "2026-09-28",
    "phd": true
@@ -5170,6 +6058,8 @@
    "company": "Tesla",
    "location": "Palo Alto, CA",
    "url": "https://www.tesla.com/careers/search/job/284776",
+   "board": "",
+   "jid": "cf5aad4b-cc25-4bd4-92c7-0ac99a58245e",
    "posted": "2026-09-26",
    "found": "2026-09-26",
    "phd": false
@@ -5182,6 +6072,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557008574",
+   "board": "",
+   "jid": "63fae893-cd8b-4a05-b724-2e6878fb2308",
    "posted": "2026-09-26",
    "found": "2026-10-04",
    "phd": false
@@ -5194,6 +6086,8 @@
    "company": "Waymo",
    "location": "Mountain View, CA, USA",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8227411",
+   "board": "waymo",
+   "jid": "8227411",
    "posted": "2026-09-25",
    "found": "2026-09-25",
    "phd": true
@@ -5206,6 +6100,8 @@
    "company": "Waymo",
    "location": "Mountain View, CA, USA",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8234161",
+   "board": "waymo",
+   "jid": "8234161",
    "posted": "2026-09-25",
    "found": "2026-09-25",
    "phd": true
@@ -5218,6 +6114,8 @@
    "company": "Waymo",
    "location": "Mountain View, CA, USA",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8233746",
+   "board": "waymo",
+   "jid": "8233746",
    "posted": "2026-09-25",
    "found": "2026-09-25",
    "phd": true
@@ -5230,6 +6128,8 @@
    "company": "Waymo",
    "location": "Mountain View, CA, USA ",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8231711",
+   "board": "waymo",
+   "jid": "8231711",
    "posted": "2026-09-25",
    "found": "2026-09-25",
    "phd": true
@@ -5242,6 +6142,8 @@
    "company": "DoorDash",
    "location": "San Francisco, CA;  Sunnyvale, CA ; New York City, NY; Seattle, WA",
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8233953",
+   "board": "doordashusa",
+   "jid": "8233953",
    "posted": "2026-09-25",
    "found": "2026-09-25",
    "phd": true
@@ -5254,6 +6156,8 @@
    "company": "Atlassian",
    "location": "Seattle, WA",
    "url": "https://campus-americas.icims.com/jobs/26271/data-scientist-intern%2c-2027-summer-u.s./job",
+   "board": "",
+   "jid": "799d62f1-1dde-4bfb-83e1-3f4c656bf2d8",
    "posted": "2026-09-25",
    "found": "2026-09-25",
    "phd": false
@@ -5266,6 +6170,8 @@
    "company": "Waymo",
    "location": "Mountain View, CA, USA",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8227640",
+   "board": "waymo",
+   "jid": "8227640",
    "posted": "2026-09-24",
    "found": "2026-09-24",
    "phd": true
@@ -5278,6 +6184,8 @@
    "company": "Tesla",
    "location": "Palo Alto, CA",
    "url": "https://www.tesla.com/careers/search/job/284448",
+   "board": "",
+   "jid": "d0f85828-c8e8-42fb-a47d-3f46e18db9d1",
    "posted": "2026-09-24",
    "found": "2026-09-24",
    "phd": false
@@ -5290,6 +6198,8 @@
    "company": "Ramp",
    "location": "New York, NY (HQ) | USA | Remote",
    "url": "https://jobs.ashbyhq.com/ramp/a13ae586-f4cb-4385-8822-c42b9b54ed74",
+   "board": "ramp",
+   "jid": "a13ae586-f4cb-4385-8822-c42b9b54ed74",
    "posted": "2026-09-24",
    "found": "2026-09-24",
    "phd": false
@@ -5302,6 +6212,8 @@
    "company": "Ramp",
    "location": "New York, NY (HQ) | USA",
    "url": "https://jobs.ashbyhq.com/ramp/fcf118cc-521a-4a62-9d13-945e5b6e3cb8",
+   "board": "ramp",
+   "jid": "fcf118cc-521a-4a62-9d13-945e5b6e3cb8",
    "posted": "2026-09-24",
    "found": "2026-09-24",
    "phd": false
@@ -5314,6 +6226,8 @@
    "company": "Ramp",
    "location": "New York, NY (HQ) | USA | Remote",
    "url": "https://jobs.ashbyhq.com/ramp/b66be397-240b-41a6-9b05-493299b270a9",
+   "board": "ramp",
+   "jid": "b66be397-240b-41a6-9b05-493299b270a9",
    "posted": "2026-09-24",
    "found": "2026-09-24",
    "phd": false
@@ -5326,6 +6240,8 @@
    "company": "Amazon",
    "location": "Seattle, Washington, USA",
    "url": "https://www.amazon.jobs/en/jobs/10559746/software-development-engineer-intern-summer-2027-usa-amazon-dedicated-cloud-adc",
+   "board": "",
+   "jid": "10559746",
    "posted": "2026-09-24",
    "found": "2026-09-24",
    "phd": false
@@ -5338,6 +6254,8 @@
    "company": "NVIDIA",
    "location": "Santa Clara, CA",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Electronic-Design-Automation---2027_JR2026471",
+   "board": "",
+   "jid": "3260a093-278c-48cc-90a4-1e13d6c9d177",
    "posted": "2026-09-23",
    "found": "2026-11-29",
    "phd": false
@@ -5350,6 +6268,8 @@
    "company": "DoorDash",
    "location": "San Francisco, CA;  Sunnyvale, CA ; New York City, NY; Seattle, WA",
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8204111",
+   "board": "doordashusa",
+   "jid": "8204111",
    "posted": "2026-09-23",
    "found": "2026-09-25",
    "phd": false
@@ -5362,6 +6282,8 @@
    "company": "Waymo",
    "location": "San Francisco, CA, USA",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8223735",
+   "board": "waymo",
+   "jid": "8223735",
    "posted": "2026-09-22",
    "found": "2026-09-22",
    "phd": true
@@ -5374,6 +6296,8 @@
    "company": "Waymo",
    "location": "Mountain View, CA, USA; San Francisco, CA, USA",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8221956",
+   "board": "waymo",
+   "jid": "8221956",
    "posted": "2026-09-22",
    "found": "2026-09-22",
    "phd": true
@@ -5386,6 +6310,8 @@
    "company": "Tesla",
    "location": "Palo Alto, CA",
    "url": "https://www.tesla.com/careers/search/job/284275",
+   "board": "",
+   "jid": "74cf1c10-8e9a-4066-a47c-024ca7ecbf4b",
    "posted": "2026-09-22",
    "found": "2026-09-22",
    "phd": false
@@ -5398,6 +6324,8 @@
    "company": "Tesla",
    "location": "Palo Alto, CA",
    "url": "https://www.tesla.com/careers/search/job/284278",
+   "board": "",
+   "jid": "1a1a2a75-10ef-4a52-9850-702ee859dc3d",
    "posted": "2026-09-22",
    "found": "2026-09-22",
    "phd": false
@@ -5410,6 +6338,8 @@
    "company": "Tesla",
    "location": "Palo Alto, CA",
    "url": "https://www.tesla.com/careers/search/job/284436",
+   "board": "",
+   "jid": "d21b7b94-4ec6-4789-9893-f5bcb8a6d2b8",
    "posted": "2026-09-22",
    "found": "2026-09-23",
    "phd": false
@@ -5422,6 +6352,8 @@
    "company": "Rippling",
    "location": "SF",
    "url": "https://ats.rippling.com/rippling/jobs/f9de04c3-e2c5-41f9-8e46-a0684707f89d",
+   "board": "",
+   "jid": "93ae3a0d-e1e0-4d7a-ad67-4adba9311b49",
    "posted": "2026-09-22",
    "found": "2026-09-23",
    "phd": false
@@ -5434,6 +6366,8 @@
    "company": "Rippling",
    "location": "SF",
    "url": "https://ats.rippling.com/rippling/jobs/f255bf03-9173-4c0a-8a18-7cc43c27ded8",
+   "board": "",
+   "jid": "2d6b647d-ac44-4539-b4ac-403a696b90b1",
    "posted": "2026-09-22",
    "found": "2026-09-23",
    "phd": false
@@ -5446,6 +6380,8 @@
    "company": "Amazon",
    "location": "Seattle, Washington, USA",
    "url": "https://www.amazon.jobs/en/jobs/10557133/security-engineer-internship-2027-us",
+   "board": "",
+   "jid": "10557133",
    "posted": "2026-09-22",
    "found": "2026-09-23",
    "phd": false
@@ -5458,6 +6394,8 @@
    "company": "Amazon",
    "location": "Pasadena, California, USA",
    "url": "https://www.amazon.jobs/en/jobs/10556930/2027-quantum-science-internship-phd-quantum-technologies-team",
+   "board": "",
+   "jid": "10556930",
    "posted": "2026-09-22",
    "found": "2026-09-22",
    "phd": true
@@ -5470,6 +6408,8 @@
    "company": "Amazon",
    "location": "Seattle, Washington, USA",
    "url": "https://www.amazon.jobs/en/jobs/10556927/2027-data-science-internship-united-states-phd-or-masters-student",
+   "board": "",
+   "jid": "10556927",
    "posted": "2026-09-22",
    "found": "2026-09-22",
    "phd": true
@@ -5482,6 +6422,8 @@
    "company": "Waymo",
    "location": "Mountain View, California, USA",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8221795",
+   "board": "waymo",
+   "jid": "8221795",
    "posted": "2026-09-21",
    "found": "2026-09-21",
    "phd": true
@@ -5494,6 +6436,8 @@
    "company": "Waymo",
    "location": "Mountain View, California, USA",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8221851",
+   "board": "waymo",
+   "jid": "8221851",
    "posted": "2026-09-21",
    "found": "2026-09-21",
    "phd": true
@@ -5506,6 +6450,8 @@
    "company": "NVIDIA",
    "location": "Seattle, WA | Santa Clara, CA",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Intern--Robotics---Summer-2027_JR2025647",
+   "board": "",
+   "jid": "876c3f6f-84b9-4e5d-a61c-3f403eeed9bb",
    "posted": "2026-09-21",
    "found": "2026-11-29",
    "phd": false
@@ -5518,6 +6464,8 @@
    "company": "NVIDIA",
    "location": "Santa Clara, CA",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Learning-Embodied-Skills-from-Human-Data---2027_JR2025405",
+   "board": "",
+   "jid": "1563ef12-a5a1-4ab1-ad3f-d08d9b9a46f1",
    "posted": "2026-09-21",
    "found": "2026-11-29",
    "phd": true
@@ -5530,6 +6478,8 @@
    "company": "Figma",
    "location": "San Francisco, CA \u2022 New York, NY",
    "url": "https://boards.greenhouse.io/figma/jobs/6200626004?gh_jid=6200626004",
+   "board": "figma",
+   "jid": "6200626004",
    "posted": "2026-09-21",
    "found": "2026-09-21",
    "phd": true
@@ -5542,6 +6492,8 @@
    "company": "Atlassian",
    "location": "Seattle, WA | SF",
    "url": "https://campus-americas.icims.com/jobs/26268/machine-learning-intern%2c-2027-summer-u.s./job",
+   "board": "",
+   "jid": "9a33b73a-0e3a-42d3-a81a-ac9a4f99a22c",
    "posted": "2026-09-21",
    "found": "2026-09-21",
    "phd": false
@@ -5554,6 +6506,8 @@
    "company": "Together AI",
    "location": "San Francisco",
    "url": "https://job-boards.greenhouse.io/togetherai/jobs/5238468007",
+   "board": "togetherai",
+   "jid": "5238468007",
    "posted": "2026-09-18",
    "found": "2026-12-07",
    "phd": false
@@ -5566,6 +6520,8 @@
    "company": "Together AI",
    "location": "San Francisco",
    "url": "https://job-boards.greenhouse.io/togetherai/jobs/5238462007",
+   "board": "togetherai",
+   "jid": "5238462007",
    "posted": "2026-09-18",
    "found": "2026-12-07",
    "phd": false
@@ -5578,6 +6534,8 @@
    "company": "Together AI",
    "location": "San Francisco",
    "url": "https://job-boards.greenhouse.io/togetherai/jobs/5238460007",
+   "board": "togetherai",
+   "jid": "5238460007",
    "posted": "2026-09-18",
    "found": "2026-12-07",
    "phd": false
@@ -5590,6 +6548,8 @@
    "company": "Tesla",
    "location": "Palo Alto, CA",
    "url": "https://www.tesla.com/careers/search/job/284026",
+   "board": "",
+   "jid": "2a08a446-034e-4632-878e-550a7d4d7748",
    "posted": "2026-09-18",
    "found": "2026-12-06",
    "phd": false
@@ -5602,6 +6562,8 @@
    "company": "Amazon",
    "location": "Seattle, Washington, USA",
    "url": "https://www.amazon.jobs/en/jobs/10553907/data-engineer-internship-2027-us",
+   "board": "",
+   "jid": "10553907",
    "posted": "2026-09-18",
    "found": "2026-10-08",
    "phd": false
@@ -5614,6 +6576,8 @@
    "company": "Amazon",
    "location": "Seattle, Washington, USA",
    "url": "https://www.amazon.jobs/en/jobs/10553765/business-intelligence-engineer-internship-2027-us",
+   "board": "",
+   "jid": "10553765",
    "posted": "2026-09-18",
    "found": "2026-10-08",
    "phd": false
@@ -5626,6 +6590,8 @@
    "company": "NVIDIA",
    "location": "Santa Clara, CA",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Hardware-and-Systems-Architecture---2027_JR2025893",
+   "board": "",
+   "jid": "ea5ee9d4-b9cf-4ed2-b1ab-93db2d16e7bc",
    "posted": "2026-09-17",
    "found": "2026-11-29",
    "phd": false
@@ -5638,6 +6604,8 @@
    "company": "NVIDIA",
    "location": "Seattle, WA | Santa Clara, CA | Westford, MA",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Architecture---2027_JR2025395",
+   "board": "",
+   "jid": "e3878d12-f4a0-4e39-b2e8-322da6bb1115",
    "posted": "2026-09-17",
    "found": "2026-11-29",
    "phd": false
@@ -5650,6 +6618,8 @@
    "company": "NVIDIA",
    "location": "Remote in USA | Santa Clara, CA",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Generalist-Embodied-Agents-Research---2027_JR2025103",
+   "board": "",
+   "jid": "55a28a09-e8b9-4af7-bec5-c02f4642f6f2",
    "posted": "2026-09-17",
    "found": "2026-11-29",
    "phd": true
@@ -5662,6 +6632,8 @@
    "company": "Amazon",
    "location": "Seattle, Washington, USA",
    "url": "https://www.amazon.jobs/en/jobs/10552930/2027-applied-science-internship-automated-reasoning-united-states-phd-student-science-recruiting-automated-reasoning",
+   "board": "",
+   "jid": "10552930",
    "posted": "2026-09-17",
    "found": "2026-12-06",
    "phd": true
@@ -5674,6 +6646,8 @@
    "company": "Amazon",
    "location": "Seattle, Washington, USA",
    "url": "https://www.amazon.jobs/en/jobs/10552937/software-development-engineer-intern-summer-2027-usa",
+   "board": "",
+   "jid": "10552937",
    "posted": "2026-09-17",
    "found": "2026-09-18",
    "phd": false
@@ -5686,6 +6660,8 @@
    "company": "Cloudflare",
    "location": "In-Office",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8199958?gh_jid=8199958",
+   "board": "Cloudflare",
+   "jid": "8199958",
    "posted": "2026-09-16",
    "found": "2026-09-29",
    "phd": false
@@ -5698,6 +6674,8 @@
    "company": "Tesla",
    "location": "Palo Alto, CA",
    "url": "https://www.tesla.com/careers/search/job/283447",
+   "board": "",
+   "jid": "f738e9df-005d-49b2-b408-266feeacf24b",
    "posted": "2026-09-15",
    "found": "2026-09-15",
    "phd": false
@@ -5710,6 +6688,8 @@
    "company": "Ramp",
    "location": "New York, NY (HQ) | USA | Remote",
    "url": "https://jobs.ashbyhq.com/ramp/b39ceb08-a0a7-4f8b-a760-2fb88e209956",
+   "board": "ramp",
+   "jid": "b39ceb08-a0a7-4f8b-a760-2fb88e209956",
    "posted": "2026-09-15",
    "found": "2026-09-30",
    "phd": false
@@ -5722,6 +6702,8 @@
    "company": "NVIDIA",
    "location": "Santa Clara, CA",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Generative-AI-for-Physical-AI---2027_JR2025025",
+   "board": "",
+   "jid": "e4d72b3b-b6d8-46ec-a879-a0f2664ed75d",
    "posted": "2026-09-15",
    "found": "2026-11-29",
    "phd": true
@@ -5734,6 +6716,8 @@
    "company": "NVIDIA",
    "location": "Santa Clara, CA",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--Fundamental-Generative-AI---2027_JR2025406",
+   "board": "",
+   "jid": "647e0b46-cfaa-46bc-8d91-9aa2103d57d6",
    "posted": "2026-09-15",
    "found": "2026-11-29",
    "phd": false
@@ -5746,6 +6730,8 @@
    "company": "Anduril",
    "location": "Quincy, Massachusetts, United States",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5236563007?gh_jid=5236563007",
+   "board": "andurilindustries",
+   "jid": "5236563007",
    "posted": "2026-09-15",
    "found": "2026-09-15",
    "phd": false
@@ -5758,6 +6744,8 @@
    "company": "Anduril",
    "location": "Quincy, Massachusetts, United States",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5236599007?gh_jid=5236599007",
+   "board": "andurilindustries",
+   "jid": "5236599007",
    "posted": "2026-09-15",
    "found": "2026-09-15",
    "phd": false
@@ -5770,6 +6758,8 @@
    "company": "Tesla",
    "location": "Fremont, CA",
    "url": "https://www.tesla.com/careers/search/job/283298",
+   "board": "",
+   "jid": "2316ee23-75b8-4147-a14b-ad5d1ec67ede",
    "posted": "2026-09-14",
    "found": "2026-09-14",
    "phd": false
@@ -5782,6 +6772,8 @@
    "company": "Skydio",
    "location": "Tampere, Finland | Finland | Remote",
    "url": "https://jobs.ashbyhq.com/skydio/aabcda71-f098-4c42-a094-46dc9d832c94",
+   "board": "Skydio",
+   "jid": "aabcda71-f098-4c42-a094-46dc9d832c94",
    "posted": "2026-09-14",
    "found": "2026-12-06",
    "phd": false
@@ -5794,6 +6786,8 @@
    "company": "Intuit",
    "location": "Mountain View, CA",
    "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-software-engineering-intern-cybersecurity/27595/100620927616",
+   "board": "",
+   "jid": "a57d347e-4ce0-4590-bf80-9368dd106660",
    "posted": "2026-09-14",
    "found": "2026-09-14",
    "phd": false
@@ -5806,6 +6800,8 @@
    "company": "Intuit",
    "location": "NYC | Mountain View, CA | Atlanta, GA | San Diego, CA",
    "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-ai-science-intern/27595/100620927536",
+   "board": "",
+   "jid": "fefe3900-bf9a-4fe1-8ede-259288aed3e1",
    "posted": "2026-09-14",
    "found": "2026-09-14",
    "phd": false
@@ -5818,6 +6814,8 @@
    "company": "Intuit",
    "location": "Mountain View, CA",
    "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-phd-ai-research-intern/27595/100620927776",
+   "board": "",
+   "jid": "5dd56415-18be-4d9a-9af3-671669a58563",
    "posted": "2026-09-14",
    "found": "2026-09-14",
    "phd": false
@@ -5830,6 +6828,8 @@
    "company": "Google",
    "location": "Mountain View, CA, USA | Ann Arbor, MI, USA",
    "url": "https://www.google.com/about/careers/applications/jobs/results/89965613241246406-data-scientist-research-intern-phd-summer-2027",
+   "board": "",
+   "jid": "89965613241246406",
    "posted": "2026-09-14",
    "found": "2026-09-14",
    "phd": true
@@ -5842,6 +6842,8 @@
    "company": "Google",
    "location": "Mountain View, CA, USA | Ann Arbor, MI, USA",
    "url": "https://www.google.com/about/careers/applications/jobs/results/131518356678156998-student-researcher-bsms-wintersummer-2027",
+   "board": "",
+   "jid": "131518356678156998",
    "posted": "2026-09-14",
    "found": "2026-09-14",
    "phd": false
@@ -5854,6 +6856,8 @@
    "company": "Google",
    "location": "Mountain View, CA, USA | Ann Arbor, MI, USA",
    "url": "https://www.google.com/about/careers/applications/jobs/results/137409539979780806-user-experience-research-intern-phd-summer-2027",
+   "board": "",
+   "jid": "137409539979780806",
    "posted": "2026-09-14",
    "found": "2026-09-14",
    "phd": true
@@ -5866,6 +6870,8 @@
    "company": "Google",
    "location": "Mountain View, CA, USA | Atlanta, GA, USA",
    "url": "https://www.google.com/about/careers/applications/jobs/results/117572151191446214-user-experience-engineer-intern-phd-summer-2027",
+   "board": "",
+   "jid": "117572151191446214",
    "posted": "2026-09-14",
    "found": "2026-09-14",
    "phd": true
@@ -5878,6 +6884,8 @@
    "company": "Google",
    "location": "Mountain View, CA, USA | Ann Arbor, MI, USA",
    "url": "https://www.google.com/about/careers/applications/jobs/results/134313315235963590-student-researcher-phd-wintersummer-2027",
+   "board": "",
+   "jid": "134313315235963590",
    "posted": "2026-09-14",
    "found": "2026-09-14",
    "phd": true
@@ -5890,6 +6898,8 @@
    "company": "Google",
    "location": "Mountain View, CA, USA | Ann Arbor, MI, USA",
    "url": "https://www.google.com/about/careers/applications/jobs/results/134577198026629830-business-data-scientist-intern-phd-summer-2027",
+   "board": "",
+   "jid": "134577198026629830",
    "posted": "2026-09-14",
    "found": "2026-09-14",
    "phd": true
@@ -5902,6 +6912,8 @@
    "company": "Figma",
    "location": "San Francisco, CA \u2022 New York, NY",
    "url": "https://boards.greenhouse.io/figma/jobs/6143238004?gh_jid=6143238004",
+   "board": "figma",
+   "jid": "6143238004",
    "posted": "2026-09-14",
    "found": "2026-09-14",
    "phd": false
@@ -5914,6 +6926,8 @@
    "company": "DoorDash",
    "location": "New York, NY; San Francisco, CA; Sunnyvale, CA; Los Angeles, CA; Seattle, WA",
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8171041",
+   "board": "doordashusa",
+   "jid": "8171041",
    "posted": "2026-09-14",
    "found": "2026-09-15",
    "phd": false
@@ -5926,6 +6940,8 @@
    "company": "NVIDIA",
    "location": "Santa Clara, CA",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Autonomous-Systems-and-Physical-AI-Research---2027_JR2024171",
+   "board": "",
+   "jid": "13c20210-b9de-4f8c-93a7-96ce7766afc3",
    "posted": "2026-09-13",
    "found": "2026-11-29",
    "phd": false
@@ -5938,6 +6954,8 @@
    "company": "NVIDIA",
    "location": "Santa Clara, CA | Durham, NC",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Circuits---2027_JR2024174",
+   "board": "",
+   "jid": "d58843db-952c-4753-94fe-da3da6efaa9d",
    "posted": "2026-09-13",
    "found": "2026-11-29",
    "phd": true
@@ -5950,6 +6968,8 @@
    "company": "Tesla",
    "location": "Palo Alto, CA",
    "url": "https://www.tesla.com/careers/search/job/283117",
+   "board": "",
+   "jid": "a6be63fe-0ed7-4ad2-a4f7-774bd97b77b8",
    "posted": "2026-09-11",
    "found": "2026-09-11",
    "phd": false
@@ -5962,6 +6982,8 @@
    "company": "Tesla",
    "location": "Palo Alto, CA",
    "url": "https://www.tesla.com/careers/search/job/283128",
+   "board": "",
+   "jid": "43f7ea35-f35d-4add-a344-e6dc42c8dbaa",
    "posted": "2026-09-11",
    "found": "2026-09-11",
    "phd": false
@@ -5974,6 +6996,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393556983221",
+   "board": "",
+   "jid": "ebc7d1a1-b5b8-4837-b209-d99b4aa18795",
    "posted": "2026-09-11",
    "found": "2026-09-11",
    "phd": false
@@ -5986,6 +7010,8 @@
    "company": "Microsoft",
    "location": "Reston, VA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393556983223",
+   "board": "",
+   "jid": "b1f436d0-d239-4a06-ac5f-7643c6643563",
    "posted": "2026-09-11",
    "found": "2026-09-11",
    "phd": false
@@ -5998,6 +7024,8 @@
    "company": "Lyft",
    "location": "New York, NY",
    "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
+   "board": "Lyft",
+   "jid": "8796124002",
    "posted": "2026-09-11",
    "found": "2026-09-11",
    "phd": false
@@ -6010,6 +7038,8 @@
    "company": "Lyft",
    "location": "San Francisco, CA",
    "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
+   "board": "Lyft",
+   "jid": "8767723002",
    "posted": "2026-09-11",
    "found": "2026-09-11",
    "phd": false
@@ -6022,6 +7052,8 @@
    "company": "Tesla",
    "location": "Fremont, CA",
    "url": "https://www.tesla.com/careers/search/job/282774",
+   "board": "",
+   "jid": "50162e18-1bb9-44c1-94a0-0922daf6f38b",
    "posted": "2026-09-09",
    "found": "2026-09-10",
    "phd": false
@@ -6034,6 +7066,8 @@
    "company": "Tesla",
    "location": "Palo Alto, CA",
    "url": "https://www.tesla.com/careers/search/job/282825",
+   "board": "",
+   "jid": "dac9504d-3656-4127-972c-fc70bc04666a",
    "posted": "2026-09-09",
    "found": "2026-09-10",
    "phd": false
@@ -6046,6 +7080,8 @@
    "company": "Tesla",
    "location": "Fremont, CA",
    "url": "https://www.tesla.com/careers/search/job/282916",
+   "board": "",
+   "jid": "2f8a6e47-2880-4a56-b618-7acbfb79109d",
    "posted": "2026-09-09",
    "found": "2026-09-10",
    "phd": false
@@ -6058,6 +7094,8 @@
    "company": "Hex",
    "location": "San Francisco | United States | Remote",
    "url": "https://jobs.ashbyhq.com/hex/45022740-b0ca-4a54-a98b-b90f9b4a9a30",
+   "board": "hex",
+   "jid": "45022740-b0ca-4a54-a98b-b90f9b4a9a30",
    "posted": "2026-09-09",
    "found": "2026-12-06",
    "phd": false
@@ -6070,6 +7108,8 @@
    "company": "Coinbase",
    "location": "Hybrid - New York, NY",
    "url": "https://www.coinbase.com/careers/positions/8175471?gh_jid=8175471",
+   "board": "coinbase",
+   "jid": "8175471",
    "posted": "2026-09-08",
    "found": "2026-09-08",
    "phd": false
@@ -6082,6 +7122,8 @@
    "company": "Coinbase",
    "location": "Hybrid - San Francisco, CA",
    "url": "https://www.coinbase.com/careers/positions/8175441?gh_jid=8175441",
+   "board": "coinbase",
+   "jid": "8175441",
    "posted": "2026-09-08",
    "found": "2026-09-08",
    "phd": false
@@ -6094,6 +7136,8 @@
    "company": "Coinbase",
    "location": "Hybrid - San Francisco, CA",
    "url": "https://www.coinbase.com/careers/positions/8168315?gh_jid=8168315",
+   "board": "coinbase",
+   "jid": "8168315",
    "posted": "2026-09-08",
    "found": "2026-09-08",
    "phd": false
@@ -6106,6 +7150,8 @@
    "company": "Tesla",
    "location": "Palo Alto, CA",
    "url": "https://www.tesla.com/careers/search/job/282598",
+   "board": "",
+   "jid": "9782344e-0072-4996-ae4d-b36ef27d13db",
    "posted": "2026-09-05",
    "found": "2026-09-05",
    "phd": false
@@ -6118,6 +7164,8 @@
    "company": "Skydio",
    "location": "San Mateo, California, United States | United States",
    "url": "https://jobs.ashbyhq.com/skydio/3eb06d6e-b6f0-4814-a80a-f1c43075873b",
+   "board": "Skydio",
+   "jid": "3eb06d6e-b6f0-4814-a80a-f1c43075873b",
    "posted": "2026-09-04",
    "found": "2026-12-06",
    "phd": false
@@ -6130,6 +7178,8 @@
    "company": "Skydio",
    "location": "San Mateo, California, United States | United States | Remote",
    "url": "https://jobs.ashbyhq.com/skydio/e541e878-567c-4c03-add8-baf19c63418f",
+   "board": "Skydio",
+   "jid": "e541e878-567c-4c03-add8-baf19c63418f",
    "posted": "2026-09-04",
    "found": "2026-12-06",
    "phd": false
@@ -6142,6 +7192,8 @@
    "company": "Scale AI",
    "location": "San Francisco, CA",
    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730845005",
+   "board": "scaleai",
+   "jid": "4730845005",
    "posted": "2026-09-04",
    "found": "2026-09-04",
    "phd": false
@@ -6154,6 +7206,8 @@
    "company": "Amazon",
    "location": "North Reading, Massachusetts, USA",
    "url": "https://www.amazon.jobs/en/jobs/10529525/software-development-engineer-intern-co-op-robotics-2027",
+   "board": "",
+   "jid": "10529525",
    "posted": "2026-09-04",
    "found": "2026-09-04",
    "phd": false
@@ -6166,6 +7220,8 @@
    "company": "Tesla",
    "location": "Palo Alto, CA",
    "url": "https://www.tesla.com/careers/search/job/282291",
+   "board": "",
+   "jid": "43841eec-e864-4974-9040-b082631ecd4c",
    "posted": "2026-09-03",
    "found": "2026-09-03",
    "phd": false
@@ -6178,6 +7234,8 @@
    "company": "Tesla",
    "location": "Palo Alto, CA",
    "url": "https://www.tesla.com/careers/search/job/282258",
+   "board": "",
+   "jid": "d1e4eec6-2b6b-4b94-a986-8a25822c4666",
    "posted": "2026-09-03",
    "found": "2026-09-04",
    "phd": false
@@ -6190,6 +7248,8 @@
    "company": "Tesla",
    "location": "Palo Alto, CA",
    "url": "https://www.tesla.com/careers/search/job/282340",
+   "board": "",
+   "jid": "596dd9f7-ec11-4d3b-99e8-bcce4bd4a605",
    "posted": "2026-09-03",
    "found": "2026-09-04",
    "phd": false
@@ -6202,6 +7262,8 @@
    "company": "Tesla",
    "location": "Palo Alto, CA",
    "url": "https://www.tesla.com/careers/search/job/282331",
+   "board": "",
+   "jid": "d6bbc3f2-149a-4cb2-9752-3bcd80011975",
    "posted": "2026-09-03",
    "found": "2026-09-04",
    "phd": false
@@ -6214,6 +7276,8 @@
    "company": "Tesla",
    "location": "Palo Alto, CA",
    "url": "https://www.tesla.com/careers/search/job/282342",
+   "board": "",
+   "jid": "da56c477-505d-47e8-8a53-536887f0784e",
    "posted": "2026-09-03",
    "found": "2026-09-04",
    "phd": false
@@ -6226,6 +7290,8 @@
    "company": "Tesla",
    "location": "Palo Alto, CA",
    "url": "https://www.tesla.com/careers/search/job/282292",
+   "board": "",
+   "jid": "c2b83547-72d8-4dc5-8cc9-ea1825ebf4e6",
    "posted": "2026-09-03",
    "found": "2026-10-16",
    "phd": false
@@ -6238,6 +7304,8 @@
    "company": "Skydio",
    "location": "San Mateo, California, United States | United States",
    "url": "https://jobs.ashbyhq.com/skydio/ae4a6f7d-a240-4fa2-8c8e-04cc906e4ef9",
+   "board": "Skydio",
+   "jid": "ae4a6f7d-a240-4fa2-8c8e-04cc906e4ef9",
    "posted": "2026-09-03",
    "found": "2026-12-06",
    "phd": false
@@ -6250,6 +7318,8 @@
    "company": "Adobe",
    "location": "Seattle, WA | SF | Austin, TX | San Jose, CA | Waltham, MA | NYC | Lehi, UT",
    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Software-Engineer_R171666",
+   "board": "",
+   "jid": "a9900edf-029b-4f1e-98cb-a9a1c96f11b3",
    "posted": "2026-09-03",
    "found": "2026-09-04",
    "phd": false
@@ -6262,6 +7332,8 @@
    "company": "Tesla",
    "location": "Fremont, CA",
    "url": "https://www.tesla.com/careers/search/job/281462",
+   "board": "",
+   "jid": "d6e09034-f1b8-496a-9b1c-ad916001fc4c",
    "posted": "2026-09-01",
    "found": "2026-09-01",
    "phd": false
@@ -6274,6 +7346,8 @@
    "company": "Microsoft",
    "location": "Redmond, WA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393556982928",
+   "board": "",
+   "jid": "8df7539c-d0c7-4783-8d10-a19510da93da",
    "posted": "2026-09-01",
    "found": "2026-09-01",
    "phd": false
@@ -6286,6 +7360,8 @@
    "company": "Stripe",
    "location": "San Francisco, Seattle, New York City",
    "url": "https://stripe.com/jobs/search?gh_jid=8128745",
+   "board": "stripe",
+   "jid": "8128745",
    "posted": "2026-08-31",
    "found": "2026-09-01",
    "phd": false
@@ -6298,6 +7374,8 @@
    "company": "Sierra",
    "location": "San Francisco, CA | New York, NY | United States",
    "url": "https://jobs.ashbyhq.com/Sierra/34b31b67-268c-4270-b48f-72e59064c96e",
+   "board": "sierra",
+   "jid": "34b31b67-268c-4270-b48f-72e59064c96e",
    "posted": "2026-08-31",
    "found": "2026-12-06",
    "phd": false
@@ -6310,6 +7388,8 @@
    "company": "Adobe",
    "location": "Seattle, WA | SF | Austin, TX | San Jose, CA | NYC | Lehi, UT",
    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Machine-Learning-Engineer_R171519",
+   "board": "",
+   "jid": "c7b1d381-c5d1-4080-8d2b-531342e2c8a8",
    "posted": "2026-08-31",
    "found": "2026-09-01",
    "phd": false
@@ -6322,6 +7402,8 @@
    "company": "Intuit",
    "location": "Charlotte, NC | NYC | Mountain View, CA | Atlanta, GA | San Diego, CA",
    "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-software-engineering-intern-full-stack/27595/99856180864",
+   "board": "",
+   "jid": "1795d6df-fcca-45dc-836d-41a82dc36894",
    "posted": "2026-08-29",
    "found": "2026-08-29",
    "phd": false
@@ -6334,6 +7416,8 @@
    "company": "Tesla",
    "location": "Fremont, CA",
    "url": "https://www.tesla.com/careers/search/job/281467",
+   "board": "",
+   "jid": "8b74bc73-21bb-499c-a67a-d34845246a91",
    "posted": "2026-08-28",
    "found": "2026-08-28",
    "phd": false
@@ -6346,6 +7430,8 @@
    "company": "Tesla",
    "location": "Palo Alto, CA",
    "url": "https://www.tesla.com/careers/search/job/281097",
+   "board": "",
+   "jid": "c5bd1b3f-c4a1-4606-b687-e4afcc112363",
    "posted": "2026-08-27",
    "found": "2026-08-28",
    "phd": false
@@ -6358,6 +7444,8 @@
    "company": "Tesla",
    "location": "Bellevue, WA",
    "url": "https://www.tesla.com/careers/search/job/281473",
+   "board": "",
+   "jid": "615b2214-ffde-44ff-b1af-d08cea6fe865",
    "posted": "2026-08-27",
    "found": "2026-08-28",
    "phd": false
@@ -6370,6 +7458,8 @@
    "company": "Tesla",
    "location": "Palo Alto, CA",
    "url": "https://www.tesla.com/careers/search/job/281623",
+   "board": "",
+   "jid": "aac19326-02f3-415a-991f-d6a81d6a7ef9",
    "posted": "2026-08-27",
    "found": "2026-08-28",
    "phd": false
@@ -6382,6 +7472,8 @@
    "company": "Amazon",
    "location": "Cupertino, California, USA",
    "url": "https://www.amazon.jobs/en/jobs/10517567/software-development-engineer-intern-annapurna-labs-2027",
+   "board": "",
+   "jid": "10517567",
    "posted": "2026-08-27",
    "found": "2026-08-28",
    "phd": false
@@ -6394,6 +7486,8 @@
    "company": "Tesla",
    "location": "Palo Alto, CA | Austin, TX | Fort Collins, CO",
    "url": "https://www.tesla.com/careers/search/job/281233",
+   "board": "",
+   "jid": "ffc80c46-0710-4acb-82cc-c1e1d640674c",
    "posted": "2026-08-26",
    "found": "2026-08-26",
    "phd": false
@@ -6406,6 +7500,8 @@
    "company": "Verkada",
    "location": "San Mateo, CA United States",
    "url": "https://job-boards.greenhouse.io/verkada/jobs/5210813007",
+   "board": "verkada",
+   "jid": "5210813007",
    "posted": "2026-08-25",
    "found": "2026-12-06",
    "phd": false
@@ -6418,6 +7514,8 @@
    "company": "Verkada",
    "location": "San Mateo, CA United States",
    "url": "https://job-boards.greenhouse.io/verkada/jobs/5211595007",
+   "board": "verkada",
+   "jid": "5211595007",
    "posted": "2026-08-25",
    "found": "2026-12-06",
    "phd": false
@@ -6430,6 +7528,8 @@
    "company": "Verkada",
    "location": "San Mateo, CA United States",
    "url": "https://job-boards.greenhouse.io/verkada/jobs/5210942007",
+   "board": "verkada",
+   "jid": "5210942007",
    "posted": "2026-08-25",
    "found": "2026-12-06",
    "phd": false
@@ -6442,6 +7542,8 @@
    "company": "Verkada",
    "location": "San Mateo, CA United States",
    "url": "https://job-boards.greenhouse.io/verkada/jobs/5219131007",
+   "board": "verkada",
+   "jid": "5219131007",
    "posted": "2026-08-25",
    "found": "2026-12-06",
    "phd": false
@@ -6454,6 +7556,8 @@
    "company": "Verkada",
    "location": "San Mateo, CA United States",
    "url": "https://job-boards.greenhouse.io/verkada/jobs/5213881007",
+   "board": "verkada",
+   "jid": "5213881007",
    "posted": "2026-08-25",
    "found": "2026-12-06",
    "phd": false
@@ -6466,6 +7570,8 @@
    "company": "Procter & Gamble",
    "location": "Cincinnati, OH",
    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Analytics---Insights-Internship--Advanced-Analytics-_R000157697",
+   "board": "",
+   "jid": "24bed835-60bb-4054-acb7-317cd97877c7",
    "posted": "2026-08-24",
    "found": "2026-11-29",
    "phd": false
@@ -6478,6 +7584,8 @@
    "company": "Procter & Gamble",
    "location": "Cincinnati, OH",
    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data---AI-Engineering-Internship_R000157499",
+   "board": "",
+   "jid": "b3e5cba2-cc35-4da5-88b4-0dcc462d5536",
    "posted": "2026-08-24",
    "found": "2026-11-29",
    "phd": false
@@ -6490,6 +7598,8 @@
    "company": "Procter & Gamble",
    "location": "Cincinnati, OH",
    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data-Scientist--Master-s-Degree--Internship_R000157504",
+   "board": "",
+   "jid": "4a6c8dec-bbc4-43b8-a768-fbedfacf95d3",
    "posted": "2026-08-24",
    "found": "2026-11-29",
    "phd": false
@@ -6502,6 +7612,8 @@
    "company": "Procter & Gamble",
    "location": "Cincinnati, OH",
    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/IT-Engineering-Internship--Software--Platform----Network-_R000157503",
+   "board": "",
+   "jid": "355a0760-208b-425c-9769-6bd234775cfa",
    "posted": "2026-08-24",
    "found": "2026-11-29",
    "phd": false
@@ -6514,6 +7626,8 @@
    "company": "Google",
    "location": "Mountain View, CA, USA | Atlanta, GA, USA",
    "url": "https://www.google.com/about/careers/applications/jobs/results/86701057991680710-research-intern-phd-summer-2027",
+   "board": "",
+   "jid": "86701057991680710",
    "posted": "2026-08-24",
    "found": "2026-08-24",
    "phd": true
@@ -6526,6 +7640,8 @@
    "company": "Google",
    "location": "Mountain View, CA, USA | Atlanta, GA, USA",
    "url": "https://www.google.com/about/careers/applications/jobs/results/91436104816698054-software-engineering-intern-phd-summer-2027",
+   "board": "",
+   "jid": "91436104816698054",
    "posted": "2026-08-24",
    "found": "2026-08-24",
    "phd": true
@@ -6538,6 +7654,8 @@
    "company": "Tesla",
    "location": "Fremont, CA",
    "url": "https://www.tesla.com/careers/search/job/280820",
+   "board": "",
+   "jid": "7e502eb4-3d9c-4f91-8e83-a471504d8a4b",
    "posted": "2026-08-20",
    "found": "2026-08-20",
    "phd": false
@@ -6550,6 +7668,8 @@
    "company": "NVIDIA",
    "location": "Santa Clara, CA",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Systems-Software-Engineering_JR2023492",
+   "board": "",
+   "jid": "ea8c5ebd-a6c4-49ff-9dac-f3532c41737a",
    "posted": "2026-08-19",
    "found": "2026-11-29",
    "phd": false
@@ -6562,6 +7682,8 @@
    "company": "NVIDIA",
    "location": "Santa Clara, CA",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning_JR2023497-1",
+   "board": "",
+   "jid": "bb48b7b8-29e9-4f8f-8817-54e325180735",
    "posted": "2026-08-19",
    "found": "2026-11-29",
    "phd": false
@@ -6574,6 +7696,8 @@
    "company": "NVIDIA",
    "location": "Canada | Santa Clara, CA",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495",
+   "board": "",
+   "jid": "be628885-fde3-4b73-bb0a-58e11856e97b",
    "posted": "2026-08-19",
    "found": "2026-11-29",
    "phd": false
@@ -6586,6 +7710,8 @@
    "company": "NVIDIA",
    "location": "Santa Clara, CA",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning-Computer-Architecture_JR2023491",
+   "board": "",
+   "jid": "3affcaac-d7f9-45d1-8139-19defc762e13",
    "posted": "2026-08-19",
    "found": "2026-11-29",
    "phd": false
@@ -6598,6 +7724,8 @@
    "company": "NVIDIA",
    "location": "Santa Clara, CA",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Autonomous-Vehicles-and-Robotics_JR2023496",
+   "board": "",
+   "jid": "a0cb4ae7-f3b0-46e6-837b-2e442908bf9b",
    "posted": "2026-08-19",
    "found": "2026-11-29",
    "phd": false
@@ -6610,6 +7738,8 @@
    "company": "Notion",
    "location": "San Francisco, California | New York, New York | United States | Remote",
    "url": "https://jobs.ashbyhq.com/notion/3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c",
+   "board": "notion",
+   "jid": "3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c",
    "posted": "2026-08-14",
    "found": "2026-08-14",
    "phd": false
@@ -6622,6 +7752,8 @@
    "company": "Amazon",
    "location": "Mt Juliet, Tennessee, USA",
    "url": "https://www.amazon.jobs/en/jobs/10501526/automation-engineer-intern-nationwide-summer-2027",
+   "board": "",
+   "jid": "10501526",
    "posted": "2026-08-13",
    "found": "2026-08-13",
    "phd": false
@@ -6634,6 +7766,8 @@
    "company": "SpaceX",
    "location": "Flexible - Any SpaceX Site",
    "url": "https://boards.greenhouse.io/spacex/jobs/8616338002?gh_jid=8616338002",
+   "board": "spacex",
+   "jid": "8616338002",
    "posted": "2026-08-03",
    "found": "2026-12-05",
    "phd": false
@@ -6646,6 +7780,8 @@
    "company": "SpaceX",
    "location": "Flexible - Any SpaceX Site",
    "url": "https://boards.greenhouse.io/spacex/jobs/8621749002?gh_jid=8621749002",
+   "board": "spacex",
+   "jid": "8621749002",
    "posted": "2026-08-03",
    "found": "2026-12-05",
    "phd": false
@@ -6658,6 +7794,8 @@
    "company": "SpaceX",
    "location": "Flexible - Any SpaceX Site",
    "url": "https://boards.greenhouse.io/spacex/jobs/8621756002?gh_jid=8621756002",
+   "board": "spacex",
+   "jid": "8621756002",
    "posted": "2026-08-03",
    "found": "2026-12-05",
    "phd": false
@@ -6670,6 +7808,8 @@
    "company": "SpaceX",
    "location": "Flexible - Any SpaceX Site",
    "url": "https://boards.greenhouse.io/spacex/jobs/8621740002?gh_jid=8621740002",
+   "board": "spacex",
+   "jid": "8621740002",
    "posted": "2026-08-03",
    "found": "2026-12-05",
    "phd": false
@@ -6682,6 +7822,8 @@
    "company": "SpaceX",
    "location": "Flexible - Any SpaceX Site",
    "url": "https://boards.greenhouse.io/spacex/jobs/8621753002?gh_jid=8621753002",
+   "board": "spacex",
+   "jid": "8621753002",
    "posted": "2026-08-03",
    "found": "2026-12-05",
    "phd": false
@@ -6694,6 +7836,8 @@
    "company": "SpaceX",
    "location": "Flexible - Any SpaceX Site",
    "url": "https://boards.greenhouse.io/spacex/jobs/8621757002?gh_jid=8621757002",
+   "board": "spacex",
+   "jid": "8621757002",
    "posted": "2026-08-03",
    "found": "2026-12-05",
    "phd": false
@@ -6706,6 +7850,8 @@
    "company": "Tesla",
    "location": "Palo Alto, CA",
    "url": "https://www.tesla.com/careers/search/job/278578",
+   "board": "",
+   "jid": "0fe46774-0c06-4ab5-94e3-f5f8af293290",
    "posted": "2026-07-30",
    "found": "2026-11-27",
    "phd": false
@@ -6718,6 +7864,8 @@
    "company": "Modal",
    "location": "New York | San Francisco | United States",
    "url": "https://jobs.ashbyhq.com/modal/38888294-6bc7-4dab-b072-6d0f0c2ed79a",
+   "board": "modal",
+   "jid": "38888294-6bc7-4dab-b072-6d0f0c2ed79a",
    "posted": "2026-07-28",
    "found": "2026-12-06",
    "phd": false
@@ -6730,6 +7878,8 @@
    "company": "Apple",
    "location": "Austin, TX",
    "url": "https://jobs.apple.com/en-us/details/200673612",
+   "board": "",
+   "jid": "f1381efc-bd99-480d-b226-47a4c8e911f0",
    "posted": "2026-07-28",
    "found": "2026-11-26",
    "phd": false
@@ -6742,6 +7892,8 @@
    "company": "Jump Trading",
    "location": "Chicago; New York",
    "url": "https://www.jumptrading.com/hr/job?gh_jid=8052281",
+   "board": "jumptrading",
+   "jid": "8052281",
    "posted": "2026-07-08",
    "found": "2026-11-29",
    "phd": false
@@ -6754,6 +7906,8 @@
    "company": "Jump Trading",
    "location": "Chicago; New York",
    "url": "https://www.jumptrading.com/hr/job?gh_jid=8052351",
+   "board": "jumptrading",
+   "jid": "8052351",
    "posted": "2026-07-08",
    "found": "2026-11-29",
    "phd": false
@@ -6766,6 +7920,8 @@
    "company": "Jump Trading",
    "location": "Chicago",
    "url": "https://www.jumptrading.com/hr/job?gh_jid=8002998",
+   "board": "jumptrading",
+   "jid": "8002998",
    "posted": "2026-07-08",
    "found": "2026-11-29",
    "phd": false
@@ -6778,6 +7934,8 @@
    "company": "Jump Trading",
    "location": "Chicago",
    "url": "https://www.jumptrading.com/hr/job?gh_jid=8007788",
+   "board": "jumptrading",
+   "jid": "8007788",
    "posted": "2026-07-08",
    "found": "2026-11-29",
    "phd": false
@@ -6790,6 +7948,8 @@
    "company": "Tesla",
    "location": "Palo Alto, CA",
    "url": "https://www.tesla.com/careers/search/job/275494",
+   "board": "",
+   "jid": "904269e6-581d-458f-9376-a8c3d9e74a98",
    "posted": "2026-07-01",
    "found": "2026-11-26",
    "phd": false
@@ -6802,6 +7962,8 @@
    "company": "Tesla",
    "location": "Palo Alto, CA",
    "url": "https://www.tesla.com/careers/search/job/275331",
+   "board": "",
+   "jid": "5288f66e-452b-4ae7-a62d-12249dce5312",
    "posted": "2026-07-01",
    "found": "2026-11-26",
    "phd": false
@@ -6814,6 +7976,8 @@
    "company": "Perplexity",
    "location": "Belgrade | Serbia | Remote",
    "url": "https://jobs.ashbyhq.com/Perplexity/be94e89b-89d5-4f2a-a58b-7929c8d97f92",
+   "board": "perplexity",
+   "jid": "be94e89b-89d5-4f2a-a58b-7929c8d97f92",
    "posted": "2026-07-01",
    "found": "2026-09-04",
    "phd": false
@@ -6826,6 +7990,8 @@
    "company": "Palantir",
    "location": "Chicago, IL | United States",
    "url": "https://jobs.lever.co/palantir/75cc1c09-8ebd-44c8-b3bc-d122cd1fecb3",
+   "board": "palantir",
+   "jid": "75cc1c09-8ebd-44c8-b3bc-d122cd1fecb3",
    "posted": "2026-06-24",
    "found": "2026-11-26",
    "phd": false
@@ -6838,6 +8004,8 @@
    "company": "Anduril",
    "location": "Atlanta, Georgia, United States; Boston, Massachusetts, United States; Broomfield, Colorado, United States; Colorado Springs, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Irvine, California, United States; Reston, Virginia, United States; Seattle, Washington, United States",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5148079007?gh_jid=5148079007",
+   "board": "andurilindustries",
+   "jid": "5148079007",
    "posted": "2026-06-10",
    "found": "2026-11-26",
    "phd": false
@@ -6850,6 +8018,8 @@
    "company": "Block",
    "location": "Bay Area, CA, United States of America",
    "url": "http://block.xyz/careers/jobs/5108007008?gh_jid=5108007008",
+   "board": "Block",
+   "jid": "5108007008",
    "posted": "2026-06-09",
    "found": "2026-11-26",
    "phd": true
@@ -6862,6 +8032,8 @@
    "company": "Rippling",
    "location": "SF",
    "url": "https://ats.rippling.com/rippling/jobs/82c13e8f-ae96-4c60-a872-c0ddf9eb0781",
+   "board": "",
+   "jid": "0271dfee-afcf-4a95-ad39-156710edc8ce",
    "posted": "2026-06-05",
    "found": "2026-11-26",
    "phd": false
@@ -6874,6 +8046,8 @@
    "company": "Salesforce",
    "location": "Palo Alto, CA | Seattle, WA | Indianapolis, IN | SF | NYC | Bellevue, WA | Atlanta, GA | Burlington, MA",
    "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer_JR340771",
+   "board": "",
+   "jid": "3cb45823-f475-44c7-aaca-4a1335faf6ff",
    "posted": "2026-05-07",
    "found": "2026-08-29",
    "phd": false
@@ -6886,6 +8060,8 @@
    "company": "Salesforce",
    "location": "Palo Alto, CA | Seattle, WA | Indianapolis, IN | SF | NYC | Bellevue, WA | Atlanta, GA | Burlington, MA",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer_JR340771-1",
+   "board": "",
+   "jid": "452daa00-79b9-40ff-902b-6a5c3ddc4357",
    "posted": "2026-05-07",
    "found": "2026-08-29",
    "phd": false
@@ -6898,6 +8074,8 @@
    "company": "Palantir",
    "location": "Washington, D.C. | United States",
    "url": "https://jobs.lever.co/palantir/5c4c65c5-77da-4d36-856c-4ade87631019",
+   "board": "palantir",
+   "jid": "5c4c65c5-77da-4d36-856c-4ade87631019",
    "posted": "2026-04-23",
    "found": "2026-11-26",
    "phd": false
@@ -6910,6 +8088,8 @@
    "company": "Amazon",
    "location": "Seattle, Washington, USA",
    "url": "https://www.amazon.jobs/en/jobs/10394156/2026-fall-applied-science-internship-automated-reasoning-united-states-phd-student-science-recruiting",
+   "board": "",
+   "jid": "10394156",
    "posted": "2026-04-16",
    "found": "2026-12-06",
    "phd": true
@@ -6922,6 +8102,8 @@
    "company": "Ramp",
    "location": "New York, NY (HQ) | USA",
    "url": "https://jobs.ashbyhq.com/ramp/acf6b28d-767f-483f-8ff2-114620cd7e04",
+   "board": "ramp",
+   "jid": "acf6b28d-767f-483f-8ff2-114620cd7e04",
    "posted": "2026-04-09",
    "found": "2026-09-24",
    "phd": false
@@ -6934,6 +8116,8 @@
    "company": "Sigma Computing",
    "location": "San Francisco, CA and New York City, NY",
    "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7690411003",
+   "board": "sigmacomputing",
+   "jid": "7690411003",
    "posted": "2026-04-06",
    "found": "2026-12-06",
    "phd": false
@@ -6946,6 +8130,8 @@
    "company": "Palantir",
    "location": "New York, NY | United States",
    "url": "https://jobs.lever.co/palantir/e6789b17-62fb-4226-a079-f8c17ff19e2d",
+   "board": "palantir",
+   "jid": "e6789b17-62fb-4226-a079-f8c17ff19e2d",
    "posted": "2026-03-20",
    "found": "2026-11-26",
    "phd": false
@@ -6958,6 +8144,8 @@
    "company": "Palantir",
    "location": "New York, NY | United States",
    "url": "https://jobs.lever.co/palantir/5c7bb70c-83ea-43e7-8055-0c8f319f4333",
+   "board": "palantir",
+   "jid": "5c7bb70c-83ea-43e7-8055-0c8f319f4333",
    "posted": "2026-03-20",
    "found": "2026-11-26",
    "phd": false
@@ -6970,6 +8158,8 @@
    "company": "Palantir",
    "location": "New York, NY | United States",
    "url": "https://jobs.lever.co/palantir/655f9937-a4ce-4e7d-80e2-a6659af07329",
+   "board": "palantir",
+   "jid": "655f9937-a4ce-4e7d-80e2-a6659af07329",
    "posted": "2026-03-20",
    "found": "2026-11-26",
    "phd": false
@@ -6982,6 +8172,8 @@
    "company": "Palantir",
    "location": "New York, NY | United States",
    "url": "https://jobs.lever.co/palantir/ac0dc094-2480-43c2-8495-26ade227ff4f",
+   "board": "palantir",
+   "jid": "ac0dc094-2480-43c2-8495-26ade227ff4f",
    "posted": "2026-03-10",
    "found": "2026-11-26",
    "phd": false
@@ -6994,6 +8186,8 @@
    "company": "Palantir",
    "location": "Honolulu, HI | United States",
    "url": "https://jobs.lever.co/palantir/315f695d-04d1-4a9a-848e-cb2bec7a997e",
+   "board": "palantir",
+   "jid": "315f695d-04d1-4a9a-848e-cb2bec7a997e",
    "posted": "2025-12-11",
    "found": "2026-11-26",
    "phd": false
@@ -7006,6 +8200,8 @@
    "company": "Figure AI",
    "location": "San Jose, CA",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4606072006",
+   "board": "figureai",
+   "jid": "4606072006",
    "posted": "2025-10-01",
    "found": "2026-11-26",
    "phd": false
@@ -7018,6 +8214,8 @@
    "company": "Figure AI",
    "location": "San Jose, CA",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4601309006",
+   "board": "figureai",
+   "jid": "4601309006",
    "posted": "2025-09-12",
    "found": "2026-10-06",
    "phd": false
@@ -7030,6 +8228,8 @@
    "company": "Palantir",
    "location": "Palo Alto, CA | United States",
    "url": "https://jobs.lever.co/palantir/f221738b-e97c-4ce3-a12a-17ada2b855e4",
+   "board": "palantir",
+   "jid": "f221738b-e97c-4ce3-a12a-17ada2b855e4",
    "posted": "2025-08-19",
    "found": "2026-11-26",
    "phd": false
@@ -7042,6 +8242,8 @@
    "company": "Palantir",
    "location": "Washington, D.C. | United States",
    "url": "https://jobs.lever.co/palantir/3ab9e715-1ea9-4c6c-ad50-7340eac14e86",
+   "board": "palantir",
+   "jid": "3ab9e715-1ea9-4c6c-ad50-7340eac14e86",
    "posted": "2025-08-19",
    "found": "2026-11-26",
    "phd": false
@@ -7054,6 +8256,8 @@
    "company": "Palantir",
    "location": "New York, NY | United States",
    "url": "https://jobs.lever.co/palantir/b229baac-494b-4a0d-9a13-2e38806e06f3",
+   "board": "palantir",
+   "jid": "b229baac-494b-4a0d-9a13-2e38806e06f3",
    "posted": "2025-06-26",
    "found": "2026-11-26",
    "phd": false
@@ -7066,6 +8270,8 @@
    "company": "Palantir",
    "location": "Seattle, WA | United States",
    "url": "https://jobs.lever.co/palantir/373367a9-3160-49d8-b7af-2efec062fad1",
+   "board": "palantir",
+   "jid": "373367a9-3160-49d8-b7af-2efec062fad1",
    "posted": "2025-06-26",
    "found": "2026-11-26",
    "phd": false
@@ -7078,6 +8284,8 @@
    "company": "Palantir",
    "location": "New York, NY | United States",
    "url": "https://jobs.lever.co/palantir/37964982-9b4c-471e-a1d8-fb8f45d7f116",
+   "board": "palantir",
+   "jid": "37964982-9b4c-471e-a1d8-fb8f45d7f116",
    "posted": "2025-06-26",
    "found": "2026-11-26",
    "phd": false
@@ -7090,6 +8298,8 @@
    "company": "Palantir",
    "location": "Denver, CO | United States",
    "url": "https://jobs.lever.co/palantir/373eb939-6f57-4836-8479-be79a5e07249",
+   "board": "palantir",
+   "jid": "373eb939-6f57-4836-8479-be79a5e07249",
    "posted": "2024-08-29",
    "found": "2026-11-26",
    "phd": false
@@ -7102,6 +8312,8 @@
    "company": "Palantir",
    "location": "New York, NY | United States",
    "url": "https://jobs.lever.co/palantir/8bcf4f33-0a79-4248-bbfd-49ac4be9dd8e",
+   "board": "palantir",
+   "jid": "8bcf4f33-0a79-4248-bbfd-49ac4be9dd8e",
    "posted": "2024-08-05",
    "found": "2026-11-26",
    "phd": false
@@ -7114,6 +8326,8 @@
    "company": "Palantir",
    "location": "Palo Alto, CA | United States",
    "url": "https://jobs.lever.co/palantir/a483f41b-0da9-42ea-8ed6-cbf6eb93cc6d",
+   "board": "palantir",
+   "jid": "a483f41b-0da9-42ea-8ed6-cbf6eb93cc6d",
    "posted": "2024-08-05",
    "found": "2026-11-26",
    "phd": false
@@ -7126,6 +8340,8 @@
    "company": "Palantir",
    "location": "Washington, D.C. | United States",
    "url": "https://jobs.lever.co/palantir/f17e98d0-046a-4e6e-9d65-ed0b12dd0ff7",
+   "board": "palantir",
+   "jid": "f17e98d0-046a-4e6e-9d65-ed0b12dd0ff7",
    "posted": "2024-08-05",
    "found": "2026-11-26",
    "phd": false
@@ -7138,6 +8354,8 @@
    "company": "Databricks",
    "location": "San Francisco, California",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7011263002",
+   "board": "databricks",
+   "jid": "7011263002",
    "posted": "2023-11-07",
    "found": "2026-11-26",
    "phd": true
@@ -7150,6 +8368,8 @@
    "company": "Databricks",
    "location": "Mountain View, California; San Francisco, California",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6866538002",
+   "board": "databricks",
+   "jid": "6866538002",
    "posted": "2023-08-17",
    "found": "2026-10-22",
    "phd": false
@@ -7162,6 +8382,8 @@
    "company": "Databricks",
    "location": "Bellevue, Washington; Mountain View, California; San Francisco, California; Vancouver, Canada",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002",
+   "board": "databricks",
+   "jid": "6865687002",
    "posted": "2023-08-04",
    "found": "2026-10-12",
    "phd": false
@@ -7174,6 +8396,8 @@
    "company": "Palantir",
    "location": "New York, NY | United States",
    "url": "https://jobs.lever.co/palantir/ef725594-42dd-4f0d-ba8e-df8179dbc6cb",
+   "board": "palantir",
+   "jid": "ef725594-42dd-4f0d-ba8e-df8179dbc6cb",
    "posted": "2022-08-03",
    "found": "2026-08-27",
    "phd": false
@@ -7186,6 +8410,8 @@
    "company": "Palantir",
    "location": "New York, NY | United States",
    "url": "https://jobs.lever.co/palantir/e0010393-c300-446f-bf67-fa2ef067f16f",
+   "board": "palantir",
+   "jid": "e0010393-c300-446f-bf67-fa2ef067f16f",
    "posted": "2022-06-30",
    "found": "2026-11-26",
    "phd": false
@@ -7198,6 +8424,8 @@
    "company": "Palantir",
    "location": "New York, NY | United States",
    "url": "https://jobs.lever.co/palantir/7d69cf8a-06fd-4f05-bd84-27149db29c4d",
+   "board": "palantir",
+   "jid": "7d69cf8a-06fd-4f05-bd84-27149db29c4d",
    "posted": "2022-06-30",
    "found": "2026-11-26",
    "phd": false
@@ -7210,6 +8438,8 @@
    "company": "Palantir",
    "location": "Washington, D.C. | United States",
    "url": "https://jobs.lever.co/palantir/e6ff8bf2-135e-474d-ad37-24f490ae1dd2",
+   "board": "palantir",
+   "jid": "e6ff8bf2-135e-474d-ad37-24f490ae1dd2",
    "posted": "2021-07-01",
    "found": "2026-11-26",
    "phd": false
@@ -7222,6 +8452,8 @@
    "company": "Palantir",
    "location": "Washington, D.C. | United States",
    "url": "https://jobs.lever.co/palantir/bdcfb29f-4f27-42de-933f-7f83a359b9f0",
+   "board": "palantir",
+   "jid": "bdcfb29f-4f27-42de-933f-7f83a359b9f0",
    "posted": "2021-07-01",
    "found": "2026-11-26",
    "phd": false
@@ -7234,6 +8466,8 @@
    "company": "Palantir",
    "location": "Palo Alto, CA | United States",
    "url": "https://jobs.lever.co/palantir/e27af7ab-41fc-40c9-b31d-02c6cb1c505c",
+   "board": "palantir",
+   "jid": "e27af7ab-41fc-40c9-b31d-02c6cb1c505c",
    "posted": "2021-07-01",
    "found": "2026-11-26",
    "phd": false
@@ -7246,6 +8480,8 @@
    "company": "Palantir",
    "location": "New York, NY | United States",
    "url": "https://jobs.lever.co/palantir/09846827-b931-4a9f-bd64-c3bb8860187b",
+   "board": "palantir",
+   "jid": "09846827-b931-4a9f-bd64-c3bb8860187b",
    "posted": "2016-10-06",
    "found": "2026-11-26",
    "phd": false
