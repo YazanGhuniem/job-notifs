@@ -83,6 +83,9 @@ def build(matches: list[tuple], state, out_dir: Path,
                 "company": job.company,
                 "location": job.location,
                 "url": job.url,
+                # So a resume asked for on the site can fetch the full posting.
+                "board": job.board,
+                "jid": job.job_id,
                 "posted": parse_date(job.posted_at) or first_seen,
                 "found": first_seen,
                 "phd": verdict.is_phd,
@@ -112,8 +115,8 @@ def write_private(store, out_dir: Path) -> bool:
         return False
     keep = ("company", "title", "url", "location", "status", "history",
             "resume_file", "resume_name", "fit", "note", "priority",
-            "first_seen", "applied_with", "applied_at")
-    vkeep = ("v", "file", "name", "at", "src", "note", "pages")
+            "first_seen", "applied_with", "applied_at", "err")
+    vkeep = ("v", "file", "text", "name", "at", "src", "note", "pages")
 
     def row(r: dict) -> dict:
         out = {k: r.get(k) for k in keep if r.get(k) not in (None, "")}

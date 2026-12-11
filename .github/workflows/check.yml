@@ -1,8 +1,10 @@
 name: check-internships
 
 on:
+  # listen.yml dispatches this every 30 minutes (src/listen.py). The cron is
+  # only a fallback: GitHub's cron is best-effort and in practice fires it
+  # about twice a day.
   schedule:
-    # Every 30 minutes. GitHub's cron is best-effort and can lag under load.
     - cron: '*/30 * * * *'
   workflow_dispatch:
 
@@ -50,4 +52,5 @@ jobs:
           # from triggering other workflows; the commit itself is also what
           # keeps GitHub from disabling the cron after 60 days of inactivity.
           git diff --staged --quiet || git commit -m "state: $(date -u +%FT%TZ) [skip ci]"
-          git push
+          # main may have moved (a code push) since checkout; replay on top.
+          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done; exit 1

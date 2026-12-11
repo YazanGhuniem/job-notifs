@@ -288,17 +288,25 @@ def handle_callback(tg, store: PrivateStore, cq: dict, by_uid: dict,
     rec = store.track(uid, info)
     if own_alert and not rec.get("alert_msg") and own_alert != rec.get("resume_msg"):
         rec["alert_msg"] = own_alert
+    extra = apply_status(tg, store, uid, rec, status, docs)
+    tg.answer_callback(cq["id"], f"Marked: {STATUS_LABEL.get(status, status)}{extra}")
+
+
+def apply_status(tg, store: PrivateStore, uid: str, rec: dict, status: str,
+                 docs: Path | None, version: int | None = None) -> str:
+    """Move a tracked job to a new status, from a Telegram tap or the site.
+    Returns a short note for the confirmation ("" if nothing to add)."""
     prev = rec.get("status")
     store.set_status(uid, status)
     extra = ""
     if status == "applied":
-        v = ledger.pin_applied(rec, prev)
+        v = ledger.pin_applied(rec, prev, version)
         if v:
             extra = f" · resume v{v['v']} saved as the one you sent"
     elif status == "interview" and prev != "interview":
         send_applied_resume(tg, store, rec, docs)
     refresh_buttons(tg, rec, uid)
-    tg.answer_callback(cq["id"], f"Marked: {STATUS_LABEL.get(status, status)}{extra}")
+    return extra
 
 
 def send_applied_resume(tg, store: PrivateStore, rec: dict, docs: Path | None) -> bool:
@@ -505,6 +513,106 @@ def process_updates(tg, store: PrivateStore, by_uid: dict, ai_cfg: dict,
 
 
 # ---------------------------------------------------------------------------
+# Requests from the website (src/relay.py)
+# ---------------------------------------------------------------------------
+SITE_STATUSES = ("ready", "applied", "interview", "offer", "rejected", "passed",
+                 "skipped", "new")
+RELAY_KEEP_DAYS = 3
+
+
+def _clip(v, n: int) -> str:
+    return str(v or "").strip()[:n]
+
+
+def _site_job(req: dict) -> tuple[str, dict] | None:
+    """(uid, info) for a site request: a job from the list, a link, or a
+    pasted description. None if the request doesn't name a job."""
+    url = _clip(req.get("url"), 2000)
+    if url and not re.match(r"https?://", url):
+        url = ""
+    uid = _clip(req.get("id"), 32)
+    if uid and not re.fullmatch(r"[0-9a-z]{16}", uid):
+        uid = ""
+    info = {"company": _clip(req.get("company"), 120), "title": _clip(req.get("title"), 200),
+            "url": url, "location": _clip(req.get("location"), 300),
+            "ats": _clip(req.get("ats"), 30), "board": _clip(req.get("board"), 120),
+            "job_id": _clip(req.get("job_id"), 120), "priority": _clip(req.get("pri"), 30),
+            "at": _now().isoformat(timespec="seconds")}
+    if uid:
+        return uid, info
+    if url:
+        luid, linfo = _link_job(url)
+        linfo.update({k: v for k, v in info.items() if v and k in ("company", "title", "location")})
+        return luid, linfo
+    desc = str(req.get("desc") or "").strip()
+    if len(desc) >= 100:
+        tuid = "t" + hashlib.sha1(desc[:2000].encode()).hexdigest()[:15]
+        return tuid, dict(info, ats="text", job_id=tuid)
+    return None
+
+
+def handle_site_request(tg, store: PrivateStore, req: dict, docs: Path | None) -> str:
+    """Apply one request from the site. Returns what happened, for the log."""
+    hit = _site_job(req)
+    if hit is None:
+        return "no job named"
+    uid, info = hit
+    known = store.lookup(uid)
+    if known:
+        # What the bot already knows beats what the page sent.
+        info = dict(info, **{k: v for k, v in known.items() if v})
+    if req["kind"] == "tailor":
+        note = _clip(req.get("note"), 500)
+        rec = store.track(uid, info)
+        rec.pop("err", None)
+        out = _approve(tg, store, uid, info, note=note, redo=bool(req.get("redo")))
+        desc = str(req.get("desc") or "").strip()
+        if desc and len(desc) >= 100:
+            rec["desc"] = desc[:15000]
+        if rec.get("status") != "approved":
+            rec["err"] = out
+        return f"tailor {uid}: {out}"
+    status = req.get("status")
+    if status not in SITE_STATUSES:
+        return f"bad status {status!r}"
+    rec = store.track(uid, info)
+    v = req.get("v")
+    apply_status(tg, store, uid, rec, status, docs,
+                 version=v if isinstance(v, int) else None)
+    return f"status {uid}: {status}"
+
+
+def process_site_requests(tg, store: PrivateStore, docs: Path | None = None,
+                          fetch=None) -> int:
+    """Act on new requests from the website. Never raises: a relay outage
+    must not stop Telegram or the scrape."""
+    if not store.persistent:
+        return 0
+    from . import relay
+    try:
+        reqs = (fetch or relay.fetch)(store.passphrase)
+    except Exception as e:  # noqa: BLE001
+        print(f"  ! site requests unavailable: {type(e).__name__}: {e}")
+        return 0
+    done = store.data.setdefault("relay_done", {})
+    n = 0
+    for req in reqs:
+        rid = str(req["rid"])
+        if rid in done:
+            continue
+        done[rid] = _now().isoformat(timespec="seconds")
+        try:
+            print(f"  site request: {handle_site_request(tg, store, req, docs)}")
+            n += 1
+        except Exception as e:  # noqa: BLE001 - one bad request mustn't block the rest
+            print(f"  ! site request {rid}: {type(e).__name__}: {e}")
+    cutoff = (_now().timestamp() - RELAY_KEEP_DAYS * 86400)
+    store.data["relay_done"] = {r: t for r, t in done.items()
+                                if datetime.fromisoformat(t).timestamp() >= cutoff}
+    return n
+
+
+# ---------------------------------------------------------------------------
 # Resumes
 # ---------------------------------------------------------------------------
 def build_resumes(tg, store: PrivateStore, llm, profile: str, session,
@@ -534,6 +642,8 @@ def build_resumes(tg, store: PrivateStore, llm, profile: str, session,
                           "(copy it from the posting) and I'll build from that.")
             store.link_message(mid, uid)
             store.set_status(uid, "new")
+            rec["err"] = ("Couldn't read the job page. Paste the job description "
+                          "and build again.")
             continue
         data = resume_mod.tailor(
             llm, profile, company=rec.get("company"), title=rec.get("title"),
@@ -543,6 +653,7 @@ def build_resumes(tg, store: PrivateStore, llm, profile: str, session,
             rec["attempts"] = rec.get("attempts", 0) + 1
             if rec["attempts"] >= 3:
                 store.set_status(uid, "new")
+                rec["err"] = f"Resume failed 3 times ({llm.error}). Try again."
                 tg.send(f"⚠️ Resume for <b>{_esc(rec.get('company'))}</b> failed "
                         f"3 times ({_esc(llm.error)}). Tap 📝 again to retry.")
                 refresh_buttons(tg, rec, uid)
@@ -552,6 +663,10 @@ def build_resumes(tg, store: PrivateStore, llm, profile: str, session,
         except Exception as e:  # noqa: BLE001
             tg.send(f"⚠️ Couldn't render the PDF for {_esc(rec.get('company'))}: "
                     f"{_esc(e)}")
+            rec["err"] = f"Couldn't render the PDF: {e}"[:300]
+            # Back to "new": left approved, every run would pay for a rebuild.
+            store.set_status(uid, "new")
+            refresh_buttons(tg, rec, uid)
             continue
 
         rec["company"] = rec.get("company") or data.get("company", "")
@@ -571,6 +686,7 @@ def build_resumes(tg, store: PrivateStore, llm, profile: str, session,
         if pages > 1:
             caption += f"\n⚠️ Runs to {pages} pages. Trim before sending."
         store.set_status(uid, "ready")
+        rec.pop("err", None)
         mid = tg.send_document(pdf, fname, caption,
                                buttons=resume_buttons(uid, "ready"),
                                reply_to=rec.get("alert_msg"))
