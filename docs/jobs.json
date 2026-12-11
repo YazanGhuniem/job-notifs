@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11 09:37 UTC",
- "count": 606,
+ "updated": "2026-12-11 10:07 UTC",
+ "count": 605,
  "jobs": [
   {
    "id": "43879442e931aded",
@@ -521,6 +521,20 @@
    "phd": false
   },
   {
+   "id": "604c7805b2de895a",
+   "pri": "California",
+   "src": "simplify",
+   "title": "Product Operations Project Intern - Search Model Data",
+   "company": "TikTok",
+   "location": "San Jose, CA",
+   "url": "https://lifeattiktok.com/search/7715241627905100037",
+   "board": "",
+   "jid": "5b5c0a7b-0ccc-4995-b825-529ecad4e2f1",
+   "posted": "2026-12-04",
+   "found": "2026-12-05",
+   "phd": false
+  },
+  {
    "id": "921f8d749f8d7b61",
    "pri": "",
    "src": "simplify",
@@ -910,20 +924,6 @@
    "jid": "hn-uncountable-full-stack-engineering-intern",
    "posted": "2026-12-01",
    "found": "2026-12-06",
-   "phd": false
-  },
-  {
-   "id": "0e50dea0bac64148",
-   "pri": "California",
-   "src": "simplify",
-   "title": "AI Agent Research Engineer Project Intern - TikTok Generalized Arch",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7712474541516687621",
-   "board": "",
-   "jid": "262b80d8-2327-414d-acca-19c0a99325c7",
-   "posted": "2026-12-01",
-   "found": "2026-12-01",
    "phd": false
   },
   {
@@ -2551,20 +2551,6 @@
    "phd": false
   },
   {
-   "id": "18dfb0129d2c30e0",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "AI Research Intern (PhD)",
-   "company": "Duolingo",
-   "location": "New York, NY; Pittsburgh, PA",
-   "url": "https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002",
-   "board": "duolingo",
-   "jid": "8928712002",
-   "posted": "2026-11-06",
-   "found": "2026-11-06",
-   "phd": true
-  },
-  {
    "id": "de01ed399e4073e2",
    "pri": "NYC",
    "src": "greenhouse",
@@ -2576,6 +2562,20 @@
    "jid": "8928923002",
    "posted": "2026-11-06",
    "found": "2026-12-06",
+   "phd": true
+  },
+  {
+   "id": "18dfb0129d2c30e0",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "AI Research Intern (PhD)",
+   "company": "Duolingo",
+   "location": "New York, NY; Pittsburgh, PA",
+   "url": "https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002",
+   "board": "duolingo",
+   "jid": "8928712002",
+   "posted": "2026-11-06",
+   "found": "2026-11-06",
    "phd": true
   },
   {
@@ -3951,20 +3951,6 @@
    "phd": false
   },
   {
-   "id": "4fdb69b4324e10b7",
-   "pri": "",
-   "src": "simplify",
-   "title": "Research Scientist Intern - FAIR Chemistry",
-   "company": "Meta",
-   "location": "SF",
-   "url": "https://www.metacareers.com/jobs/2162858564439476",
-   "board": "",
-   "jid": "1d987e0c-f34d-40f3-9d6b-aac26b690333",
-   "posted": "2026-10-22",
-   "found": "2026-10-22",
-   "phd": false
-  },
-  {
    "id": "5896dd4f99d2bb11",
    "pri": "",
    "src": "amazon",
@@ -4553,20 +4539,6 @@
    "phd": false
   },
   {
-   "id": "968f6b5e14b1a5cc",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "Data Scientist, Intern (PhD)",
-   "company": "Duolingo",
-   "location": "New York, NY; Pittsburgh, PA",
-   "url": "https://careers.duolingo.com/jobs/8888848002?gh_jid=8888848002",
-   "board": "duolingo",
-   "jid": "8888848002",
-   "posted": "2026-10-15",
-   "found": "2026-10-15",
-   "phd": true
-  },
-  {
    "id": "61ee6be5e9c2e416",
    "pri": "NYC",
    "src": "greenhouse",
@@ -4578,6 +4550,20 @@
    "jid": "8893030002",
    "posted": "2026-10-15",
    "found": "2026-12-06",
+   "phd": true
+  },
+  {
+   "id": "968f6b5e14b1a5cc",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "Data Scientist, Intern (PhD)",
+   "company": "Duolingo",
+   "location": "New York, NY; Pittsburgh, PA",
+   "url": "https://careers.duolingo.com/jobs/8888848002?gh_jid=8888848002",
+   "board": "duolingo",
+   "jid": "8888848002",
+   "posted": "2026-10-15",
+   "found": "2026-10-15",
    "phd": true
   },
   {
