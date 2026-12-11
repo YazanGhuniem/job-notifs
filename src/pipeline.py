@@ -520,6 +520,18 @@ SITE_STATUSES = ("ready", "applied", "interview", "offer", "rejected", "passed",
 RELAY_KEEP_DAYS = 3
 
 
+def _fail(rec: dict, why: str) -> None:
+    """err / err_at: why the last attempt for this job failed, shown on the
+    site until something succeeds."""
+    rec["err"] = str(why)[:300]
+    rec["err_at"] = _now().isoformat(timespec="seconds")
+
+
+def _clear_err(rec: dict) -> None:
+    rec.pop("err", None)
+    rec.pop("err_at", None)
+
+
 def _clip(v, n: int) -> str:
     return str(v or "").strip()[:n]
 
@@ -564,13 +576,13 @@ def handle_site_request(tg, store: PrivateStore, req: dict, docs: Path | None) -
     if req["kind"] == "tailor":
         note = _clip(req.get("note"), 500)
         rec = store.track(uid, info)
-        rec.pop("err", None)
+        _clear_err(rec)
         out = _approve(tg, store, uid, info, note=note, redo=bool(req.get("redo")))
         desc = str(req.get("desc") or "").strip()
         if desc and len(desc) >= 100:
             rec["desc"] = desc[:15000]
         if rec.get("status") != "approved":
-            rec["err"] = out
+            _fail(rec, out)
         return f"tailor {uid}: {out}"
     status = req.get("status")
     if status not in SITE_STATUSES:
@@ -642,8 +654,8 @@ def build_resumes(tg, store: PrivateStore, llm, profile: str, session,
                           "(copy it from the posting) and I'll build from that.")
             store.link_message(mid, uid)
             store.set_status(uid, "new")
-            rec["err"] = ("Couldn't read the job page. Paste the job description "
-                          "and build again.")
+            _fail(rec, "Couldn't read the job page. Paste the job description "
+                       "and build again.")
             continue
         data = resume_mod.tailor(
             llm, profile, company=rec.get("company"), title=rec.get("title"),
@@ -653,7 +665,7 @@ def build_resumes(tg, store: PrivateStore, llm, profile: str, session,
             rec["attempts"] = rec.get("attempts", 0) + 1
             if rec["attempts"] >= 3:
                 store.set_status(uid, "new")
-                rec["err"] = f"Resume failed 3 times ({llm.error}). Try again."
+                _fail(rec, f"Resume failed 3 times ({llm.error}). Try again.")
                 tg.send(f"⚠️ Resume for <b>{_esc(rec.get('company'))}</b> failed "
                         f"3 times ({_esc(llm.error)}). Tap 📝 again to retry.")
                 refresh_buttons(tg, rec, uid)
@@ -663,7 +675,7 @@ def build_resumes(tg, store: PrivateStore, llm, profile: str, session,
         except Exception as e:  # noqa: BLE001
             tg.send(f"⚠️ Couldn't render the PDF for {_esc(rec.get('company'))}: "
                     f"{_esc(e)}")
-            rec["err"] = f"Couldn't render the PDF: {e}"[:300]
+            _fail(rec, f"Couldn't render the PDF: {e}")
             # Back to "new": left approved, every run would pay for a rebuild.
             store.set_status(uid, "new")
             refresh_buttons(tg, rec, uid)
@@ -686,7 +698,7 @@ def build_resumes(tg, store: PrivateStore, llm, profile: str, session,
         if pages > 1:
             caption += f"\n⚠️ Runs to {pages} pages. Trim before sending."
         store.set_status(uid, "ready")
-        rec.pop("err", None)
+        _clear_err(rec)
         mid = tg.send_document(pdf, fname, caption,
                                buttons=resume_buttons(uid, "ready"),
                                reply_to=rec.get("alert_msg"))

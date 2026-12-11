@@ -115,7 +115,7 @@ def write_private(store, out_dir: Path) -> bool:
         return False
     keep = ("company", "title", "url", "location", "status", "history",
             "resume_file", "resume_name", "fit", "note", "priority",
-            "first_seen", "applied_with", "applied_at", "err")
+            "first_seen", "applied_with", "applied_at", "err", "err_at")
     vkeep = ("v", "file", "text", "name", "at", "src", "note", "pages")
 
     def row(r: dict) -> dict:
