@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11 17:16 UTC",
- "count": 604,
+ "updated": "2026-12-11 17:44 UTC",
+ "count": 603,
  "jobs": [
   {
    "id": "43879442e931aded",
@@ -4646,20 +4646,6 @@
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557041012",
    "board": "",
    "jid": "92c6c447-d7fb-4cd9-9aa9-9cfbf26ab161",
-   "posted": "2026-10-14",
-   "found": "2026-10-15",
-   "phd": false
-  },
-  {
-   "id": "4d71f67fffcc6f47",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Display Array Modeling Engineer Intern",
-   "company": "Meta",
-   "location": "Sunnyvale, CA",
-   "url": "https://www.metacareers.com/jobs/2773227806411499",
-   "board": "",
-   "jid": "0e475b18-f88f-4d64-85ff-cdf2f7c6190c",
    "posted": "2026-10-14",
    "found": "2026-10-15",
    "phd": false
