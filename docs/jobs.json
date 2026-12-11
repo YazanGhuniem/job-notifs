@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11 07:49 UTC",
- "count": 605,
+ "updated": "2026-12-11 08:19 UTC",
+ "count": 606,
  "jobs": [
   {
    "id": "50a7e17b69167536",
@@ -54,6 +54,20 @@
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557132582",
    "board": "",
    "jid": "cdbfcf0e-f9fa-42c7-8b9a-80937f4b28ce",
+   "posted": "2026-12-10",
+   "found": "2026-12-11",
+   "phd": false
+  },
+  {
+   "id": "02fa6b9682a4947c",
+   "pri": "California",
+   "src": "simplify",
+   "title": "Design Engineer Intern",
+   "company": "Adobe",
+   "location": "SF | San Jose, CA",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Engineering-Designer_R173616",
+   "board": "",
+   "jid": "1b4c62fa-cacc-4b8f-83f9-0b6e8ba11151",
    "posted": "2026-12-10",
    "found": "2026-12-11",
    "phd": false
@@ -1151,20 +1165,6 @@
    "phd": false
   },
   {
-   "id": "522d0a39872b08dd",
-   "pri": "NYC",
-   "src": "eightfold",
-   "title": "Machine Learning/AI Engineer Intern (Master's or PhD), Summer 2027",
-   "company": "Netflix",
-   "location": "Los Gatos,California,United States of America | Los Angeles,California,United States of America | New York,New York,United States of America",
-   "url": "https://explore.jobs.netflix.net/careers/job/790319819644",
-   "board": "",
-   "jid": "JR43907",
-   "posted": "2026-11-30",
-   "found": "2026-12-04",
-   "phd": true
-  },
-  {
    "id": "5d2e38fdbe51cf97",
    "pri": "NYC",
    "src": "eightfold",
@@ -1174,6 +1174,20 @@
    "url": "https://explore.jobs.netflix.net/careers/job/790319819645",
    "board": "",
    "jid": "JR43905",
+   "posted": "2026-11-30",
+   "found": "2026-12-04",
+   "phd": true
+  },
+  {
+   "id": "522d0a39872b08dd",
+   "pri": "NYC",
+   "src": "eightfold",
+   "title": "Machine Learning/AI Engineer Intern (Master's or PhD), Summer 2027",
+   "company": "Netflix",
+   "location": "Los Gatos,California,United States of America | Los Angeles,California,United States of America | New York,New York,United States of America",
+   "url": "https://explore.jobs.netflix.net/careers/job/790319819644",
+   "board": "",
+   "jid": "JR43907",
    "posted": "2026-11-30",
    "found": "2026-12-04",
    "phd": true
@@ -5253,20 +5267,6 @@
    "phd": false
   },
   {
-   "id": "adca4998f01afade",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "AI/ML PhD Intern (Summer 2027)",
-   "company": "Sigma Computing",
-   "location": "New York, New York",
-   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8015269003",
-   "board": "sigmacomputing",
-   "jid": "8015269003",
-   "posted": "2026-10-06",
-   "found": "2026-12-06",
-   "phd": true
-  },
-  {
    "id": "668c944ca37dec17",
    "pri": "California",
    "src": "greenhouse",
@@ -5276,6 +5276,20 @@
    "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7861424003",
    "board": "sigmacomputing",
    "jid": "7861424003",
+   "posted": "2026-10-06",
+   "found": "2026-12-06",
+   "phd": true
+  },
+  {
+   "id": "adca4998f01afade",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "AI/ML PhD Intern (Summer 2027)",
+   "company": "Sigma Computing",
+   "location": "New York, New York",
+   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8015269003",
+   "board": "sigmacomputing",
+   "jid": "8015269003",
    "posted": "2026-10-06",
    "found": "2026-12-06",
    "phd": true
@@ -7003,20 +7017,6 @@
    "phd": false
   },
   {
-   "id": "b696a288a6588e92",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
-   "company": "Lyft",
-   "location": "New York, NY",
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
-   "board": "Lyft",
-   "jid": "8796124002",
-   "posted": "2026-09-11",
-   "found": "2026-09-11",
-   "phd": false
-  },
-  {
    "id": "e6711c48cd1a9dfe",
    "pri": "California",
    "src": "greenhouse",
@@ -7026,6 +7026,20 @@
    "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
    "board": "Lyft",
    "jid": "8767723002",
+   "posted": "2026-09-11",
+   "found": "2026-09-11",
+   "phd": false
+  },
+  {
+   "id": "b696a288a6588e92",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
+   "company": "Lyft",
+   "location": "New York, NY",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
+   "board": "Lyft",
+   "jid": "8796124002",
    "posted": "2026-09-11",
    "found": "2026-09-11",
    "phd": false
