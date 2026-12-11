@@ -8,8 +8,9 @@ name: respond
 # is waiting and stops right there if not, so an idle run takes seconds and
 # barely holds the group.
 on:
+  # Started by listen.yml the moment something is waiting (src/listen.py).
+  # The cron is only a fallback: GitHub fires it about twice a day.
   schedule:
-    # Offset from the scraper (:00/:30) so they rarely collide.
     - cron: '5-59/10 * * * *'
   workflow_dispatch:
 
@@ -30,6 +31,11 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         run: |
+          # The listener only dispatches when there's work (a tap, or a
+          # request from the site that Telegram can't see), so always run.
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "pending=dispatched" >> "$GITHUB_OUTPUT"; exit 0
+          fi
           n=$(curl -s "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/getUpdates?limit=1&timeout=0" \
               | python3 -c "import sys,json; print(len(json.load(sys.stdin).get('result', [])))" 2>/dev/null || echo 0)
           echo "pending=$n" >> "$GITHUB_OUTPUT"
@@ -64,4 +70,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add state/ docs/
           git diff --staged --quiet || git commit -m "respond: $(date -u +%FT%TZ) [skip ci]"
-          git push
+          # main may have moved (a code push) since checkout; replay on top.
+          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done; exit 1

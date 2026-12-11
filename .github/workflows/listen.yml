@@ -1,0 +1,62 @@
+name: listen
+
+# Starts respond.yml the moment you tap or send something (Telegram or the
+# site), and check.yml every 30 minutes. GitHub's own cron fires those
+# workflows only about twice a day, which is why the bot used to go silent.
+# See src/listen.py.
+#
+# One job runs for ~5h40m (Actions caps a job at 6h), then dispatches its
+# successor, which waits in the concurrency group and takes over as this one
+# exits. The hourly cron is only a safety net that restarts the chain if it
+# ever breaks; while a listener is running, a cron run just waits its turn.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 * * * *'
+
+concurrency:
+  group: listener
+  cancel-in-progress: false
+
+permissions:
+  actions: write      # dispatch respond / check / the next listener
+  contents: read
+
+jobs:
+  listen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - run: echo "STARTED=$(date +%s)" >> "$GITHUB_ENV"
+
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Listen
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          SITE_PASSPHRASE: ${{ secrets.SITE_PASSPHRASE }}
+          LISTEN_MINUTES: '340'
+        run: python -m src.listen
+
+      # If the listener died after running a while (a network blip, a
+      # runner hiccup), start a fresh one rather than waiting for the
+      # unreliable hourly cron. One that dies within 10 minutes is broken,
+      # and restarting it would only loop, so it's left for the cron.
+      - name: Restart after a crash
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ $(( $(date +%s) - STARTED )) -gt 600 ]; then
+            sleep 30 && gh workflow run listen.yml --ref "${GITHUB_REF_NAME}"
+          else
+            echo "failed within 10 minutes of starting; not restarting"
+          fi

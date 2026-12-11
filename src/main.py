@@ -90,6 +90,9 @@ def interact(tg, store, llm, profile, session, ai_cfg, by_uid, local) -> None:
     n = pipeline.process_updates(tg, store, by_uid, ai_cfg, DOCS)
     if n:
         print(f"handled {n} Telegram updates")
+    n = pipeline.process_site_requests(tg, store, DOCS)
+    if n:
+        print(f"handled {n} site requests")
     pipeline.send_digest_queue(
         tg, store, hour_utc=int((ai_cfg.get("digest") or {}).get("hour_utc", 13)))
     built = pipeline.build_resumes(tg, store, llm, profile, session, ai_cfg,
@@ -255,6 +258,10 @@ def main() -> int:
         n = pipeline.process_updates(tg, store, by_uid, ai_cfg, DOCS)
         if n:
             print(f"handled {n} Telegram updates")
+    if not args.dry_run and not args.build_site:
+        n = pipeline.process_site_requests(tg, store, DOCS)
+        if n:
+            print(f"handled {n} site requests")
 
     if (not args.dry_run or args.score) and not bootstrap and not args.digest \
             and not args.build_site:   # a site rebuild must never spend AI calls
