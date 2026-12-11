@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 06:17 UTC",
+ "updated": "2026-12-11 06:48 UTC",
  "count": 605,
  "jobs": [
   {
@@ -2733,20 +2733,6 @@
    "phd": true
   },
   {
-   "id": "fcba9479967ece23",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Machine Learning Engineer Intern",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7703899923206867205",
-   "board": "",
-   "jid": "559f2104-6ca2-4331-8157-be28b1324602",
-   "posted": "2026-11-03",
-   "found": "2026-11-03",
-   "phd": false
-  },
-  {
    "id": "f0843714ad9267bb",
    "pri": "NYC",
    "src": "simplify",
@@ -5052,6 +5038,20 @@
    "url": "https://lifeattiktok.com/search/7694040502082521397",
    "board": "",
    "jid": "8b0296b6-e7e6-41b4-a423-68e926dd861f",
+   "posted": "2026-10-08",
+   "found": "2026-10-08",
+   "phd": false
+  },
+  {
+   "id": "e7e64eaead485734",
+   "pri": "California",
+   "src": "simplify",
+   "title": "Machine Learning Engineer Intern",
+   "company": "TikTok",
+   "location": "San Jose, CA",
+   "url": "https://lifeattiktok.com/search/7694045967754889477",
+   "board": "",
+   "jid": "f5c083c4-8c51-47e5-b0b9-9e74ab87ed5f",
    "posted": "2026-10-08",
    "found": "2026-10-08",
    "phd": false
