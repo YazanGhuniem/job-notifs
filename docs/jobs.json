@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 10:38 UTC",
+ "updated": "2026-12-11 11:08 UTC",
  "count": 605,
  "jobs": [
   {
@@ -5253,20 +5253,6 @@
    "phd": false
   },
   {
-   "id": "668c944ca37dec17",
-   "pri": "California",
-   "src": "greenhouse",
-   "title": "AI/ML PhD Intern (Summer 2027)",
-   "company": "Sigma Computing",
-   "location": "San Francisco, CA",
-   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7861424003",
-   "board": "sigmacomputing",
-   "jid": "7861424003",
-   "posted": "2026-10-06",
-   "found": "2026-12-06",
-   "phd": true
-  },
-  {
    "id": "adca4998f01afade",
    "pri": "NYC",
    "src": "greenhouse",
@@ -5276,6 +5262,20 @@
    "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8015269003",
    "board": "sigmacomputing",
    "jid": "8015269003",
+   "posted": "2026-10-06",
+   "found": "2026-12-06",
+   "phd": true
+  },
+  {
+   "id": "668c944ca37dec17",
+   "pri": "California",
+   "src": "greenhouse",
+   "title": "AI/ML PhD Intern (Summer 2027)",
+   "company": "Sigma Computing",
+   "location": "San Francisco, CA",
+   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7861424003",
+   "board": "sigmacomputing",
+   "jid": "7861424003",
    "posted": "2026-10-06",
    "found": "2026-12-06",
    "phd": true
@@ -7003,20 +7003,6 @@
    "phd": false
   },
   {
-   "id": "e6711c48cd1a9dfe",
-   "pri": "California",
-   "src": "greenhouse",
-   "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
-   "company": "Lyft",
-   "location": "San Francisco, CA",
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
-   "board": "Lyft",
-   "jid": "8767723002",
-   "posted": "2026-09-11",
-   "found": "2026-09-11",
-   "phd": false
-  },
-  {
    "id": "b696a288a6588e92",
    "pri": "NYC",
    "src": "greenhouse",
@@ -7026,6 +7012,20 @@
    "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
    "board": "Lyft",
    "jid": "8796124002",
+   "posted": "2026-09-11",
+   "found": "2026-09-11",
+   "phd": false
+  },
+  {
+   "id": "e6711c48cd1a9dfe",
+   "pri": "California",
+   "src": "greenhouse",
+   "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
+   "company": "Lyft",
+   "location": "San Francisco, CA",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
+   "board": "Lyft",
+   "jid": "8767723002",
    "posted": "2026-09-11",
    "found": "2026-09-11",
    "phd": false
