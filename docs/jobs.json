@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 02:44 UTC",
+ "updated": "2026-12-11 03:14 UTC",
  "count": 606,
  "jobs": [
   {
@@ -670,20 +670,6 @@
    "url": "https://www.metacareers.com/jobs/2145755106044175",
    "board": "",
    "jid": "f2c9a375-f900-495f-8a2e-dce3d651f746",
-   "posted": "2026-12-03",
-   "found": "2026-12-04",
-   "phd": false
-  },
-  {
-   "id": "44746c06bb525dc1",
-   "pri": "",
-   "src": "simplify",
-   "title": "Research Scientist Intern - Robotics Sim-to-Real Learning",
-   "company": "Meta",
-   "location": "Redmond, WA",
-   "url": "https://www.metacareers.com/jobs/2080894872740181",
-   "board": "",
-   "jid": "9d127811-bd27-4937-abfb-0232529b511a",
    "posted": "2026-12-03",
    "found": "2026-12-04",
    "phd": false
@@ -5281,6 +5267,20 @@
    "phd": false
   },
   {
+   "id": "668c944ca37dec17",
+   "pri": "California",
+   "src": "greenhouse",
+   "title": "AI/ML PhD Intern (Summer 2027)",
+   "company": "Sigma Computing",
+   "location": "San Francisco, CA",
+   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7861424003",
+   "board": "sigmacomputing",
+   "jid": "7861424003",
+   "posted": "2026-10-06",
+   "found": "2026-12-06",
+   "phd": true
+  },
+  {
    "id": "adca4998f01afade",
    "pri": "NYC",
    "src": "greenhouse",
@@ -5295,17 +5295,17 @@
    "phd": true
   },
   {
-   "id": "668c944ca37dec17",
-   "pri": "California",
-   "src": "greenhouse",
-   "title": "AI/ML PhD Intern (Summer 2027)",
-   "company": "Sigma Computing",
-   "location": "San Francisco, CA",
-   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7861424003",
-   "board": "sigmacomputing",
-   "jid": "7861424003",
+   "id": "540f288054d5d4eb",
+   "pri": "NYC",
+   "src": "simplify",
+   "title": "Software Engineer Intern - Systems and Infrastructure - PhD",
+   "company": "Meta",
+   "location": "Seattle, WA | Burlingame, CA | Redmond, WA | Menlo Park, CA | NYC | Bellevue, WA | Sunnyvale, CA",
+   "url": "https://www.metacareers.com/jobs/945520495299801",
+   "board": "",
+   "jid": "966f0f0e-d5c7-48c6-ac8f-b3f2ca30d81a",
    "posted": "2026-10-06",
-   "found": "2026-12-06",
+   "found": "2026-10-06",
    "phd": true
   },
   {
