@@ -207,6 +207,50 @@ dialog input[type=password] { width:100%; padding:9px 12px; border:1px solid var
   filter:brightness(1.4); }
 .scrim { display:none; }
 
+/* applications: each job you asked a resume for, with its resumes */
+.apps-head { display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin-bottom:12px; }
+.apps-head .spacer { flex:1; }
+.app { background:var(--panel); border:1px solid var(--line); border-radius:var(--r); padding:14px 16px; margin-bottom:12px; }
+.app .co { font-weight:600; display:flex; gap:6px; align-items:center; flex-wrap:wrap; }
+.app .title { font-size:15px; display:inline-block; margin:3px 0 1px; }
+.app .meta { font-size:12.5px; color:var(--muted); }
+.app .why { margin-top:6px; }
+.app .note { font-size:12.5px; margin-top:8px; padding:6px 8px; background:var(--bg); border-radius:6px; white-space:pre-wrap; }
+.box { margin-top:10px; padding:9px 11px; border-radius:8px; font-size:13px; }
+.box.busy { background:var(--accent-soft); color:var(--accent); }
+.box.bad { background:var(--bad-soft); color:var(--bad); }
+.box.warn { background:var(--mid-soft); color:var(--mid); }
+.box .linkbtn { padding:0 0 0 6px; font-size:13px; font-weight:600; }
+.spin { display:inline-block; width:11px; height:11px; border:2px solid currentColor; border-right-color:transparent;
+  border-radius:50%; animation:spin .8s linear infinite; vertical-align:-1px; margin-right:7px; }
+@keyframes spin { to { transform:rotate(360deg); } }
+.vers { display:flex; gap:6px; flex-wrap:wrap; align-items:center; margin-top:12px; }
+.vers .lbl { font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:.5px; font-weight:600; margin-right:2px; }
+.vpill { border:1px solid var(--line); background:var(--panel); border-radius:99px; padding:3px 10px; font-size:12.5px; cursor:pointer; }
+.vpill.on { border-color:var(--accent); color:var(--accent); background:var(--accent-soft); font-weight:600; }
+.vmeta { font-size:12.5px; color:var(--muted); margin-top:6px; }
+.app .acts { margin-top:10px; flex-wrap:wrap; }
+.act.go { color:var(--accent); border-color:var(--accent); }
+.act.good { color:var(--good); border-color:var(--good); }
+.act.badc { color:var(--bad); }
+.act[disabled] { opacity:.5; cursor:default; }
+.hist { font-size:12px; color:var(--faint); margin-top:9px; }
+.resume-doc { margin-top:10px; border:1px solid var(--line); border-radius:8px; padding:18px 20px; background:#fff; color:#000;
+  font:12.5px/1.3 "Times New Roman", Times, serif; overflow-x:auto; }
+.resume-doc h1 { text-align:center; font-size:20px; margin:0; }
+.resume-doc .ct { text-align:center; font-size:11.5px; margin:2px 0 6px; }
+.resume-doc h2 { font-size:12.5px; text-transform:uppercase; border-bottom:1px solid #000; margin:9px 0 3px; padding-bottom:1px; }
+.resume-doc .r { display:flex; justify-content:space-between; gap:12px; }
+.resume-doc .r span:last-child { white-space:nowrap; font-weight:bold; }
+.resume-doc .sub { font-style:italic; }
+.resume-doc ul { margin:1px 0 4px; padding-left:16px; }
+.resume-doc pre { white-space:pre-wrap; font:inherit; margin:0; }
+.ainotes { font-size:12.5px; color:var(--muted); margin-top:8px; }
+.field { width:100%; padding:9px 12px; border:1px solid var(--line); border-radius:8px; background:var(--bg); margin:5px 0; }
+textarea.field { resize:vertical; min-height:70px; }
+dialog.wide { max-width:540px; }
+dialog label.lbl { display:block; font-size:12.5px; color:var(--muted); margin-top:8px; }
+
 /* ---- small screens ---- */
 .mobile-only { display:none; }
 @media (max-width: 900px) {
@@ -302,6 +346,14 @@ dialog input[type=password] { width:100%; padding:9px 12px; border:1px solid var
       <div class="stats" id="stats"></div>
       <div class="board" id="board"></div>
     </section>
+    <section id="apps" hidden>
+      <div class="apps-head">
+        <div class="seg" id="appF"></div>
+        <span class="spacer"></span>
+        <button class="btn primary" id="newApp">＋ Resume for any job</button>
+      </div>
+      <div id="appList"></div>
+    </section>
   </main>
 </div>
 
@@ -310,13 +362,34 @@ dialog input[type=password] { width:100%; padding:9px 12px; border:1px solid var
 <dialog id="dlg">
   <form method="dialog" id="unlockForm">
     <h3>Unlock your data</h3>
-    <div class="hint">Adds fit scores, resumes and the applications you track from Telegram. Decrypted here in your browser; nothing is sent anywhere.</div>
+    <div class="hint">Adds fit scores, your resumes and applications, and lets you build resumes from this page. Decrypted here in your browser; the passphrase never leaves it.</div>
     <input type="password" id="pw" placeholder="Passphrase" autocomplete="current-password" required>
     <label class="check"><input type="checkbox" id="remember" checked> Remember on this device</label>
     <div class="err" id="err"></div>
     <div style="display:flex; gap:8px; justify-content:flex-end; margin-top:8px">
       <button class="btn" value="cancel" formnovalidate>Cancel</button>
       <button class="btn primary" value="ok">Unlock</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="tailorDlg" class="wide">
+  <form method="dialog" id="tailorForm">
+    <h3 id="tHead">Tailor a resume</h3>
+    <div class="hint" id="tJob"></div>
+    <div id="tLinkWrap">
+      <label class="lbl" for="tUrl">Job link</label>
+      <input class="field" id="tUrl" type="url" placeholder="https://…" autocomplete="off">
+    </div>
+    <label class="lbl" for="tDesc" id="tDescLbl">Job description</label>
+    <textarea class="field" id="tDesc" rows="4"></textarea>
+    <label class="lbl" for="tNote">Note for this resume (optional)</label>
+    <textarea class="field" id="tNote" rows="2" placeholder="e.g. lean on the ML work"></textarea>
+    <div class="hint">Built from your experience file with the same checks as on Telegram. It shows up under <b>Applications</b>, usually within 2–5 minutes, and is also sent to Telegram.</div>
+    <div class="err" id="tErr"></div>
+    <div style="display:flex; gap:8px; justify-content:flex-end; margin-top:8px">
+      <button class="btn" value="cancel" formnovalidate>Cancel</button>
+      <button class="btn primary" value="ok" id="tGo">Build resume</button>
     </div>
   </form>
 </dialog>
@@ -330,11 +403,12 @@ dialog input[type=password] { width:100%; padding:9px 12px; border:1px solid var
     <kbd>s</kbd><span>Save for later</span>
     <kbd>a</kbd><span>Mark applied</span>
     <kbd>x</kbd><span>Skip — not interested</span>
+    <kbd>r</kbd><span>Tailor a resume for this role</span>
     <kbd>m</kbd><span>Mute this company everywhere</span>
     <kbd>Space</kbd><span>Select (then s / a / x apply to all selected)</span>
     <kbd>u</kbd><span>Undo</span>
     <kbd>/</kbd><span>Search</span>
-    <kbd>1</kbd><span>…<kbd>6</kbd> switch view (Inbox, Saved, Applied, Skipped, All, Pipeline)</span>
+    <kbd>1</kbd><span>…<kbd>7</kbd> switch view (Inbox, Saved, Applied, Skipped, All, Pipeline, Applications)</span>
   </div>
   <form method="dialog" style="text-align:right"><button class="btn primary">Got it</button></form>
 </dialog>
@@ -404,10 +478,12 @@ const VIEWS = [
   ["skipped", "Skipped", "✕", s => s === "skipped"],
   ["all", "All roles", "☰", () => true],
   ["pipeline", "Pipeline", "▦", null],
+  ["apps", "Applications", "📄", null],
 ];
+const CUSTOM_VIEWS = ["pipeline", "apps"];
 const DATES = [["any","Any time"], ["since","Since last visit"], ["1","24 h"], ["3","3 days"], ["7","7 days"], ["30","30 days"]];
 const FITS = [[0,"Any"], [5,"5+"], [7,"7+"], [8,"8+"]];
-const DEF = { view:"inbox", date:"any", loc:[], role:[], season:[], co:[], fit:0, hidePhd:true, group:false, sort:"new" };
+const DEF = { view:"inbox", date:"any", loc:[], role:[], season:[], co:[], fit:0, hidePhd:true, group:false, sort:"new", appf:"all" };
 
 let JOBS = [], BYKEY = new Map();
 let PRIV = null, PRIVENV = null, PASS = null, PRIV_BY_URL = new Map();
@@ -555,6 +631,13 @@ function resumeBtn(rec, s, markedAt) {
   return `<button class="act${ap ? " sent" : ""}" ${attrs(main)}>${label}</button>${others}`;
 }
 
+function tailorBtn(j, rec) {
+  if (resumeVersions(rec).length) return "";
+  const busy = (rec && rec.status === "approved") || REQS["tailor:" + j.id];
+  return busy ? `<button class="act go" data-goapps="1" title="See it under Applications">⏳ Building…</button>`
+    : `<button class="act go" data-tailor="${esc(j.key)}" title="Tailor a resume for this role (r)">📝 Resume</button>`;
+}
+
 function rowHtml(j, i, T) {
   const st = statusOf(j.key, j), f = fitOf(j);
   const isNew = st.s === "" && PREV && (j.found || "") >= PREV;
@@ -580,6 +663,7 @@ function rowHtml(j, i, T) {
     </div>
     <div class="acts">
       ${resumeBtn(st.rec, st.s, (TRACK[j.key] || {}).t)}
+      ${tailorBtn(j, st.rec)}
       <button class="act${on("saved")}" data-act="saved" title="Save for later (s)">★ Save</button>
       <button class="act${on("applied")}" data-act="applied" title="Mark applied (a)">✓ Applied</button>
       <button class="act${on("skipped")}" data-act="skipped" title="Skip (x)">✕</button>
@@ -627,6 +711,7 @@ function renderViews() {
     for (const [k, , , fn] of VIEWS) if (fn && fn(s)) counts[k]++;
   }
   counts.pipeline = pipelineItems().filter(([, , st]) => st.s !== "skipped").length;
+  counts.apps = PRIV || Object.keys(REQS).length ? appItems().length : "";
   const html = VIEWS.map(([k, label, ic]) =>
     `<button class="view${S.view === k ? " on" : ""}" data-view="${k}"><span class="ic">${ic}</span>${label}<span class="n">${counts[k] ?? ""}</span></button>`).join("");
   $("views").innerHTML = html;
@@ -739,14 +824,17 @@ function renderPipeline() {
 function render(keepScroll) {
   compute();
   if (CUR >= VIEW.length) CUR = VIEW.length - 1;
-  const pipe = S.view === "pipeline";
-  $("pipeline").hidden = !pipe;
-  $("list").hidden = pipe;
-  $("groupWrap").hidden = pipe;
-  $("sort").hidden = pipe;
-  $("activef").hidden = pipe;
-  if (pipe) { $("more").hidden = true; renderPipeline(); $("count").textContent = ""; }
-  else {
+  const custom = CUSTOM_VIEWS.includes(S.view);
+  $("pipeline").hidden = S.view !== "pipeline";
+  $("apps").hidden = S.view !== "apps";
+  $("list").hidden = custom;
+  $("groupWrap").hidden = custom;
+  $("sort").hidden = custom;
+  $("activef").hidden = custom;
+  if (custom) {
+    $("more").hidden = true; $("count").textContent = "";
+    S.view === "pipeline" ? renderPipeline() : renderApps();
+  } else {
     renderList();
     $("count").textContent = `${VIEW.length.toLocaleString()} role${VIEW.length === 1 ? "" : "s"}`;
   }
@@ -861,10 +949,11 @@ async function decrypt(env, pass) {
 }
 async function unlock(pass, remember) {
   if (!PRIVENV) throw new Error("No private data has been published yet — it appears after the first fit score or resume.");
-  PRIV = JSON.parse(new TextDecoder().decode(await decrypt(PRIVENV, pass)));
   PASS = pass;
-  PRIV_BY_URL = new Map(Object.values(PRIV.jobs).filter(r => r.url).map(r => [r.url, r]));
+  try { await refreshPriv(); } catch (e) { PASS = null; throw e; }
   if (remember) localStorage.setItem("radar-pass", pass);
+  reconcile();
+  startPolling();
   $("lockBtn").textContent = "🔓 Lock";
   $("fitFacet").hidden = false;
   $("sort").querySelector('[value="fit"]').hidden = false;
@@ -872,6 +961,7 @@ async function unlock(pass, remember) {
 }
 function lock() {
   PRIV = null; PASS = null; PRIV_BY_URL = new Map(); localStorage.removeItem("radar-pass");
+  SEAL = null; TEXT.clear(); OPEN.clear();
   $("lockBtn").textContent = "🔒 Unlock";
   $("fitFacet").hidden = true;
   $("sort").querySelector('[value="fit"]').hidden = true;
@@ -890,12 +980,346 @@ async function downloadResume(file, name) {
 }
 
 // ---------------------------------------------------------------------------
+// Asking the bot for things without Telegram (src/relay.py)
+//
+// The page is static, so a request goes to a private ntfy.sh topic, sealed
+// with the same passphrase encryption as the rest of your data. The bot
+// watches the topic, acts within about a minute, and publishes the result
+// in private.json, which this page polls while anything is in flight.
+// ---------------------------------------------------------------------------
+const RELAY = "https://ntfy.sh/";
+let REQS = LS.get("reqs", {});        // "tailor:<id>" | "status:<id>" -> {kind, id, t, ...}
+const saveReqs = () => LS.set("reqs", REQS);
+const hexOf = buf => [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, "0")).join("");
+const hashHex = async (alg, s) => hexOf(await crypto.subtle.digest(alg, new TextEncoder().encode(s)));
+const topicFor = async pass => "radar-" + (await hashHex("SHA-256", "job-notifs relay v1:" + pass)).slice(0, 32);
+function b64of(u8) {
+  let s = "";
+  for (let i = 0; i < u8.length; i += 8192) s += String.fromCharCode.apply(null, u8.subarray(i, i + 8192));
+  return btoa(s);
+}
+let SEAL = null;                       // one derived key per page load: PBKDF2 is slow on phones
+async function seal(obj, pass) {
+  if (!SEAL || SEAL.pass !== pass) {
+    const salt = crypto.getRandomValues(new Uint8Array(16));
+    const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(pass), "PBKDF2", false, ["deriveKey"]);
+    const key = await crypto.subtle.deriveKey({ name:"PBKDF2", salt, iterations:210000, hash:"SHA-256" },
+      base, { name:"AES-GCM", length:256 }, false, ["encrypt"]);
+    SEAL = { pass, salt, key };
+  }
+  const iv = crypto.getRandomValues(new Uint8Array(12));
+  const ct = await crypto.subtle.encrypt({ name:"AES-GCM", iv }, SEAL.key, new TextEncoder().encode(JSON.stringify(obj)));
+  return { v:1, salt:b64of(SEAL.salt), iv:b64of(iv), ct:b64of(new Uint8Array(ct)) };
+}
+async function sendToBot(body) {
+  if (!PASS) throw new Error("unlock first");
+  const req = { ...body, rid: hexOf(crypto.getRandomValues(new Uint8Array(16))), at: new Date().toISOString() };
+  const r = await fetch(RELAY + await topicFor(PASS), { method:"POST", body: JSON.stringify(await seal(req, PASS)) });
+  if (!r.ok) throw new Error(`relay answered ${r.status}`);
+}
+
+let AFTER_UNLOCK = null;
+function needUnlock(then) {
+  AFTER_UNLOCK = then;
+  $("err").textContent = "Unlock to build resumes and see your applications.";
+  $("dlg").showModal(); $("pw").focus();
+}
+
+// What a request needs to name a job from the list (the bot fetches the
+// full posting itself; board + job id let it use Greenhouse's API).
+function jobCtx(j) {
+  return { id: j.id, company: j.company, title: j.title, fields: { id: j.id, company: j.company, title: j.title,
+    url: j.url, location: j.location, ats: j.src || "", board: j.board || "", job_id: j.jid || "", pri: j.pri || "" } };
+}
+let TAILOR = null;
+function openTailor(ctx) {
+  if (!PASS) return needUnlock(() => openTailor(ctx));
+  TAILOR = ctx;
+  const custom = !ctx.id;
+  $("tHead").textContent = ctx.redo ? "Rebuild this resume" : "Tailor a resume";
+  $("tJob").innerHTML = custom ? "Paste the job's link, its description, or both. Pasting the description works for pages the bot can't open (LinkedIn, logins)."
+    : `<b>${esc(ctx.company || "This job")}</b>${ctx.title ? " · " + esc(ctx.title) : ""}`;
+  $("tLinkWrap").hidden = !custom;
+  $("tDescLbl").textContent = custom ? "Job description" : "Job description (only if the bot couldn't read the page)";
+  $("tDesc").hidden = $("tDescLbl").hidden = !custom && !ctx.needDesc;
+  $("tDesc").placeholder = "Paste the whole posting";
+  $("tGo").textContent = ctx.redo ? "Rebuild" : "Build resume";
+  $("tGo").disabled = false;
+  for (const id of ["tUrl", "tDesc", "tNote"]) $(id).value = "";
+  $("tErr").textContent = "";
+  $("tailorDlg").showModal();
+  (custom ? $("tUrl") : ctx.needDesc ? $("tDesc") : $("tNote")).focus();
+}
+$("tailorForm").addEventListener("submit", async e => {
+  if (e.submitter && e.submitter.value === "cancel") return;
+  e.preventDefault();
+  const c = TAILOR, fail = m => { $("tErr").textContent = m; $("tGo").disabled = false; };
+  const note = $("tNote").value.trim(), desc = $("tDesc").hidden ? "" : $("tDesc").value.trim();
+  if (desc && desc.length < 100) return fail("That description looks too short. Paste the whole posting.");
+  const body = { kind:"tailor", note, redo: !!c.redo };
+  if (desc) body.desc = desc.slice(0, 15000);
+  let id = c.id, label = { co: c.company || "", ti: c.title || "" };
+  if (!id) {
+    const url = $("tUrl").value.trim().replace(/[).,>]+$/, "");
+    if (url && !/^https?:\/\//i.test(url)) return fail("The link should start with https://");
+    if (!url && !desc) return fail("Paste a link or a job description.");
+    // Same ids the bot derives, so the request and its result line up.
+    if (url) { body.url = url; id = (await hashHex("SHA-1", url)).slice(0, 16); label.url = url; }
+    else id = "t" + (await hashHex("SHA-1", desc.slice(0, 2000))).slice(0, 15);
+    if (!label.co) label.co = url ? new URL(url).hostname.replace(/^www\./, "") : "Pasted job description";
+  } else Object.assign(body, c.fields || { id });
+  $("tGo").disabled = true;
+  $("tErr").textContent = "Sending…";
+  try { await sendToBot(body); }
+  catch (x) { return fail(`Couldn't reach the relay (${x.message}). Try again, or send it on Telegram.`); }
+  const r = PRIV && PRIV.jobs[id];
+  REQS["tailor:" + id] = { kind:"tailor", id, t: Date.now(), nv: resumeVersions(r).length, ...label };
+  saveReqs();
+  $("tailorDlg").close();
+  toast(c.redo ? "Rebuilding. The new version shows up under Applications." : "Building your resume. It shows up under Applications in a few minutes.", false);
+  startPolling();
+  render();
+});
+
+async function setRemoteStatus(id, status, v) {
+  if (!PASS) return needUnlock(() => setRemoteStatus(id, status, v));
+  try { await sendToBot({ kind:"status", id, status, ...(v ? { v } : {}) }); }
+  catch (x) { return toast(`Couldn't reach the relay (${x.message}). Try again.`, false); }
+  REQS["status:" + id] = { kind:"status", id, status, t: Date.now() };
+  saveReqs();
+  toast(`${APP_ST[status] || status}. Saving…`, false);
+  startPolling();
+  render();
+}
+
+// A request is settled once private.json shows the bot acted on it.
+const lastChange = r => Math.max(privTime(r), Date.parse(r.err_at || "") || 0,
+  ...resumeVersions(r).map(x => Date.parse(x.at || "") || 0));
+function reconcile() {        // true if any request settled
+  let changed = false;
+  for (const [k, q] of Object.entries(REQS)) {
+    const r = PRIV && PRIV.jobs[q.id];
+    const done = !!r && (q.kind === "tailor"
+      ? r.status === "approved" || resumeVersions(r).length > q.nv || (Date.parse(r.err_at || "") || 0) >= q.t - 120e3
+      : r.status === q.status);
+    if (done || Date.now() - q.t > 2 * 864e5) { delete REQS[k]; changed = true; }
+  }
+  if (changed) saveReqs();
+  return changed;
+}
+const busy = () => Object.keys(REQS).length || (PRIV && Object.values(PRIV.jobs).some(r => r.status === "approved"));
+let POLL = null;
+function startPolling() {
+  if (POLL || !busy()) return;
+  POLL = setInterval(async () => {
+    if (!busy() || !PASS) { clearInterval(POLL); POLL = null; return; }
+    let fresh = false;
+    try {
+      const env = await (await fetch("private.json?" + Date.now(), { cache:"no-store" })).json();
+      if (!PRIVENV || env.ct !== PRIVENV.ct) { PRIVENV = env; await refreshPriv(); fresh = true; }
+    } catch {}
+    // Re-render only on news (or on Applications, whose "waiting" notes age),
+    // so a list you're scrolling isn't rebuilt every 15 seconds.
+    if (reconcile() || fresh || S.view === "apps") render();
+  }, 15000);
+}
+async function refreshPriv() {
+  PRIV = JSON.parse(new TextDecoder().decode(await decrypt(PRIVENV, PASS)));
+  PRIV_BY_URL = new Map(Object.values(PRIV.jobs).filter(r => r.url).map(r => [r.url, r]));
+}
+
+// ---------------------------------------------------------------------------
+// Applications: every job you asked a resume for, the job and its resumes together
+// ---------------------------------------------------------------------------
+const APP_ST = { approved:"Building resume", ready:"Resume ready", applied:"Applied", interview:"Interviewing",
+  offer:"Offer", rejected:"Rejected", passed:"Not applying", new:"Not started", skipped:"Skipped" };
+const APP_F = [["all", "All"], ["todo", "To apply"], ["sent", "Applied"], ["closed", "Closed"]];
+const APP_IN = {
+  all: () => true,
+  todo: s => ["sending", "approved", "ready", "new"].includes(s),
+  sent: s => ["applied", "interview", "offer"].includes(s),
+  closed: s => ["rejected", "passed", "skipped"].includes(s),
+};
+const SELV = {}, OPEN = new Set(), TEXT = new Map();
+
+function appItems() {
+  const ids = new Set();
+  if (PRIV) for (const [id, r] of Object.entries(PRIV.jobs))
+    if (resumeVersions(r).length || r.err || !["new", "skipped"].includes(r.status)) ids.add(id);
+  for (const q of Object.values(REQS)) ids.add(q.id);
+  return [...ids].map(id => {
+    const r = (PRIV && PRIV.jobs[id]) || null, tq = REQS["tailor:" + id], sq = REQS["status:" + id];
+    const j = r && r.url ? BYKEY.get(r.url) : null;
+    const s = sq ? sq.status : tq && !(r && r.status === "approved") ? "sending" : (r ? r.status : "sending");
+    const fit = PRIV && PRIV.fit[id] ? PRIV.fit[id] : null;
+    return { id, r, tq, sq, s, j, fit,
+      company: (r && r.company) || (tq && tq.co) || (j && j.company) || "",
+      title: (r && r.title) || (tq && tq.ti) || (j && j.title) || "",
+      url: (r && r.url) || (tq && tq.url) || "",
+      location: (r && r.location) || (j && j.location) || "",
+      when: Math.max(r ? lastChange(r) : 0, tq ? tq.t : 0, sq ? sq.t : 0) };
+  }).sort((a, b) => b.when - a.when);
+}
+
+function renderResumeDoc(c) {
+  if (typeof c === "string") return `<div class="resume-doc"><pre>${esc(c)}</pre></div>`;
+  const inl = t => esc(t).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
+  const entries = xs => (xs || []).map(e => `<div class="r"><b>${inl(e.heading)}</b><span>${inl(e.dates)}</span></div>`
+    + (e.subheading ? `<div class="sub">${inl(e.subheading)}</div>` : "")
+    + (e.bullets && e.bullets.length ? `<ul>${e.bullets.map(b => `<li>${inl(b)}</li>`).join("")}</ul>` : "")).join("");
+  const sec = [["Education", entries(c.education)], ["Experience", entries(c.experience)], ["Projects", entries(c.projects)],
+    ["Technical Skills", (c.skills || []).map(s => `<div><b>${inl(s.label)}:</b> ${inl(s.items)}</div>`).join("")]];
+  return `<div class="resume-doc"><h1>${inl(c.name)}</h1><div class="ct">${(c.contact || []).map(inl).join(" | ")}</div>`
+    + sec.filter(([, h]) => h).map(([t, h]) => `<h2>${t}</h2>${h}`).join("") + "</div>";
+}
+function resumeExtras(c) {
+  if (!c || typeof c !== "object") return "";
+  const cov = c.coverage || {};
+  const out = [];
+  if (cov.of) out.push(`🔑 ${cov.matched}/${cov.of} of the posting's asks you have are on the page`
+    + (cov.missing && cov.missing.length ? ` (not shown: ${esc(cov.missing.slice(0, 8).join(", "))})` : ""));
+  if (c.notes) out.push(esc(c.notes));
+  return out.length ? `<div class="ainotes">${out.join("<br>")}</div>` : "";
+}
+
+function appCard(it) {
+  const { id, r, tq, sq, s } = it;
+  const vs = resumeVersions(r), ap = r && r.applied_with;
+  const sel = vs.find(x => x.v === SELV[id]) || vs.find(x => x.v === ap) || vs[vs.length - 1];
+  const chip = s === "sending" ? "" : `<span class="chip st ${esc(s)}">${esc(APP_ST[s] || s)}</span>`;
+  const star = (r && r.priority) || (it.j && it.j._star) ? '<span class="chip star">⭐</span>' : "";
+  const fit = it.fit ? fitChip(it.fit[0]) : r && r.fit ? fitChip(r.fit) : "";
+  const title = it.title || (r && r.ats === "text" ? "Pasted job description" : it.url || "Job");
+  let box = "";
+  if (s === "sending" && tq) {
+    box = Date.now() - tq.t < 20 * 6e4
+      ? `<div class="box busy"><i class="spin"></i>Sent. The bot picks it up within about a minute, then builds it (2–5 min).</div>`
+      : `<div class="box warn">No answer from the bot yet. It may be down for a bit.<button class="linkbtn" data-resend="${esc(id)}">Send again</button><button class="linkbtn" data-dismiss="${esc(id)}">Dismiss</button></div>`;
+  } else if (s === "approved") {
+    box = `<div class="box busy"><i class="spin"></i>Building your resume${vs.length ? ` (v${vs.length + 1})` : ""}… usually 2–5 minutes.</div>`;
+  } else if (r && r.err) {
+    const needDesc = /description/i.test(r.err);
+    box = `<div class="box bad">⚠ ${esc(r.err)}<button class="linkbtn" data-retry="${esc(id)}"${needDesc ? ' data-needdesc="1"' : ""}>${needDesc ? "Paste description" : "Try again"}</button></div>`;
+  }
+  if (sq) box += `<div class="box busy"><i class="spin"></i>Saving “${esc(APP_ST[sq.status] || sq.status)}”…</div>`;
+
+  let resume = "";
+  if (vs.length) {
+    const pills = vs.map(x => `<button class="vpill${x === sel ? " on" : ""}" data-selv="${esc(id)}" data-v="${x.v}" title="${esc(verTitle(x))}">v${x.v}${x.v === ap ? " ✅" : ""}</button>`).join("");
+    const key = `${id}:${sel.v}`, open = OPEN.has(key), content = TEXT.get(sel.text);
+    resume = `<div class="vers"><span class="lbl">Resume</span>${pills}</div>
+      <div class="vmeta">${esc(verTitle(sel))}${sel.v === ap ? " · ✅ the one you sent" : ""}${sel.pages > 1 ? ` · ⚠ ${sel.pages} pages` : ""}</div>
+      <div class="acts">
+        <button class="act go" data-open="${esc(sel.file)}" data-name="${esc(sel.name || "resume.pdf")}">Open PDF</button>
+        <button class="act" data-file="${esc(sel.file)}" data-name="${esc(sel.name || "resume.pdf")}">⬇ Download</button>
+        ${sel.text ? `<button class="act" data-toggle="${esc(key)}" data-text="${esc(sel.text)}">${open ? "Hide resume" : "Show resume"}</button>` : ""}
+      </div>
+      ${open ? (content === undefined ? '<div class="vmeta"><i class="spin"></i>Decrypting…</div>' : content === null ? '<div class="vmeta">Couldn’t load this version’s text.</div>' : renderResumeDoc(content) + resumeExtras(content)) : ""}`;
+  }
+
+  const A = (st, label, cls = "") => `<button class="act ${cls}" data-st="${st}" data-id="${esc(id)}"${st === "applied" && sel ? ` data-v="${sel.v}"` : ""}>${label}</button>`;
+  const cur = s;
+  const acts = {
+    ready: A("applied", `✅ Applied${sel && vs.length > 1 ? ` with v${sel.v}` : ""}`, "good") + A("passed", "✖ Not applying") + `<button class="act" data-redo="${esc(id)}">🔁 Rebuild</button>`,
+    applied: A("interview", "🎤 Interview", "good") + A("rejected", "❌ Rejected", "badc"),
+    interview: A("offer", "🎉 Offer", "good") + A("rejected", "❌ Rejected", "badc"),
+    offer: A("interview", "↩ Undo offer"),
+    passed: A("ready", "↩ Undo"),
+    rejected: A("applied", "↩ Undo"),
+    new: vs.length ? A("ready", "↩ Back to ready") : "",
+    skipped: `<button class="act go" data-retry="${esc(id)}">📝 Build resume</button>`,
+  }[cur] || "";
+  const hist = r && r.history && r.history.length
+    ? `<div class="hist">${r.history.slice(-6).map(([t, st]) => `${esc(t.slice(5, 10))} ${esc(APP_ST[st] || st)}`).join(" → ")}</div>` : "";
+  const why = it.fit && it.fit[1] ? `<div class="why">${esc(it.fit[1])}${it.fit[2] && !/^none/i.test(it.fit[2]) ? ` · <span class="gap">⚠ ${esc(it.fit[2])}</span>` : ""}</div>` : "";
+  return `<div class="app" data-app="${esc(id)}">
+    <div class="co">${esc(it.company || "—")}${star}${fit}${chip}</div>
+    ${it.url ? `<a class="title" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(title)} ↗</a>` : `<div class="title">${esc(title)}</div>`}
+    <div class="meta">${esc(shortLoc(it.location))}</div>
+    ${why}
+    ${r && r.note ? `<div class="note">Your note: ${esc(r.note)}</div>` : ""}
+    ${box}${resume}
+    ${!sq && acts ? `<div class="acts">${acts}</div>` : ""}
+    ${hist}
+  </div>`;
+}
+
+function renderApps() {
+  const T = terms();
+  if (!S.appf || !APP_IN[S.appf]) S.appf = "all";
+  const all = appItems().filter(it => T.every(t => `${it.company} ${it.title} ${it.location}`.toLowerCase().includes(t)));
+  $("appF").innerHTML = APP_F.map(([k, l]) => {
+    const n = all.filter(it => APP_IN[k](it.s)).length;
+    return `<button data-appf="${k}" class="${S.appf === k ? "on" : ""}">${l} ${n}</button>`;
+  }).join("");
+  if (!PASS) {
+    $("appList").innerHTML = `<div class="list"><div class="empty"><b>Unlock to see your applications.</b>Your resumes and statuses are encrypted; the passphrase decrypts them here.<br><br><button class="btn primary" data-unlock="1">🔒 Unlock</button></div></div>`;
+    return;
+  }
+  const items = all.filter(it => APP_IN[S.appf](it.s));
+  $("appList").innerHTML = items.length ? items.map(appCard).join("")
+    : `<div class="list"><div class="empty"><b>No applications ${S.appf === "all" ? "yet" : "here"}.</b>Tap <b>📝 Resume</b> on any role in the Inbox, or use <b>＋ Resume for any job</b> for a link from anywhere.</div></div>`;
+}
+
+async function loadText(file) {
+  if (TEXT.has(file)) return;
+  TEXT.set(file, undefined);
+  try {
+    const raw = await decrypt(await (await fetch(file + "?" + Date.now())).json(), PASS);
+    TEXT.set(file, JSON.parse(new TextDecoder().decode(raw)));
+  } catch { TEXT.set(file, null); }
+  render();
+}
+async function openPdf(file, name) {
+  // Open the tab now: a tab opened after an await counts as a popup.
+  const w = window.open("", "_blank");
+  try {
+    const pdf = await decrypt(await (await fetch(file + "?" + Date.now())).json(), PASS);
+    const url = URL.createObjectURL(new Blob([pdf], { type:"application/pdf" }));
+    if (w) w.location.href = url; else downloadResume(file, name);
+    setTimeout(() => URL.revokeObjectURL(url), 120000);
+  } catch (e) { if (w) w.close(); alert("Couldn't open that resume: " + e.message); }
+}
+
+function appAction(t) {
+  const el = (sel) => t.closest(sel);
+  let x;
+  if ((x = el("[data-appf]"))) { S.appf = x.dataset.appf; saveFilters(); return render(), true; }
+  if ((x = el("[data-unlock]"))) return needUnlock(null), true;
+  if ((x = el("[data-goapps]"))) return setView("apps"), true;
+  if ((x = el("[data-tailor]"))) { const j = BYKEY.get(x.dataset.tailor); if (j) openTailor(jobCtx(j)); return true; }
+  if ((x = el("[data-open]"))) return openPdf(x.dataset.open, x.dataset.name), true;
+  if ((x = el("[data-selv]"))) { SELV[x.dataset.selv] = +x.dataset.v; return render(), true; }
+  if ((x = el("[data-toggle]"))) {
+    const k = x.dataset.toggle;
+    if (OPEN.has(k)) OPEN.delete(k); else { OPEN.add(k); loadText(x.dataset.text); }
+    return render(), true;
+  }
+  if ((x = el("[data-st]"))) return setRemoteStatus(x.dataset.id, x.dataset.st, x.dataset.v ? +x.dataset.v : 0), true;
+  const ctxFor = id => {
+    const it = appItems().find(i => i.id === id) || { id };
+    const j = it.j;
+    return j ? jobCtx(j) : { id, company: it.company, title: it.title, fields: { id, company: it.company, title: it.title, url: it.url, location: it.location } };
+  };
+  if ((x = el("[data-redo]"))) return openTailor({ ...ctxFor(x.dataset.redo), redo: true }), true;
+  if ((x = el("[data-retry]"))) {
+    const r = PRIV && PRIV.jobs[x.dataset.retry];
+    return openTailor({ ...ctxFor(x.dataset.retry), redo: !!(r && resumeVersions(r).length), needDesc: !!x.dataset.needdesc }), true;
+  }
+  if ((x = el("[data-resend]"))) { const q = REQS["tailor:" + x.dataset.resend]; delete REQS["tailor:" + x.dataset.resend]; saveReqs();
+    openTailor({ ...ctxFor(x.dataset.resend), company: q && q.co, title: q && q.ti }); return true; }
+  if ((x = el("[data-dismiss]"))) { delete REQS["tailor:" + x.dataset.dismiss]; saveReqs(); return render(), true; }
+  return false;
+}
+
+// ---------------------------------------------------------------------------
 // Wiring
 // ---------------------------------------------------------------------------
 document.addEventListener("click", e => {
   const t = e.target;
   const file = t.closest("[data-file]");
   if (file) return downloadResume(file.dataset.file, file.dataset.name);
+  if (appAction(t)) return;
 
   const view = t.closest("[data-view]");
   if (view) { document.body.classList.remove("drawer"); return setView(view.dataset.view); }
@@ -980,13 +1404,16 @@ $("drawerBtn").onclick = () => document.body.classList.add("drawer");
 $("scrim").onclick = () => document.body.classList.remove("drawer");
 $("helpBtn").onclick = () => $("help").showModal();
 $("menuBtn").onclick = () => { $("menu").hidden = !$("menu").hidden; };
-$("lockBtn").onclick = () => PRIV ? lock() : ($("err").textContent = "", $("dlg").showModal(), $("pw").focus());
+$("lockBtn").onclick = () => PRIV ? lock() : ($("err").textContent = "", AFTER_UNLOCK = null, $("dlg").showModal(), $("pw").focus());
+$("newApp").onclick = () => openTailor({});
 $("unlockForm").addEventListener("submit", async e => {
   if (e.submitter && e.submitter.value === "cancel") return;
   e.preventDefault();
   $("err").textContent = "Unlocking…";
   try { await unlock($("pw").value, $("remember").checked); $("dlg").close(); $("pw").value = ""; }
-  catch (err) { $("err").textContent = PRIVENV ? "Wrong passphrase." : err.message; }
+  catch (err) { $("err").textContent = PRIVENV ? "Wrong passphrase." : err.message; return; }
+  const then = AFTER_UNLOCK; AFTER_UNLOCK = null;
+  if (then) then();
 });
 $("exportBtn").onclick = () => {
   const blob = new Blob([JSON.stringify({ v:1, track:TRACK, muted:[...MUTED] }, null, 1)], { type:"application/json" });
@@ -1016,11 +1443,11 @@ document.addEventListener("keydown", e => {
   }
   if (e.metaKey || e.ctrlKey || e.altKey || document.querySelector("dialog[open]")) return;
   const k = e.key;
-  const list = S.view !== "pipeline";
+  const list = !CUSTOM_VIEWS.includes(S.view);
   if (k === "/") { e.preventDefault(); $("q").focus(); $("q").select(); }
   else if (k === "?") $("help").showModal();
   else if (k === "u") undo();
-  else if (k >= "1" && k <= "6") setView(VIEWS[+k - 1][0]);
+  else if (k >= "1" && k <= "7") setView(VIEWS[+k - 1][0]);
   else if (!list) return;
   else if (k === "j" || k === "ArrowDown") { e.preventDefault(); move(CUR + 1); }
   else if (k === "k" || k === "ArrowUp") { e.preventDefault(); move(CUR - 1); }
@@ -1029,6 +1456,7 @@ document.addEventListener("keydown", e => {
   else if (k === "a") act("applied", true);
   else if (k === "x" || k === "Delete") act("skipped", true);
   else if (k === "m" && VIEW[CUR]) mute(VIEW[CUR].company);
+  else if (k === "r" && VIEW[CUR]) { e.preventDefault(); openTailor(jobCtx(VIEW[CUR])); }
   else if (k === " " && CUR >= 0) { e.preventDefault(); togglePick(CUR, e.shiftKey); }
   else if (k === "Escape") { SEL.clear(); renderList(); renderBulk(); paintCursor(false); }
 });
