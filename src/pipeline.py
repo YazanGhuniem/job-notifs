@@ -41,7 +41,7 @@ CODES = {"t": "approved", "s": "skipped", "n": "new", "a": "applied",
 
 HELP = (
     "🤖 <b>What I understand</b>\n"
-    "• Tap <b>📝 Tailor resume</b> on an alert. The PDF arrives within ~30 min.\n"
+    "• Tap <b>📝 Tailor resume</b> on an alert. The PDF arrives within ~5 min.\n"
     "• <b>Reply</b> to an alert with a note (\"lean on the ML work\"). That "
     "approves it and passes the note to the resume. Reply to a resume to "
     "rebuild it with changes.\n"
@@ -57,7 +57,8 @@ HELP = (
     "<b>/resume</b> alone lists them all.\n"
     "• /status: your pipeline · /recap: weekly summary now · "
     "/digest: send the low-fit digest now\n"
-    f"• Everything is on the site: {SITE_URL}"
+    f"• Everything is on the site, which can also build resumes and log "
+    f"applications if Telegram is ever down: {SITE_URL}"
 )
 
 
@@ -260,7 +261,7 @@ def _approve(tg, store: PrivateStore, uid: str, info: dict | None,
         rec["alert_msg"] = info["alert_msg"]
     store.set_status(uid, "approved")
     refresh_buttons(tg, rec, uid)
-    return "📝 Queued. Your resume arrives within ~30 min."
+    return "📝 Queued. Your resume arrives within ~5 min."
 
 
 def handle_callback(tg, store: PrivateStore, cq: dict, by_uid: dict,
@@ -456,7 +457,7 @@ def handle_message(tg, store: PrivateStore, msg: dict, ai_cfg: dict,
             return
         out = _approve(tg, store, uid, store.lookup(uid), note=text, redo=redo)
         if redo:
-            out = "🔁 Rebuilding the resume with your note (~30 min)."
+            out = "🔁 Rebuilding the resume with your note (~5 min)."
         tg.send(f"{out}\n<i>Note: {_esc(text[:200])}</i>",
                 reply_to=msg.get("message_id"))
         return
@@ -551,6 +552,10 @@ def _site_job(req: dict) -> tuple[str, dict] | None:
             "job_id": _clip(req.get("job_id"), 120), "priority": _clip(req.get("pri"), 30),
             "at": _now().isoformat(timespec="seconds")}
     if uid:
+        if not info["ats"]:
+            # Not from the list: a link (the bot asks for the description if
+            # it can't read the page) or a pasted description.
+            info["ats"] = "link" if url else "text"
         return uid, info
     if url:
         luid, linfo = _link_job(url)

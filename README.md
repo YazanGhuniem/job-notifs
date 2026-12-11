@@ -67,9 +67,21 @@ new posting ──▶ fit score + ⭐ NYC/California badge ──▶ Telegram al
 - **Privacy:** the repo and site are public, so everything personal (fit
   scores, statuses, resumes) is AES-encrypted with `SITE_PASSPHRASE`. The site
   decrypts it in your browser after you click **Unlock**.
-- **Timing:** `check.yml` scrapes every 30 min. `respond.yml` runs every 10 min,
-  exits in seconds unless you've tapped or sent something, and otherwise
-  handles it, including building resumes.
+- **Use it from the site, no Telegram needed:** unlock the site, then tap
+  **📝 Resume** on any role (or **＋ Resume for any job** for a link or a
+  pasted description). The resume appears under **Applications**, usually in
+  2-5 minutes, next to the job: every version, the PDF, the full text, keyword
+  coverage and the AI's notes. Mark ✅ Applied (it pins the version you chose),
+  🎤 Interview, 🎉 Offer, ❌ Rejected or Not applying from there, and rebuild
+  with a note. The page sends requests through a private ntfy.sh topic, named
+  after and encrypted with `SITE_PASSPHRASE` (`src/relay.py`), so only someone
+  with the passphrase can read or send them.
+- **Timing:** GitHub's cron turned out to fire only about twice a day, so
+  `listen.yml` (`src/listen.py`) runs nonstop instead. It watches Telegram and
+  the site's requests every few seconds and starts `respond.yml` the moment
+  something is waiting, so answers come within about a minute (plus 2-5 min
+  for a resume). It starts `check.yml` every 30 min and restarts itself
+  before Actions' 6-hour job limit. The crons remain only as a fallback.
 
 Secrets: `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` (required);
 `ANTHROPIC_API_KEY` (fit + resumes), `PROFILE_MD`, `SITE_PASSPHRASE` (optional,
