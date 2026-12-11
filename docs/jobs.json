@@ -1,7 +1,49 @@
 {
- "updated": "2026-12-11 08:19 UTC",
+ "updated": "2026-12-11 08:49 UTC",
  "count": 606,
  "jobs": [
+  {
+   "id": "43879442e931aded",
+   "pri": "California",
+   "src": "simplify",
+   "title": "Machine Learning Engineer Project Intern - Global Monetization Product and Technology",
+   "company": "TikTok",
+   "location": "San Jose, CA",
+   "url": "https://lifeattiktok.com/search/7716921021072296245",
+   "board": "",
+   "jid": "f644a733-2af7-4cd0-9f5d-a5c4cf759466",
+   "posted": "2026-12-11",
+   "found": "2026-12-11",
+   "phd": false
+  },
+  {
+   "id": "d0fe6fdbc2941bad",
+   "pri": "California",
+   "src": "simplify",
+   "title": "Machine Learning Engineer Intern - TikTok Privacy and Security",
+   "company": "TikTok",
+   "location": "San Jose, CA",
+   "url": "https://lifeattiktok.com/search/7717552744619428101",
+   "board": "",
+   "jid": "b19bf617-b366-4afb-8982-916f11242630",
+   "posted": "2026-12-11",
+   "found": "2026-12-11",
+   "phd": false
+  },
+  {
+   "id": "6dd95e42bd7bd5ff",
+   "pri": "California",
+   "src": "simplify",
+   "title": "Machine Learning Engineer Intern",
+   "company": "TikTok",
+   "location": "San Jose, CA",
+   "url": "https://lifeattiktok.com/search/7717553051272661253",
+   "board": "",
+   "jid": "4ce135cb-89ae-4a9a-bb45-818c7e041fb7",
+   "posted": "2026-12-11",
+   "found": "2026-12-11",
+   "phd": false
+  },
   {
    "id": "50a7e17b69167536",
    "pri": "California",
@@ -1249,6 +1291,20 @@
    "phd": true
   },
   {
+   "id": "938991ec410c7255",
+   "pri": "",
+   "src": "simplify",
+   "title": "Machine Learning Engineer Intern - PhD",
+   "company": "TikTok",
+   "location": "Seattle, WA",
+   "url": "https://lifeattiktok.com/search/7712192759532357893",
+   "board": "",
+   "jid": "fbf4266e-b848-473e-8302-c9828621276d",
+   "posted": "2026-11-26",
+   "found": "2026-11-26",
+   "phd": true
+  },
+  {
    "id": "5d0224d8c0f23c14",
    "pri": "",
    "src": "simplify",
@@ -1851,6 +1907,20 @@
    "phd": false
   },
   {
+   "id": "409c7966c9ac0618",
+   "pri": "California",
+   "src": "simplify",
+   "title": "Research Scientist Intern - Content Ecology - Local Services",
+   "company": "TikTok",
+   "location": "San Jose, CA",
+   "url": "https://lifeattiktok.com/search/7707222170826623285",
+   "board": "",
+   "jid": "98dc807a-1c66-4aa7-be8a-e92415806904",
+   "posted": "2026-11-13",
+   "found": "2026-11-13",
+   "phd": false
+  },
+  {
    "id": "6b5b4e466f0594f3",
    "pri": "California",
    "src": "simplify",
@@ -2198,6 +2268,20 @@
    "jid": "b6640bbb-3cf3-4d86-9a7e-903895a5d6cb",
    "posted": "2026-11-10",
    "found": "2026-11-10",
+   "phd": false
+  },
+  {
+   "id": "d6cbef6543d2e49d",
+   "pri": "California",
+   "src": "simplify",
+   "title": "Research Engineer Intern",
+   "company": "TikTok",
+   "location": "San Jose, CA",
+   "url": "https://lifeattiktok.com/search/7704986879082907909",
+   "board": "",
+   "jid": "037bf10a-d9b6-4735-a4b0-9100908f3657",
+   "posted": "2026-11-09",
+   "found": "2026-11-09",
    "phd": false
   },
   {
@@ -2745,6 +2829,20 @@
    "posted": "2026-11-04",
    "found": "2026-11-04",
    "phd": true
+  },
+  {
+   "id": "fcba9479967ece23",
+   "pri": "California",
+   "src": "simplify",
+   "title": "Machine Learning Engineer Intern",
+   "company": "TikTok",
+   "location": "San Jose, CA",
+   "url": "https://lifeattiktok.com/search/7703899923206867205",
+   "board": "",
+   "jid": "559f2104-6ca2-4331-8157-be28b1324602",
+   "posted": "2026-11-03",
+   "found": "2026-11-03",
+   "phd": false
   },
   {
    "id": "f0843714ad9267bb",
@@ -4511,57 +4609,15 @@
    "phd": false
   },
   {
-   "id": "bfdec0d153437c5d",
+   "id": "897bf1ca9ee34d1a",
    "pri": "",
    "src": "simplify",
-   "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Live",
+   "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Video",
    "company": "TikTok",
    "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7694360097210861829",
+   "url": "https://lifeattiktok.com/search/7694362230074673461",
    "board": "",
-   "jid": "e8eec34a-bd13-454c-b322-cab784a820fa",
-   "posted": "2026-10-14",
-   "found": "2026-10-15",
-   "phd": false
-  },
-  {
-   "id": "2b3c9d4193c2c422",
-   "pri": "",
-   "src": "simplify",
-   "title": "Machine Learning Engineer Intern - E-Commerce Knowledge Graph",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7679220954338494773",
-   "board": "",
-   "jid": "d55e2c80-cc43-4f0d-b77b-2bb8884e57b0",
-   "posted": "2026-10-14",
-   "found": "2026-10-15",
-   "phd": false
-  },
-  {
-   "id": "f1b6990b4c23c414",
-   "pri": "",
-   "src": "simplify",
-   "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Mall",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7694362229701069109",
-   "board": "",
-   "jid": "5dc52d6c-5a68-444c-93ad-dada1108efae",
-   "posted": "2026-10-14",
-   "found": "2026-10-15",
-   "phd": false
-  },
-  {
-   "id": "6bc140a29a12ca80",
-   "pri": "",
-   "src": "simplify",
-   "title": "Machine Learning Engineer Intern - E-Commerce Governance",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7694366551807265029",
-   "board": "",
-   "jid": "2a4e1069-9cf2-40f7-8610-0110cfc1fdeb",
+   "jid": "6a52bbeb-8e4d-4bdc-a47d-146909ee1af7",
    "posted": "2026-10-14",
    "found": "2026-10-15",
    "phd": false
@@ -4889,20 +4945,6 @@
    "phd": false
   },
   {
-   "id": "a7505b58fac9a370",
-   "pri": "",
-   "src": "simplify",
-   "title": "Machine Learning Engineer Intern - Conversational AI",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7670689681491364101",
-   "board": "",
-   "jid": "f9331c57-9f2e-4121-826e-ffb2283c7dac",
-   "posted": "2026-10-10",
-   "found": "2026-10-10",
-   "phd": false
-  },
-  {
    "id": "37508abb37423d53",
    "pri": "California",
    "src": "simplify",
@@ -5027,48 +5069,6 @@
    "posted": "2026-10-08",
    "found": "2026-12-06",
    "phd": true
-  },
-  {
-   "id": "1a012881a8815561",
-   "pri": "",
-   "src": "simplify",
-   "title": "Machine Learning Engineer Intern",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7694045969844209973",
-   "board": "",
-   "jid": "64732c79-a702-40f1-a8ab-16cc6ee8fda4",
-   "posted": "2026-10-08",
-   "found": "2026-10-08",
-   "phd": false
-  },
-  {
-   "id": "f627f57895726ed9",
-   "pri": "",
-   "src": "simplify",
-   "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Video",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7694040502082521397",
-   "board": "",
-   "jid": "8b0296b6-e7e6-41b4-a423-68e926dd861f",
-   "posted": "2026-10-08",
-   "found": "2026-10-08",
-   "phd": false
-  },
-  {
-   "id": "e7e64eaead485734",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Machine Learning Engineer Intern",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7694045967754889477",
-   "board": "",
-   "jid": "f5c083c4-8c51-47e5-b0b9-9e74ab87ed5f",
-   "posted": "2026-10-08",
-   "found": "2026-10-08",
-   "phd": false
   },
   {
    "id": "7d47c4dd5964422e",
