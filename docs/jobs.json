@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 10:07 UTC",
+ "updated": "2026-12-11 10:38 UTC",
  "count": 605,
  "jobs": [
   {
@@ -1207,20 +1207,6 @@
    "phd": false
   },
   {
-   "id": "5d2e38fdbe51cf97",
-   "pri": "NYC",
-   "src": "eightfold",
-   "title": "Machine Learning/AI Scientist Intern (PhD), Summer 2027",
-   "company": "Netflix",
-   "location": "Los Gatos,California,United States of America | Los Angeles,California,United States of America | New York,New York,United States of America",
-   "url": "https://explore.jobs.netflix.net/careers/job/790319819645",
-   "board": "",
-   "jid": "JR43905",
-   "posted": "2026-11-30",
-   "found": "2026-12-04",
-   "phd": true
-  },
-  {
    "id": "522d0a39872b08dd",
    "pri": "NYC",
    "src": "eightfold",
@@ -1230,6 +1216,20 @@
    "url": "https://explore.jobs.netflix.net/careers/job/790319819644",
    "board": "",
    "jid": "JR43907",
+   "posted": "2026-11-30",
+   "found": "2026-12-04",
+   "phd": true
+  },
+  {
+   "id": "5d2e38fdbe51cf97",
+   "pri": "NYC",
+   "src": "eightfold",
+   "title": "Machine Learning/AI Scientist Intern (PhD), Summer 2027",
+   "company": "Netflix",
+   "location": "Los Gatos,California,United States of America | Los Angeles,California,United States of America | New York,New York,United States of America",
+   "url": "https://explore.jobs.netflix.net/careers/job/790319819645",
+   "board": "",
+   "jid": "JR43905",
    "posted": "2026-11-30",
    "found": "2026-12-04",
    "phd": true
