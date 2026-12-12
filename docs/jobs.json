@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12 01:17 UTC",
- "count": 601,
+ "updated": "2026-12-12 01:48 UTC",
+ "count": 597,
  "jobs": [
   {
    "id": "43879442e931aded",
@@ -2565,20 +2565,6 @@
    "phd": false
   },
   {
-   "id": "de01ed399e4073e2",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "AI Research Intern (PhD)",
-   "company": "Duolingo",
-   "location": "New York, NY; Pittsburgh, PA",
-   "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8928923002",
-   "board": "duolingounirecruitment",
-   "jid": "8928923002",
-   "posted": "2026-11-06",
-   "found": "2026-12-06",
-   "phd": true
-  },
-  {
    "id": "18dfb0129d2c30e0",
    "pri": "NYC",
    "src": "greenhouse",
@@ -2590,6 +2576,20 @@
    "jid": "8928712002",
    "posted": "2026-11-06",
    "found": "2026-11-06",
+   "phd": true
+  },
+  {
+   "id": "de01ed399e4073e2",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "AI Research Intern (PhD)",
+   "company": "Duolingo",
+   "location": "New York, NY; Pittsburgh, PA",
+   "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8928923002",
+   "board": "duolingounirecruitment",
+   "jid": "8928923002",
+   "posted": "2026-11-06",
+   "found": "2026-12-06",
    "phd": true
   },
   {
@@ -4553,20 +4553,6 @@
    "phd": false
   },
   {
-   "id": "61ee6be5e9c2e416",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "Data Scientist, Intern (PhD)",
-   "company": "Duolingo",
-   "location": "Pittsburgh, PA; New York, NY",
-   "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8893030002",
-   "board": "duolingounirecruitment",
-   "jid": "8893030002",
-   "posted": "2026-10-15",
-   "found": "2026-12-06",
-   "phd": true
-  },
-  {
    "id": "968f6b5e14b1a5cc",
    "pri": "NYC",
    "src": "greenhouse",
@@ -4578,6 +4564,20 @@
    "jid": "8888848002",
    "posted": "2026-10-15",
    "found": "2026-10-15",
+   "phd": true
+  },
+  {
+   "id": "61ee6be5e9c2e416",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "Data Scientist, Intern (PhD)",
+   "company": "Duolingo",
+   "location": "Pittsburgh, PA; New York, NY",
+   "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8893030002",
+   "board": "duolingounirecruitment",
+   "jid": "8893030002",
+   "posted": "2026-10-15",
+   "found": "2026-12-06",
    "phd": true
   },
   {
@@ -5239,20 +5239,6 @@
    "phd": false
   },
   {
-   "id": "668c944ca37dec17",
-   "pri": "California",
-   "src": "greenhouse",
-   "title": "AI/ML PhD Intern (Summer 2027)",
-   "company": "Sigma Computing",
-   "location": "San Francisco, CA",
-   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7861424003",
-   "board": "sigmacomputing",
-   "jid": "7861424003",
-   "posted": "2026-10-06",
-   "found": "2026-12-06",
-   "phd": true
-  },
-  {
    "id": "adca4998f01afade",
    "pri": "NYC",
    "src": "greenhouse",
@@ -5262,6 +5248,20 @@
    "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8015269003",
    "board": "sigmacomputing",
    "jid": "8015269003",
+   "posted": "2026-10-06",
+   "found": "2026-12-06",
+   "phd": true
+  },
+  {
+   "id": "668c944ca37dec17",
+   "pri": "California",
+   "src": "greenhouse",
+   "title": "AI/ML PhD Intern (Summer 2027)",
+   "company": "Sigma Computing",
+   "location": "San Francisco, CA",
+   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7861424003",
+   "board": "sigmacomputing",
+   "jid": "7861424003",
    "posted": "2026-10-06",
    "found": "2026-12-06",
    "phd": true
@@ -5575,34 +5575,6 @@
    "phd": true
   },
   {
-   "id": "18208bcd22d6e35f",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Data Engineer Intern - Data Engineer - Applications Engineering",
-   "company": "Tesla",
-   "location": "Fremont, CA",
-   "url": "https://www.tesla.com/careers/search/job/285179",
-   "board": "",
-   "jid": "080ae983-f3c6-404a-9df2-ba7e7c54506e",
-   "posted": "2026-10-01",
-   "found": "2026-10-01",
-   "phd": false
-  },
-  {
-   "id": "67e171f567e4188a",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Data Engineer Intern - Data Engineering & Business Intelligence",
-   "company": "Tesla",
-   "location": "Fremont, CA",
-   "url": "https://www.tesla.com/careers/search/job/285291",
-   "board": "",
-   "jid": "df5171fa-1ddf-43a0-ad02-00788d2705f3",
-   "posted": "2026-10-01",
-   "found": "2026-10-01",
-   "phd": false
-  },
-  {
    "id": "f3a60c86d21fae08",
    "pri": "NYC",
    "src": "greenhouse",
@@ -5755,20 +5727,6 @@
    "posted": "2026-09-30",
    "found": "2026-09-30",
    "phd": true
-  },
-  {
-   "id": "c716831785da2465",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Embedded Software Developer Intern - Vehicle Suspension",
-   "company": "Tesla",
-   "location": "Palo Alto, CA",
-   "url": "https://www.tesla.com/careers/search/job/285153",
-   "board": "",
-   "jid": "bc9e8818-9f8f-4083-9d35-d8f57bc2ddfb",
-   "posted": "2026-09-30",
-   "found": "2026-09-30",
-   "phd": false
   },
   {
    "id": "28699585bed11ec6",
@@ -6622,20 +6580,6 @@
    "jid": "8199958",
    "posted": "2026-09-16",
    "found": "2026-09-29",
-   "phd": false
-  },
-  {
-   "id": "ffbec46b18c6eb00",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Internship - Software Integration Engineer - Factory Firmware Team - Winter/Spring 2027",
-   "company": "Tesla",
-   "location": "Palo Alto, CA",
-   "url": "https://www.tesla.com/careers/search/job/283447",
-   "board": "",
-   "jid": "f738e9df-005d-49b2-b408-266feeacf24b",
-   "posted": "2026-09-15",
-   "found": "2026-09-15",
    "phd": false
   },
   {
