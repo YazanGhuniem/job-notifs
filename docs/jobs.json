@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12 15:37 UTC",
- "count": 598,
+ "updated": "2026-12-12 16:09 UTC",
+ "count": 595,
  "jobs": [
   {
    "id": "161d8058e42f2856",
@@ -1247,34 +1247,6 @@
    "posted": "2026-11-30",
    "found": "2026-12-06",
    "phd": false
-  },
-  {
-   "id": "522d0a39872b08dd",
-   "pri": "NYC",
-   "src": "eightfold",
-   "title": "Machine Learning/AI Engineer Intern (Master's or PhD), Summer 2027",
-   "company": "Netflix",
-   "location": "Los Gatos,California,United States of America | Los Angeles,California,United States of America | New York,New York,United States of America",
-   "url": "https://explore.jobs.netflix.net/careers/job/790319819644",
-   "board": "",
-   "jid": "JR43907",
-   "posted": "2026-11-30",
-   "found": "2026-12-04",
-   "phd": true
-  },
-  {
-   "id": "5d2e38fdbe51cf97",
-   "pri": "NYC",
-   "src": "eightfold",
-   "title": "Machine Learning/AI Scientist Intern (PhD), Summer 2027",
-   "company": "Netflix",
-   "location": "Los Gatos,California,United States of America | Los Angeles,California,United States of America | New York,New York,United States of America",
-   "url": "https://explore.jobs.netflix.net/careers/job/790319819645",
-   "board": "",
-   "jid": "JR43905",
-   "posted": "2026-11-30",
-   "found": "2026-12-04",
-   "phd": true
   },
   {
    "id": "567738881ef5f669",
@@ -4732,20 +4704,6 @@
    "jid": "79fdda46-4ff5-42c7-b208-55f2084cdb8c",
    "posted": "2026-10-13",
    "found": "2026-12-06",
-   "phd": false
-  },
-  {
-   "id": "1eeb94d1a52d3c82",
-   "pri": "California",
-   "src": "eightfold",
-   "title": "Software Engineer Intern - Summer 2027",
-   "company": "Netflix",
-   "location": "Los Gatos,California,United States of America",
-   "url": "https://explore.jobs.netflix.net/careers/job/790318904468",
-   "board": "",
-   "jid": "JR42989",
-   "posted": "2026-10-13",
-   "found": "2026-10-19",
    "phd": false
   },
   {
