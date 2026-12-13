@@ -1,12 +1,14 @@
 {
  "alerted": [
-  "empty:doubleverify"
+  "empty:doubleverify",
+  "etsy"
  ],
  "empty": {
   "doubleverify": "2026-12-06"
  },
  "failures": {
-  "etsy": 4
+  "etsy": 5,
+  "netflix": 1
  },
  "last": {
   "01010ed050466b6b": "2026-12-13",
@@ -1991,5 +1993,5 @@
   "ff6e7f33fefee10a": "2026-11-21T03:35:06+00:00",
   "ffbec46b18c6eb00": "2026-09-15T05:31:14+00:00"
  },
- "updated_at": "2026-12-13T07:33:01+00:00"
+ "updated_at": "2026-12-13T08:03:25+00:00"
 }
