@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14 15:52 UTC",
- "count": 597,
+ "updated": "2026-12-14 16:28 UTC",
+ "count": 594,
  "jobs": [
   {
    "id": "161d8058e42f2856",
@@ -6412,48 +6412,6 @@
    "jid": "9a33b73a-0e3a-42d3-a81a-ac9a4f99a22c",
    "posted": "2026-09-21",
    "found": "2026-09-21",
-   "phd": false
-  },
-  {
-   "id": "238dd92a48c7b943",
-   "pri": "California",
-   "src": "greenhouse",
-   "title": "Research Intern, Frontier Agents (Summer 2027)",
-   "company": "Together AI",
-   "location": "San Francisco",
-   "url": "https://job-boards.greenhouse.io/togetherai/jobs/5238468007",
-   "board": "togetherai",
-   "jid": "5238468007",
-   "posted": "2026-09-18",
-   "found": "2026-12-07",
-   "phd": false
-  },
-  {
-   "id": "ec58780f73b15253",
-   "pri": "California",
-   "src": "greenhouse",
-   "title": "Research Intern, Inference (Summer 2027)",
-   "company": "Together AI",
-   "location": "San Francisco",
-   "url": "https://job-boards.greenhouse.io/togetherai/jobs/5238462007",
-   "board": "togetherai",
-   "jid": "5238462007",
-   "posted": "2026-09-18",
-   "found": "2026-12-07",
-   "phd": false
-  },
-  {
-   "id": "4c0123e2a2d6e5b6",
-   "pri": "California",
-   "src": "greenhouse",
-   "title": "Systems Research Engineer Intern - GPU Programming (Summer 2027)",
-   "company": "Together AI",
-   "location": "San Francisco",
-   "url": "https://job-boards.greenhouse.io/togetherai/jobs/5238460007",
-   "board": "togetherai",
-   "jid": "5238460007",
-   "posted": "2026-09-18",
-   "found": "2026-12-07",
    "phd": false
   },
   {
