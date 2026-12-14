@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14 17:26 UTC",
- "count": 593,
+ "updated": "2026-12-14 17:54 UTC",
+ "count": 592,
  "jobs": [
   {
    "id": "161d8058e42f2856",
@@ -5335,20 +5335,6 @@
    "posted": "2026-10-05",
    "found": "2026-10-05",
    "phd": true
-  },
-  {
-   "id": "775a7e038308fad1",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Embedded Software Engineer Intern - Thermal Systems",
-   "company": "Tesla",
-   "location": "Palo Alto, CA",
-   "url": "https://www.tesla.com/careers/search/job/285797",
-   "board": "",
-   "jid": "3dd4ed62-80e7-46c2-8715-1c3475c26f4f",
-   "posted": "2026-10-05",
-   "found": "2026-10-06",
-   "phd": false
   },
   {
    "id": "e25b87063cfe02f5",
