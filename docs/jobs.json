@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14 21:29 UTC",
- "count": 593,
+ "updated": "2026-12-14 22:00 UTC",
+ "count": 588,
  "jobs": [
   {
    "id": "cec0c99a4141a930",
@@ -6807,20 +6807,6 @@
    "phd": true
   },
   {
-   "id": "e67b030d82c2c309",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Software Engineer Intern - Data Platforms",
-   "company": "Tesla",
-   "location": "Palo Alto, CA",
-   "url": "https://www.tesla.com/careers/search/job/283117",
-   "board": "",
-   "jid": "a6be63fe-0ed7-4ad2-a4f7-774bd97b77b8",
-   "posted": "2026-09-11",
-   "found": "2026-09-11",
-   "phd": false
-  },
-  {
    "id": "4f9e558e3fb20acf",
    "pri": "California",
    "src": "simplify",
@@ -6914,20 +6900,6 @@
    "url": "https://www.tesla.com/careers/search/job/282825",
    "board": "",
    "jid": "dac9504d-3656-4127-972c-fc70bc04666a",
-   "posted": "2026-09-09",
-   "found": "2026-09-10",
-   "phd": false
-  },
-  {
-   "id": "762b9cac6bac366e",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Machine Learning Engineer Intern - Factory Software",
-   "company": "Tesla",
-   "location": "Fremont, CA",
-   "url": "https://www.tesla.com/careers/search/job/282916",
-   "board": "",
-   "jid": "2f8a6e47-2880-4a56-b618-7acbfb79109d",
    "posted": "2026-09-09",
    "found": "2026-09-10",
    "phd": false
@@ -7171,20 +7143,6 @@
    "phd": false
   },
   {
-   "id": "27d6d3aa11d8d5a9",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Software Engineer Intern - Fullstack Engineer - Infrastructure Engineering",
-   "company": "Tesla",
-   "location": "Fremont, CA",
-   "url": "https://www.tesla.com/careers/search/job/281462",
-   "board": "",
-   "jid": "d6e09034-f1b8-496a-9b1c-ad916001fc4c",
-   "posted": "2026-09-01",
-   "found": "2026-09-01",
-   "phd": false
-  },
-  {
    "id": "3bd8b56f1aa3a18a",
    "pri": "",
    "src": "simplify",
@@ -7255,20 +7213,6 @@
    "phd": false
   },
   {
-   "id": "c5b2c342ad86fd65",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Backend Engineer Intern - Infrastructure Engineering",
-   "company": "Tesla",
-   "location": "Fremont, CA",
-   "url": "https://www.tesla.com/careers/search/job/281467",
-   "board": "",
-   "jid": "8b74bc73-21bb-499c-a67a-d34845246a91",
-   "posted": "2026-08-28",
-   "found": "2026-08-28",
-   "phd": false
-  },
-  {
    "id": "c6393d307e7109b2",
    "pri": "California",
    "src": "simplify",
@@ -7278,20 +7222,6 @@
    "url": "https://www.tesla.com/careers/search/job/281097",
    "board": "",
    "jid": "c5bd1b3f-c4a1-4606-b687-e4afcc112363",
-   "posted": "2026-08-27",
-   "found": "2026-08-28",
-   "phd": false
-  },
-  {
-   "id": "79784a62fa6b46a2",
-   "pri": "",
-   "src": "simplify",
-   "title": "Software Engineer Intern - Information Security - Spring 2027",
-   "company": "Tesla",
-   "location": "Bellevue, WA",
-   "url": "https://www.tesla.com/careers/search/job/281473",
-   "board": "",
-   "jid": "615b2214-ffde-44ff-b1af-d08cea6fe865",
    "posted": "2026-08-27",
    "found": "2026-08-28",
    "phd": false
