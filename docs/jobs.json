@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14 17:54 UTC",
- "count": 592,
+ "updated": "2026-12-14 18:27 UTC",
+ "count": 591,
  "jobs": [
   {
    "id": "161d8058e42f2856",
@@ -6594,20 +6594,6 @@
    "jid": "2316ee23-75b8-4147-a14b-ad5d1ec67ede",
    "posted": "2026-09-14",
    "found": "2026-09-14",
-   "phd": false
-  },
-  {
-   "id": "efd2f34b4a4ad27c",
-   "pri": "",
-   "src": "ashby",
-   "title": "Camera & Imaging Intern",
-   "company": "Skydio",
-   "location": "Tampere, Finland | Finland | Remote",
-   "url": "https://jobs.ashbyhq.com/skydio/aabcda71-f098-4c42-a094-46dc9d832c94",
-   "board": "Skydio",
-   "jid": "aabcda71-f098-4c42-a094-46dc9d832c94",
-   "posted": "2026-09-14",
-   "found": "2026-12-06",
    "phd": false
   },
   {
