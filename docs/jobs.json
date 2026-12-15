@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14 23:58 UTC",
- "count": 594,
+ "updated": "2026-12-15 00:34 UTC",
+ "count": 595,
  "jobs": [
   {
    "id": "085efcf2fa823950",
@@ -56,6 +56,20 @@
    "jid": "a48677cd-fbfb-468a-9d71-5f2db7309c9e",
    "posted": "2026-12-14",
    "found": "2026-12-14",
+   "phd": false
+  },
+  {
+   "id": "a8ed0112c90c388a",
+   "pri": "NYC",
+   "src": "simplify",
+   "title": "AI Builder Intern",
+   "company": "Salesforce",
+   "location": "NYC",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300",
+   "board": "",
+   "jid": "2bd67d45-bd9b-41eb-b554-ba1f192e4e4a",
+   "posted": "2026-12-14",
+   "found": "2026-12-15",
    "phd": false
   },
   {
@@ -2649,20 +2663,6 @@
    "phd": false
   },
   {
-   "id": "18dfb0129d2c30e0",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "AI Research Intern (PhD)",
-   "company": "Duolingo",
-   "location": "New York, NY; Pittsburgh, PA",
-   "url": "https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002",
-   "board": "duolingo",
-   "jid": "8928712002",
-   "posted": "2026-11-06",
-   "found": "2026-11-06",
-   "phd": true
-  },
-  {
    "id": "de01ed399e4073e2",
    "pri": "NYC",
    "src": "greenhouse",
@@ -2674,6 +2674,20 @@
    "jid": "8928923002",
    "posted": "2026-11-06",
    "found": "2026-12-06",
+   "phd": true
+  },
+  {
+   "id": "18dfb0129d2c30e0",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "AI Research Intern (PhD)",
+   "company": "Duolingo",
+   "location": "New York, NY; Pittsburgh, PA",
+   "url": "https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002",
+   "board": "duolingo",
+   "jid": "8928712002",
+   "posted": "2026-11-06",
+   "found": "2026-11-06",
    "phd": true
   },
   {
@@ -4623,20 +4637,6 @@
    "phd": false
   },
   {
-   "id": "968f6b5e14b1a5cc",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "Data Scientist, Intern (PhD)",
-   "company": "Duolingo",
-   "location": "New York, NY; Pittsburgh, PA",
-   "url": "https://careers.duolingo.com/jobs/8888848002?gh_jid=8888848002",
-   "board": "duolingo",
-   "jid": "8888848002",
-   "posted": "2026-10-15",
-   "found": "2026-10-15",
-   "phd": true
-  },
-  {
    "id": "61ee6be5e9c2e416",
    "pri": "NYC",
    "src": "greenhouse",
@@ -4648,6 +4648,20 @@
    "jid": "8893030002",
    "posted": "2026-10-15",
    "found": "2026-12-06",
+   "phd": true
+  },
+  {
+   "id": "968f6b5e14b1a5cc",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "Data Scientist, Intern (PhD)",
+   "company": "Duolingo",
+   "location": "New York, NY; Pittsburgh, PA",
+   "url": "https://careers.duolingo.com/jobs/8888848002?gh_jid=8888848002",
+   "board": "duolingo",
+   "jid": "8888848002",
+   "posted": "2026-10-15",
+   "found": "2026-10-15",
    "phd": true
   },
   {
