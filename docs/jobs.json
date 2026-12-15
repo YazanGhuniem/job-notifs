@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15 19:27 UTC",
- "count": 597,
+ "updated": "2026-12-15 19:58 UTC",
+ "count": 599,
  "jobs": [
   {
    "id": "2584fe011e5cbf3d",
@@ -12,6 +12,34 @@
    "url": "https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52",
    "board": "Skydio",
    "jid": "d0434556-f668-45f5-a20f-8cebc9565a52",
+   "posted": "2026-12-15",
+   "found": "2026-12-15",
+   "phd": false
+  },
+  {
+   "id": "3d3a091c25453c3c",
+   "pri": "",
+   "src": "simplify",
+   "title": "Research Science Intern - Optimization and ML",
+   "company": "Meta",
+   "location": "Redmond, WA",
+   "url": "https://www.metacareers.com/jobs/1209043004893414",
+   "board": "",
+   "jid": "d1ce89b6-8753-424e-9133-0256a822e657",
+   "posted": "2026-12-15",
+   "found": "2026-12-15",
+   "phd": false
+  },
+  {
+   "id": "7f8316c6b92dc721",
+   "pri": "",
+   "src": "simplify",
+   "title": "Research Scientist Intern - Physical Foundational Model",
+   "company": "Meta",
+   "location": "Redmond, WA",
+   "url": "https://www.metacareers.com/jobs/2220426085498247",
+   "board": "",
+   "jid": "b69d4efb-d4e7-4d62-89ed-fb226e9b1284",
    "posted": "2026-12-15",
    "found": "2026-12-15",
    "phd": false
@@ -5337,20 +5365,6 @@
    "phd": false
   },
   {
-   "id": "668c944ca37dec17",
-   "pri": "California",
-   "src": "greenhouse",
-   "title": "AI/ML PhD Intern (Summer 2027)",
-   "company": "Sigma Computing",
-   "location": "San Francisco, CA",
-   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7861424003",
-   "board": "sigmacomputing",
-   "jid": "7861424003",
-   "posted": "2026-10-06",
-   "found": "2026-12-06",
-   "phd": true
-  },
-  {
    "id": "adca4998f01afade",
    "pri": "NYC",
    "src": "greenhouse",
@@ -5360,6 +5374,20 @@
    "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8015269003",
    "board": "sigmacomputing",
    "jid": "8015269003",
+   "posted": "2026-10-06",
+   "found": "2026-12-06",
+   "phd": true
+  },
+  {
+   "id": "668c944ca37dec17",
+   "pri": "California",
+   "src": "greenhouse",
+   "title": "AI/ML PhD Intern (Summer 2027)",
+   "company": "Sigma Computing",
+   "location": "San Francisco, CA",
+   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7861424003",
+   "board": "sigmacomputing",
+   "jid": "7861424003",
    "posted": "2026-10-06",
    "found": "2026-12-06",
    "phd": true
