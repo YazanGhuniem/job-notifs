@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-15 20:28 UTC",
- "count": 599,
+ "updated": "2026-12-15 20:57 UTC",
+ "count": 602,
  "jobs": [
+  {
+   "id": "5e9fcab7a32e402e",
+   "pri": "California",
+   "src": "simplify",
+   "title": "Software Engineer Intern - SI Infrastructure",
+   "company": "Tesla",
+   "location": "Palo Alto, CA",
+   "url": "https://www.tesla.com/careers/search/job/293013",
+   "board": "",
+   "jid": "9ea51fdb-7d74-4415-a43a-fec1a0118789",
+   "posted": "2026-12-15",
+   "found": "2026-12-15",
+   "phd": false
+  },
   {
    "id": "2584fe011e5cbf3d",
    "pri": "California",
@@ -12,6 +26,20 @@
    "url": "https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52",
    "board": "Skydio",
    "jid": "d0434556-f668-45f5-a20f-8cebc9565a52",
+   "posted": "2026-12-15",
+   "found": "2026-12-15",
+   "phd": false
+  },
+  {
+   "id": "5f40a2bb5ea1bab5",
+   "pri": "",
+   "src": "simplify",
+   "title": "Research Intern - AI GPU Optimization for Inference",
+   "company": "Microsoft",
+   "location": "Redmond, WA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557138831",
+   "board": "",
+   "jid": "603ff757-d0e7-46fc-a15d-c9b8f2e0d12b",
    "posted": "2026-12-15",
    "found": "2026-12-15",
    "phd": false
@@ -2719,20 +2747,6 @@
    "phd": false
   },
   {
-   "id": "18dfb0129d2c30e0",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "AI Research Intern (PhD)",
-   "company": "Duolingo",
-   "location": "New York, NY; Pittsburgh, PA",
-   "url": "https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002",
-   "board": "duolingo",
-   "jid": "8928712002",
-   "posted": "2026-11-06",
-   "found": "2026-11-06",
-   "phd": true
-  },
-  {
    "id": "de01ed399e4073e2",
    "pri": "NYC",
    "src": "greenhouse",
@@ -2744,6 +2758,20 @@
    "jid": "8928923002",
    "posted": "2026-11-06",
    "found": "2026-12-06",
+   "phd": true
+  },
+  {
+   "id": "18dfb0129d2c30e0",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "AI Research Intern (PhD)",
+   "company": "Duolingo",
+   "location": "New York, NY; Pittsburgh, PA",
+   "url": "https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002",
+   "board": "duolingo",
+   "jid": "8928712002",
+   "posted": "2026-11-06",
+   "found": "2026-11-06",
    "phd": true
   },
   {
@@ -4679,20 +4707,6 @@
    "phd": false
   },
   {
-   "id": "968f6b5e14b1a5cc",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "Data Scientist, Intern (PhD)",
-   "company": "Duolingo",
-   "location": "New York, NY; Pittsburgh, PA",
-   "url": "https://careers.duolingo.com/jobs/8888848002?gh_jid=8888848002",
-   "board": "duolingo",
-   "jid": "8888848002",
-   "posted": "2026-10-15",
-   "found": "2026-10-15",
-   "phd": true
-  },
-  {
    "id": "61ee6be5e9c2e416",
    "pri": "NYC",
    "src": "greenhouse",
@@ -4704,6 +4718,20 @@
    "jid": "8893030002",
    "posted": "2026-10-15",
    "found": "2026-12-06",
+   "phd": true
+  },
+  {
+   "id": "968f6b5e14b1a5cc",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "Data Scientist, Intern (PhD)",
+   "company": "Duolingo",
+   "location": "New York, NY; Pittsburgh, PA",
+   "url": "https://careers.duolingo.com/jobs/8888848002?gh_jid=8888848002",
+   "board": "duolingo",
+   "jid": "8888848002",
+   "posted": "2026-10-15",
+   "found": "2026-10-15",
    "phd": true
   },
   {
@@ -7376,6 +7404,20 @@
    "url": "https://www.tesla.com/careers/search/job/281097",
    "board": "",
    "jid": "c5bd1b3f-c4a1-4606-b687-e4afcc112363",
+   "posted": "2026-08-27",
+   "found": "2026-08-28",
+   "phd": false
+  },
+  {
+   "id": "79784a62fa6b46a2",
+   "pri": "",
+   "src": "simplify",
+   "title": "Software Engineer Intern - Information Security - Spring 2027",
+   "company": "Tesla",
+   "location": "Bellevue, WA",
+   "url": "https://www.tesla.com/careers/search/job/281473",
+   "board": "",
+   "jid": "615b2214-ffde-44ff-b1af-d08cea6fe865",
    "posted": "2026-08-27",
    "found": "2026-08-28",
    "phd": false
