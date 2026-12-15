@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15 06:04 UTC",
- "count": 597,
+ "updated": "2026-12-15 06:35 UTC",
+ "count": 600,
  "jobs": [
   {
    "id": "2584fe011e5cbf3d",
@@ -42,6 +42,34 @@
    "jid": "ca746136-3d87-47e5-97a9-80a930c9e967",
    "posted": "2026-12-14",
    "found": "2026-12-14",
+   "phd": false
+  },
+  {
+   "id": "0be4fcaa90fd2934",
+   "pri": "NYC",
+   "src": "simplify",
+   "title": "Software Engineer Intern - Summer 2027",
+   "company": "Snap",
+   "location": "LA | NYC | Bellevue, WA | Sunnyvale, CA",
+   "url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI",
+   "board": "",
+   "jid": "4946fa27-6e67-48ef-8e6b-8f4c08d8362b",
+   "posted": "2026-12-14",
+   "found": "2026-12-15",
+   "phd": false
+  },
+  {
+   "id": "6297ba755ab384ad",
+   "pri": "California",
+   "src": "simplify",
+   "title": "Machine Learning Engineer Intern",
+   "company": "Snap",
+   "location": "LA | Bellevue, WA | Sunnyvale, CA",
+   "url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Machine-Learning-Engineer-Intern--Summer-2027_H127SWEMLEI",
+   "board": "",
+   "jid": "b3ddcee8-e7c1-48de-a8aa-a432dbafdc07",
+   "posted": "2026-12-14",
+   "found": "2026-12-15",
    "phd": false
   },
   {
@@ -603,6 +631,20 @@
    "posted": "2026-12-07",
    "found": "2026-12-08",
    "phd": true
+  },
+  {
+   "id": "4b2feeb21462875e",
+   "pri": "",
+   "src": "simplify",
+   "title": "Research Intern",
+   "company": "Snap",
+   "location": "Bellevue, WA",
+   "url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Bellevue-Washington/Research-Intern---UMAP-2027_H127RI",
+   "board": "",
+   "jid": "3dbe27f7-a97f-49fb-bf31-e1ac7da1e18f",
+   "posted": "2026-12-07",
+   "found": "2026-12-15",
+   "phd": false
   },
   {
    "id": "9650251cdc7a99e9",
@@ -2677,20 +2719,6 @@
    "phd": false
   },
   {
-   "id": "de01ed399e4073e2",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "AI Research Intern (PhD)",
-   "company": "Duolingo",
-   "location": "New York, NY; Pittsburgh, PA",
-   "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8928923002",
-   "board": "duolingounirecruitment",
-   "jid": "8928923002",
-   "posted": "2026-11-06",
-   "found": "2026-12-06",
-   "phd": true
-  },
-  {
    "id": "18dfb0129d2c30e0",
    "pri": "NYC",
    "src": "greenhouse",
@@ -2702,6 +2730,20 @@
    "jid": "8928712002",
    "posted": "2026-11-06",
    "found": "2026-11-06",
+   "phd": true
+  },
+  {
+   "id": "de01ed399e4073e2",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "AI Research Intern (PhD)",
+   "company": "Duolingo",
+   "location": "New York, NY; Pittsburgh, PA",
+   "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8928923002",
+   "board": "duolingounirecruitment",
+   "jid": "8928923002",
+   "posted": "2026-11-06",
+   "found": "2026-12-06",
    "phd": true
   },
   {
@@ -4651,20 +4693,6 @@
    "phd": false
   },
   {
-   "id": "61ee6be5e9c2e416",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "Data Scientist, Intern (PhD)",
-   "company": "Duolingo",
-   "location": "Pittsburgh, PA; New York, NY",
-   "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8893030002",
-   "board": "duolingounirecruitment",
-   "jid": "8893030002",
-   "posted": "2026-10-15",
-   "found": "2026-12-06",
-   "phd": true
-  },
-  {
    "id": "968f6b5e14b1a5cc",
    "pri": "NYC",
    "src": "greenhouse",
@@ -4676,6 +4704,20 @@
    "jid": "8888848002",
    "posted": "2026-10-15",
    "found": "2026-10-15",
+   "phd": true
+  },
+  {
+   "id": "61ee6be5e9c2e416",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "Data Scientist, Intern (PhD)",
+   "company": "Duolingo",
+   "location": "Pittsburgh, PA; New York, NY",
+   "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8893030002",
+   "board": "duolingounirecruitment",
+   "jid": "8893030002",
+   "posted": "2026-10-15",
+   "found": "2026-12-06",
    "phd": true
   },
   {
