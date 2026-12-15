@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 21:29 UTC",
+ "updated": "2026-12-15 21:57 UTC",
  "count": 602,
  "jobs": [
   {
@@ -71,6 +71,34 @@
    "posted": "2026-12-15",
    "found": "2026-12-15",
    "phd": false
+  },
+  {
+   "id": "d9ed79e1233ba862",
+   "pri": "",
+   "src": "greenhouse",
+   "title": "Machine Learning Engineer, PhD Intern",
+   "company": "Instacart",
+   "location": "United States - Remote",
+   "url": "https://instacart.careers/job/?gh_jid=8487902",
+   "board": "instacart",
+   "jid": "8487902",
+   "posted": "2026-12-15",
+   "found": "2026-12-15",
+   "phd": true
+  },
+  {
+   "id": "c0f766d1f1859a9c",
+   "pri": "",
+   "src": "greenhouse",
+   "title": "Machine Learning PhD Intern, Economics",
+   "company": "Instacart",
+   "location": "United States - Remote",
+   "url": "https://instacart.careers/job/?gh_jid=8487972",
+   "board": "instacart",
+   "jid": "8487972",
+   "posted": "2026-12-15",
+   "found": "2026-12-15",
+   "phd": true
   },
   {
    "id": "085efcf2fa823950",
@@ -2747,20 +2775,6 @@
    "phd": false
   },
   {
-   "id": "de01ed399e4073e2",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "AI Research Intern (PhD)",
-   "company": "Duolingo",
-   "location": "New York, NY; Pittsburgh, PA",
-   "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8928923002",
-   "board": "duolingounirecruitment",
-   "jid": "8928923002",
-   "posted": "2026-11-06",
-   "found": "2026-12-06",
-   "phd": true
-  },
-  {
    "id": "18dfb0129d2c30e0",
    "pri": "NYC",
    "src": "greenhouse",
@@ -2772,6 +2786,20 @@
    "jid": "8928712002",
    "posted": "2026-11-06",
    "found": "2026-11-06",
+   "phd": true
+  },
+  {
+   "id": "de01ed399e4073e2",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "AI Research Intern (PhD)",
+   "company": "Duolingo",
+   "location": "New York, NY; Pittsburgh, PA",
+   "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8928923002",
+   "board": "duolingounirecruitment",
+   "jid": "8928923002",
+   "posted": "2026-11-06",
+   "found": "2026-12-06",
    "phd": true
   },
   {
@@ -4707,20 +4735,6 @@
    "phd": false
   },
   {
-   "id": "61ee6be5e9c2e416",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "Data Scientist, Intern (PhD)",
-   "company": "Duolingo",
-   "location": "Pittsburgh, PA; New York, NY",
-   "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8893030002",
-   "board": "duolingounirecruitment",
-   "jid": "8893030002",
-   "posted": "2026-10-15",
-   "found": "2026-12-06",
-   "phd": true
-  },
-  {
    "id": "968f6b5e14b1a5cc",
    "pri": "NYC",
    "src": "greenhouse",
@@ -4732,6 +4746,20 @@
    "jid": "8888848002",
    "posted": "2026-10-15",
    "found": "2026-10-15",
+   "phd": true
+  },
+  {
+   "id": "61ee6be5e9c2e416",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "Data Scientist, Intern (PhD)",
+   "company": "Duolingo",
+   "location": "Pittsburgh, PA; New York, NY",
+   "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8893030002",
+   "board": "duolingounirecruitment",
+   "jid": "8893030002",
+   "posted": "2026-10-15",
+   "found": "2026-12-06",
    "phd": true
   },
   {
@@ -5071,20 +5099,6 @@
    "phd": false
   },
   {
-   "id": "37508abb37423d53",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Software Engineer Intern - Software Engineer - Infotainment Platforms Validation",
-   "company": "Tesla",
-   "location": "Palo Alto, CA",
-   "url": "https://www.tesla.com/careers/search/job/286261",
-   "board": "",
-   "jid": "065e5232-bc79-44a9-ad83-20b9e3e240b2",
-   "posted": "2026-10-09",
-   "found": "2026-10-29",
-   "phd": false
-  },
-  {
    "id": "30727fcb8bf30b2f",
    "pri": "California",
    "src": "simplify",
@@ -5393,20 +5407,6 @@
    "phd": false
   },
   {
-   "id": "adca4998f01afade",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "AI/ML PhD Intern (Summer 2027)",
-   "company": "Sigma Computing",
-   "location": "New York, New York",
-   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8015269003",
-   "board": "sigmacomputing",
-   "jid": "8015269003",
-   "posted": "2026-10-06",
-   "found": "2026-12-06",
-   "phd": true
-  },
-  {
    "id": "668c944ca37dec17",
    "pri": "California",
    "src": "greenhouse",
@@ -5416,6 +5416,20 @@
    "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7861424003",
    "board": "sigmacomputing",
    "jid": "7861424003",
+   "posted": "2026-10-06",
+   "found": "2026-12-06",
+   "phd": true
+  },
+  {
+   "id": "adca4998f01afade",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "AI/ML PhD Intern (Summer 2027)",
+   "company": "Sigma Computing",
+   "location": "New York, New York",
+   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8015269003",
+   "board": "sigmacomputing",
+   "jid": "8015269003",
    "posted": "2026-10-06",
    "found": "2026-12-06",
    "phd": true
@@ -7182,20 +7196,6 @@
    "jid": "10529525",
    "posted": "2026-09-04",
    "found": "2026-09-04",
-   "phd": false
-  },
-  {
-   "id": "f470aaeb2905ef2e",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Embedded Software Engineer Intern - High Voltage Systems",
-   "company": "Tesla",
-   "location": "Palo Alto, CA",
-   "url": "https://www.tesla.com/careers/search/job/282227",
-   "board": "",
-   "jid": "6e3c0adb-d5a0-4338-84f4-8952eff0c717",
-   "posted": "2026-09-03",
-   "found": "2026-09-03",
    "phd": false
   },
   {
