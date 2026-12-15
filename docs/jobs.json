@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15 17:26 UTC",
- "count": 599,
+ "updated": "2026-12-15 17:57 UTC",
+ "count": 598,
  "jobs": [
   {
    "id": "2584fe011e5cbf3d",
@@ -2296,20 +2296,6 @@
    "jid": "36e6d23c-4ded-42d3-b2a4-30e860836348",
    "posted": "2026-11-11",
    "found": "2026-11-12",
-   "phd": false
-  },
-  {
-   "id": "57f956e1d1d9e1f8",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Mobile Application Developer Intern",
-   "company": "Tesla",
-   "location": "Palo Alto, CA",
-   "url": "https://www.tesla.com/careers/search/job/289480",
-   "board": "",
-   "jid": "e6830c63-857b-4f03-83ac-bb0149515d2d",
-   "posted": "2026-11-10",
-   "found": "2026-11-10",
    "phd": false
   },
   {
