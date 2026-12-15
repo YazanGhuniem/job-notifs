@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15 18:58 UTC",
- "count": 598,
+ "updated": "2026-12-15 19:27 UTC",
+ "count": 597,
  "jobs": [
   {
    "id": "2584fe011e5cbf3d",
@@ -476,20 +476,6 @@
    "jid": "258f56ca-fb40-4057-9656-9cde682c1f96",
    "posted": "2026-12-08",
    "found": "2026-12-09",
-   "phd": false
-  },
-  {
-   "id": "9b1d6c591bf21e0a",
-   "pri": "California",
-   "src": "ashby",
-   "title": "Hardware Test and Reliability Intern - Summer 2027",
-   "company": "Skydio",
-   "location": "San Mateo, California, United States | United States | Remote",
-   "url": "https://jobs.ashbyhq.com/skydio/36d75e36-eeb2-4399-8887-37c4a5ff5800",
-   "board": "Skydio",
-   "jid": "36d75e36-eeb2-4399-8887-37c4a5ff5800",
-   "posted": "2026-12-08",
-   "found": "2026-12-06",
    "phd": false
   },
   {
