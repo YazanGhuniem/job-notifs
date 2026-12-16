@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16 14:27 UTC",
- "count": 600,
+ "updated": "2026-12-16 14:39 UTC",
+ "count": 599,
  "jobs": [
   {
    "id": "5e9fcab7a32e402e",
@@ -6482,20 +6482,6 @@
    "jid": "10556927",
    "posted": "2026-09-22",
    "found": "2026-09-22",
-   "phd": true
-  },
-  {
-   "id": "e8701014ee7051dc",
-   "pri": "California",
-   "src": "greenhouse",
-   "title": "2027 Summer Intern, MS/PhD, Software Engineer, Simulation Evaluation ML Model",
-   "company": "Waymo",
-   "location": "Mountain View, California, USA",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8221795",
-   "board": "waymo",
-   "jid": "8221795",
-   "posted": "2026-09-21",
-   "found": "2026-09-21",
    "phd": true
   },
   {
