@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-16 19:15 UTC",
- "count": 598,
+ "updated": "2026-12-16 19:45 UTC",
+ "count": 600,
  "jobs": [
+  {
+   "id": "998a4aa884d4ccf8",
+   "pri": "",
+   "src": "simplify",
+   "title": "Finance Intern - Finance Operations Associate",
+   "company": "Salesforce",
+   "location": "Indianapolis, IN | Atlanta, GA",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-1",
+   "board": "",
+   "jid": "4c6b3b34-74f3-4c1a-96db-30b39473699a",
+   "posted": "2026-12-16",
+   "found": "2026-12-16",
+   "phd": false
+  },
+  {
+   "id": "11e38dc59db84621",
+   "pri": "California",
+   "src": "simplify",
+   "title": "Robotics Intern",
+   "company": "Meta",
+   "location": "Menlo Park, CA",
+   "url": "https://www.metacareers.com/jobs/1019098644606906",
+   "board": "",
+   "jid": "e76e74a0-9ae8-4e87-b583-d6915f02d0c1",
+   "posted": "2026-12-16",
+   "found": "2026-12-16",
+   "phd": false
+  },
   {
    "id": "c0f93f817dccce0d",
    "pri": "NYC",
