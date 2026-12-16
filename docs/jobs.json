@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16 20:13 UTC",
- "count": 601,
+ "updated": "2026-12-16 20:46 UTC",
+ "count": 602,
  "jobs": [
   {
    "id": "036e13ec03de6fc3",
@@ -96,6 +96,20 @@
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5296461007?gh_jid=5296461007",
    "board": "andurilindustries",
    "jid": "5296461007",
+   "posted": "2026-12-16",
+   "found": "2026-12-16",
+   "phd": false
+  },
+  {
+   "id": "86baaa37f5f592b5",
+   "pri": "",
+   "src": "amazon",
+   "title": "NLP Engineer Intern - Summer 2027, Artificial General Intelligence",
+   "company": "Amazon",
+   "location": "Boston, Massachusetts, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence",
+   "board": "",
+   "jid": "10631376",
    "posted": "2026-12-16",
    "found": "2026-12-16",
    "phd": false
