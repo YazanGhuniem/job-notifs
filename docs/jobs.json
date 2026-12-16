@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16 01:03 UTC",
- "count": 600,
+ "updated": "2026-12-16 01:33 UTC",
+ "count": 603,
  "jobs": [
   {
    "id": "5e9fcab7a32e402e",
@@ -1501,6 +1501,34 @@
    "phd": false
   },
   {
+   "id": "522d0a39872b08dd",
+   "pri": "NYC",
+   "src": "eightfold",
+   "title": "Machine Learning/AI Engineer Intern (Master's or PhD), Summer 2027",
+   "company": "Netflix",
+   "location": "Los Gatos,California,United States of America | Los Angeles,California,United States of America | New York,New York,United States of America",
+   "url": "https://explore.jobs.netflix.net/careers/job/790319819644",
+   "board": "",
+   "jid": "JR43907",
+   "posted": "2026-11-30",
+   "found": "2026-12-04",
+   "phd": true
+  },
+  {
+   "id": "5d2e38fdbe51cf97",
+   "pri": "NYC",
+   "src": "eightfold",
+   "title": "Machine Learning/AI Scientist Intern (PhD), Summer 2027",
+   "company": "Netflix",
+   "location": "Los Gatos,California,United States of America | Los Angeles,California,United States of America | New York,New York,United States of America",
+   "url": "https://explore.jobs.netflix.net/careers/job/790319819645",
+   "board": "",
+   "jid": "JR43905",
+   "posted": "2026-11-30",
+   "found": "2026-12-04",
+   "phd": true
+  },
+  {
    "id": "567738881ef5f669",
    "pri": "California",
    "src": "simplify",
@@ -2789,20 +2817,6 @@
    "phd": false
   },
   {
-   "id": "de01ed399e4073e2",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "AI Research Intern (PhD)",
-   "company": "Duolingo",
-   "location": "New York, NY; Pittsburgh, PA",
-   "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8928923002",
-   "board": "duolingounirecruitment",
-   "jid": "8928923002",
-   "posted": "2026-11-06",
-   "found": "2026-12-06",
-   "phd": true
-  },
-  {
    "id": "18dfb0129d2c30e0",
    "pri": "NYC",
    "src": "greenhouse",
@@ -2814,6 +2828,20 @@
    "jid": "8928712002",
    "posted": "2026-11-06",
    "found": "2026-11-06",
+   "phd": true
+  },
+  {
+   "id": "de01ed399e4073e2",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "AI Research Intern (PhD)",
+   "company": "Duolingo",
+   "location": "New York, NY; Pittsburgh, PA",
+   "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8928923002",
+   "board": "duolingounirecruitment",
+   "jid": "8928923002",
+   "posted": "2026-11-06",
+   "found": "2026-12-06",
    "phd": true
   },
   {
@@ -4735,20 +4763,6 @@
    "phd": false
   },
   {
-   "id": "61ee6be5e9c2e416",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "Data Scientist, Intern (PhD)",
-   "company": "Duolingo",
-   "location": "Pittsburgh, PA; New York, NY",
-   "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8893030002",
-   "board": "duolingounirecruitment",
-   "jid": "8893030002",
-   "posted": "2026-10-15",
-   "found": "2026-12-06",
-   "phd": true
-  },
-  {
    "id": "968f6b5e14b1a5cc",
    "pri": "NYC",
    "src": "greenhouse",
@@ -4760,6 +4774,20 @@
    "jid": "8888848002",
    "posted": "2026-10-15",
    "found": "2026-10-15",
+   "phd": true
+  },
+  {
+   "id": "61ee6be5e9c2e416",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "Data Scientist, Intern (PhD)",
+   "company": "Duolingo",
+   "location": "Pittsburgh, PA; New York, NY",
+   "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8893030002",
+   "board": "duolingounirecruitment",
+   "jid": "8893030002",
+   "posted": "2026-10-15",
+   "found": "2026-12-06",
    "phd": true
   },
   {
@@ -4900,6 +4928,20 @@
    "jid": "79fdda46-4ff5-42c7-b208-55f2084cdb8c",
    "posted": "2026-10-13",
    "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "1eeb94d1a52d3c82",
+   "pri": "California",
+   "src": "eightfold",
+   "title": "Software Engineer Intern - Summer 2027",
+   "company": "Netflix",
+   "location": "Los Gatos,California,United States of America",
+   "url": "https://explore.jobs.netflix.net/careers/job/790318904468",
+   "board": "",
+   "jid": "JR42989",
+   "posted": "2026-10-13",
+   "found": "2026-10-19",
    "phd": false
   },
   {
@@ -5393,20 +5435,6 @@
    "phd": false
   },
   {
-   "id": "668c944ca37dec17",
-   "pri": "California",
-   "src": "greenhouse",
-   "title": "AI/ML PhD Intern (Summer 2027)",
-   "company": "Sigma Computing",
-   "location": "San Francisco, CA",
-   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7861424003",
-   "board": "sigmacomputing",
-   "jid": "7861424003",
-   "posted": "2026-10-06",
-   "found": "2026-12-06",
-   "phd": true
-  },
-  {
    "id": "adca4998f01afade",
    "pri": "NYC",
    "src": "greenhouse",
@@ -5416,6 +5444,20 @@
    "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8015269003",
    "board": "sigmacomputing",
    "jid": "8015269003",
+   "posted": "2026-10-06",
+   "found": "2026-12-06",
+   "phd": true
+  },
+  {
+   "id": "668c944ca37dec17",
+   "pri": "California",
+   "src": "greenhouse",
+   "title": "AI/ML PhD Intern (Summer 2027)",
+   "company": "Sigma Computing",
+   "location": "San Francisco, CA",
+   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7861424003",
+   "board": "sigmacomputing",
+   "jid": "7861424003",
    "posted": "2026-10-06",
    "found": "2026-12-06",
    "phd": true
