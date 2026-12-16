@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 10:56 UTC",
+ "updated": "2026-12-16 11:24 UTC",
  "count": 600,
  "jobs": [
   {
@@ -2593,6 +2593,20 @@
    "phd": false
   },
   {
+   "id": "f06b3ea3ca2f5dfa",
+   "pri": "",
+   "src": "simplify",
+   "title": "Data Operations Intern",
+   "company": "TikTok",
+   "location": "LA",
+   "url": "https://lifeattiktok.com/search/7704912455690504453",
+   "board": "",
+   "jid": "b21b1dd0-f3e1-498f-b48e-8ca16e2503a8",
+   "posted": "2026-11-07",
+   "found": "2026-11-07",
+   "phd": false
+  },
+  {
    "id": "23b4c52f87e1cdce",
    "pri": "California",
    "src": "simplify",
@@ -4786,20 +4800,6 @@
    "url": "https://lifeattiktok.com/search/7694360101507762485",
    "board": "",
    "jid": "b7a2ad59-b10e-44b4-bc5c-53410f04e335",
-   "posted": "2026-10-14",
-   "found": "2026-10-15",
-   "phd": false
-  },
-  {
-   "id": "897bf1ca9ee34d1a",
-   "pri": "",
-   "src": "simplify",
-   "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Video",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7694362230074673461",
-   "board": "",
-   "jid": "6a52bbeb-8e4d-4bdc-a47d-146909ee1af7",
    "posted": "2026-10-14",
    "found": "2026-10-15",
    "phd": false
