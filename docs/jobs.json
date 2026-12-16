@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16 00:02 UTC",
- "count": 601,
+ "updated": "2026-12-16 00:32 UTC",
+ "count": 602,
  "jobs": [
   {
    "id": "5e9fcab7a32e402e",
@@ -70,6 +70,20 @@
    "jid": "b69d4efb-d4e7-4d62-89ed-fb226e9b1284",
    "posted": "2026-12-15",
    "found": "2026-12-15",
+   "phd": false
+  },
+  {
+   "id": "4851ace6d4c31283",
+   "pri": "California",
+   "src": "simplify",
+   "title": "Research Intern - Machine Perception for Input and Interaction",
+   "company": "Meta",
+   "location": "Sunnyvale, CA",
+   "url": "https://www.metacareers.com/jobs/2621256928341063",
+   "board": "",
+   "jid": "2c5628e3-a42b-432b-9324-fa1d9e2db827",
+   "posted": "2026-12-15",
+   "found": "2026-12-16",
    "phd": false
   },
   {
