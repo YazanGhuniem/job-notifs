@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-16 19:45 UTC",
- "count": 600,
+ "updated": "2026-12-16 20:13 UTC",
+ "count": 601,
  "jobs": [
+  {
+   "id": "036e13ec03de6fc3",
+   "pri": "California",
+   "src": "simplify",
+   "title": "Software Engineer Intern - Video-on-Demand Algorithm",
+   "company": "TikTok",
+   "location": "San Jose, CA",
+   "url": "https://lifeattiktok.com/search/7670281449669790005",
+   "board": "",
+   "jid": "48e64078-f24e-4d8b-94db-fc473ecd3e35",
+   "posted": "2026-12-16",
+   "found": "2026-12-16",
+   "phd": false
+  },
   {
    "id": "998a4aa884d4ccf8",
    "pri": "",
@@ -12,6 +26,34 @@
    "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-1",
    "board": "",
    "jid": "4c6b3b34-74f3-4c1a-96db-30b39473699a",
+   "posted": "2026-12-16",
+   "found": "2026-12-16",
+   "phd": false
+  },
+  {
+   "id": "4704234b4974ff3d",
+   "pri": "",
+   "src": "simplify",
+   "title": "Finance Intern - Finance Operations Associate",
+   "company": "Salesforce",
+   "location": "Indianapolis, IN | Atlanta, GA",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-2",
+   "board": "",
+   "jid": "0bcd1553-be4e-462f-af10-239ed6c8ebe9",
+   "posted": "2026-12-16",
+   "found": "2026-12-16",
+   "phd": false
+  },
+  {
+   "id": "807666236ef48dee",
+   "pri": "",
+   "src": "simplify",
+   "title": "Research Intern - Efficient AI",
+   "company": "Microsoft",
+   "location": "Redmond, WA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557139312",
+   "board": "",
+   "jid": "eb269ccd-8fc0-4ce5-ae95-0665ca6ce468",
    "posted": "2026-12-16",
    "found": "2026-12-16",
    "phd": false
@@ -4833,20 +4875,6 @@
    "phd": false
   },
   {
-   "id": "621f73be74b5221f",
-   "pri": "",
-   "src": "simplify",
-   "title": "Machine Learning Engineer Intern - E-Commerce Recommendation/Search Alliance",
-   "company": "TikTok",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7694360101507762485",
-   "board": "",
-   "jid": "b7a2ad59-b10e-44b4-bc5c-53410f04e335",
-   "posted": "2026-10-14",
-   "found": "2026-10-15",
-   "phd": false
-  },
-  {
    "id": "979ef684b5f63327",
    "pri": "",
    "src": "simplify",
@@ -8105,20 +8133,6 @@
    "board": "palantir",
    "jid": "315f695d-04d1-4a9a-848e-cb2bec7a997e",
    "posted": "2025-12-11",
-   "found": "2026-11-26",
-   "phd": false
-  },
-  {
-   "id": "fc42e777877695fb",
-   "pri": "California",
-   "src": "greenhouse",
-   "title": "Validation Engineering Intern [Winter 2027]",
-   "company": "Figure AI",
-   "location": "San Jose, CA",
-   "url": "https://job-boards.greenhouse.io/figureai/jobs/4606072006",
-   "board": "figureai",
-   "jid": "4606072006",
-   "posted": "2025-10-01",
    "found": "2026-11-26",
    "phd": false
   },
