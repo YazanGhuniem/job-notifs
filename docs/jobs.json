@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16 01:33 UTC",
- "count": 603,
+ "updated": "2026-12-16 02:04 UTC",
+ "count": 601,
  "jobs": [
   {
    "id": "5e9fcab7a32e402e",
@@ -7059,20 +7059,6 @@
    "phd": false
   },
   {
-   "id": "5705d9c9a6305cf3",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Software Engineer Intern - IT Apps",
-   "company": "Tesla",
-   "location": "Fremont, CA",
-   "url": "https://www.tesla.com/careers/search/job/282774",
-   "board": "",
-   "jid": "50162e18-1bb9-44c1-94a0-0922daf6f38b",
-   "posted": "2026-09-09",
-   "found": "2026-09-10",
-   "phd": false
-  },
-  {
    "id": "c4e025fb7773dbd8",
    "pri": "California",
    "src": "simplify",
@@ -7392,20 +7378,6 @@
    "jid": "1795d6df-fcca-45dc-836d-41a82dc36894",
    "posted": "2026-08-29",
    "found": "2026-08-29",
-   "phd": false
-  },
-  {
-   "id": "c5b2c342ad86fd65",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Backend Engineer Intern - Infrastructure Engineering",
-   "company": "Tesla",
-   "location": "Fremont, CA",
-   "url": "https://www.tesla.com/careers/search/job/281467",
-   "board": "",
-   "jid": "8b74bc73-21bb-499c-a67a-d34845246a91",
-   "posted": "2026-08-28",
-   "found": "2026-08-28",
    "phd": false
   },
   {
