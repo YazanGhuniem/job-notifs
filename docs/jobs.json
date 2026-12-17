@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17 03:05 UTC",
- "count": 599,
+ "updated": "2026-12-17 03:39 UTC",
+ "count": 601,
  "jobs": [
   {
    "id": "bd947dd6e8ff0c2e",
@@ -84,6 +84,34 @@
    "jid": "0bcd1553-be4e-462f-af10-239ed6c8ebe9",
    "posted": "2026-12-16",
    "found": "2026-12-16",
+   "phd": false
+  },
+  {
+   "id": "63cd9f45b90c23ac",
+   "pri": "California",
+   "src": "simplify",
+   "title": "PhD Research Intern - Agentic Cybersecurity",
+   "company": "NVIDIA",
+   "location": "Canada | Santa Clara, CA | United States",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Agentic-Cybersecurity---Summer-2027_JR2031797",
+   "board": "",
+   "jid": "da02d604-348f-4496-a2eb-16f94427a7b5",
+   "posted": "2026-12-16",
+   "found": "2026-12-17",
+   "phd": true
+  },
+  {
+   "id": "ddba144338c1176e",
+   "pri": "",
+   "src": "simplify",
+   "title": "Technical Marketing Engineer Intern",
+   "company": "NVIDIA",
+   "location": "United States",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineering-Intern--OpenShell-for-Robotics-on-Jetson---Summer-2027_JR2031938",
+   "board": "",
+   "jid": "125d150d-1186-4962-bfb2-f25ebc50328e",
+   "posted": "2026-12-16",
+   "found": "2026-12-17",
    "phd": false
   },
   {
@@ -2985,20 +3013,6 @@
    "phd": false
   },
   {
-   "id": "18dfb0129d2c30e0",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "AI Research Intern (PhD)",
-   "company": "Duolingo",
-   "location": "New York, NY; Pittsburgh, PA",
-   "url": "https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002",
-   "board": "duolingo",
-   "jid": "8928712002",
-   "posted": "2026-11-06",
-   "found": "2026-11-06",
-   "phd": true
-  },
-  {
    "id": "de01ed399e4073e2",
    "pri": "NYC",
    "src": "greenhouse",
@@ -3010,6 +3024,20 @@
    "jid": "8928923002",
    "posted": "2026-11-06",
    "found": "2026-12-06",
+   "phd": true
+  },
+  {
+   "id": "18dfb0129d2c30e0",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "AI Research Intern (PhD)",
+   "company": "Duolingo",
+   "location": "New York, NY; Pittsburgh, PA",
+   "url": "https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002",
+   "board": "duolingo",
+   "jid": "8928712002",
+   "posted": "2026-11-06",
+   "found": "2026-11-06",
    "phd": true
   },
   {
@@ -4917,20 +4945,6 @@
    "phd": false
   },
   {
-   "id": "968f6b5e14b1a5cc",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "Data Scientist, Intern (PhD)",
-   "company": "Duolingo",
-   "location": "New York, NY; Pittsburgh, PA",
-   "url": "https://careers.duolingo.com/jobs/8888848002?gh_jid=8888848002",
-   "board": "duolingo",
-   "jid": "8888848002",
-   "posted": "2026-10-15",
-   "found": "2026-10-15",
-   "phd": true
-  },
-  {
    "id": "61ee6be5e9c2e416",
    "pri": "NYC",
    "src": "greenhouse",
@@ -4942,6 +4956,20 @@
    "jid": "8893030002",
    "posted": "2026-10-15",
    "found": "2026-12-06",
+   "phd": true
+  },
+  {
+   "id": "968f6b5e14b1a5cc",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "Data Scientist, Intern (PhD)",
+   "company": "Duolingo",
+   "location": "New York, NY; Pittsburgh, PA",
+   "url": "https://careers.duolingo.com/jobs/8888848002?gh_jid=8888848002",
+   "board": "duolingo",
+   "jid": "8888848002",
+   "posted": "2026-10-15",
+   "found": "2026-10-15",
    "phd": true
   },
   {
