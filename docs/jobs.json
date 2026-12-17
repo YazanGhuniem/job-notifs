@@ -1,7 +1,49 @@
 {
- "updated": "2026-12-17 02:28 UTC",
- "count": 595,
+ "updated": "2026-12-17 02:38 UTC",
+ "count": 599,
  "jobs": [
+  {
+   "id": "bd947dd6e8ff0c2e",
+   "pri": "California",
+   "src": "simplify",
+   "title": "Embedded Software Engineer Intern - Silicon Development",
+   "company": "Tesla",
+   "location": "Palo Alto, CA",
+   "url": "https://www.tesla.com/careers/search/job/289496",
+   "board": "",
+   "jid": "d40a2fdf-63c8-44e0-8dc3-7a251d2b85ae",
+   "posted": "2026-12-17",
+   "found": "2026-12-17",
+   "phd": false
+  },
+  {
+   "id": "1a61e504c2e85178",
+   "pri": "California",
+   "src": "simplify",
+   "title": "Software Engineer Intern - Service Engineering Toolbox Team",
+   "company": "Tesla",
+   "location": "Palo Alto, CA",
+   "url": "https://www.tesla.com/careers/search/job/293239",
+   "board": "",
+   "jid": "8a8235b9-0209-4902-835b-e388fcb5d70a",
+   "posted": "2026-12-17",
+   "found": "2026-12-17",
+   "phd": false
+  },
+  {
+   "id": "a0fab12db43f2d89",
+   "pri": "",
+   "src": "simplify",
+   "title": "Machine Learning Software Engineer Intern - Information Security",
+   "company": "Tesla",
+   "location": "Bellevue, WA",
+   "url": "https://www.tesla.com/careers/search/job/293242",
+   "board": "",
+   "jid": "7534dbba-8a29-424c-abf0-67e8176eca9f",
+   "posted": "2026-12-17",
+   "found": "2026-12-17",
+   "phd": false
+  },
   {
    "id": "036e13ec03de6fc3",
    "pri": "California",
@@ -6497,6 +6539,20 @@
    "posted": "2026-09-22",
    "found": "2026-09-23",
    "phd": false
+  },
+  {
+   "id": "f7ac6913f6e690c7",
+   "pri": "California",
+   "src": "amazon",
+   "title": "2027 Quantum Science Internship - PhD, Quantum Technologies team",
+   "company": "Amazon",
+   "location": "Pasadena, California, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10556930/2027-quantum-science-internship-phd-quantum-technologies-team",
+   "board": "",
+   "jid": "10556930",
+   "posted": "2026-09-22",
+   "found": "2026-09-22",
+   "phd": true
   },
   {
    "id": "c322e43b0c8fc705",
