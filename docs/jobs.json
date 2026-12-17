@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17 18:41 UTC",
- "count": 600,
+ "updated": "2026-12-17 19:09 UTC",
+ "count": 599,
  "jobs": [
   {
    "id": "bd947dd6e8ff0c2e",
@@ -3534,7 +3534,7 @@
    "id": "51aa2771abc9db32",
    "pri": "California",
    "src": "greenhouse",
-   "title": "2027 Summer Intern, PhD, Research Scientist Intern",
+   "title": "2027 Summer Intern, PhD, Research Scientist",
    "company": "Waymo",
    "location": "Mountain View, CA, USA",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8337719",
@@ -3766,20 +3766,6 @@
    "jid": "6238015004",
    "posted": "2026-10-28",
    "found": "2026-10-29",
-   "phd": true
-  },
-  {
-   "id": "ad278210cf76fdaf",
-   "pri": "California",
-   "src": "greenhouse",
-   "title": "2027 Summer Intern, MS/PhD, Sensor Performance Engineer Intern",
-   "company": "Waymo",
-   "location": "Mountain View, CA, USA ",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8319171",
-   "board": "waymo",
-   "jid": "8319171",
-   "posted": "2026-10-27",
-   "found": "2026-10-27",
    "phd": true
   },
   {
