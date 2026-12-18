@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18 22:57 UTC",
- "count": 584,
+ "updated": "2026-12-18 23:14 UTC",
+ "count": 583,
  "jobs": [
   {
    "id": "51b13a1d9faebee6",
@@ -770,20 +770,6 @@
    "jid": "1b4c62fa-cacc-4b8f-83f9-0b6e8ba11151",
    "posted": "2026-12-10",
    "found": "2026-12-11",
-   "phd": false
-  },
-  {
-   "id": "86cb5a584b39f9a0",
-   "pri": "California",
-   "src": "greenhouse",
-   "title": "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation",
-   "company": "Waymo",
-   "location": "Mountain View, California, United States",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8465430",
-   "board": "waymo",
-   "jid": "8465430",
-   "posted": "2026-12-09",
-   "found": "2026-12-10",
    "phd": false
   },
   {
