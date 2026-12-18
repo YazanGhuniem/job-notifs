@@ -8,7 +8,44 @@
   "doubleverify": "2026-12-06"
  },
  "failures": {
-  "etsy": 17
+  "airbnb": 1,
+  "anduril": 1,
+  "anthropic": 1,
+  "asana": 1,
+  "block": 1,
+  "box": 1,
+  "brex": 1,
+  "cloudflare": 1,
+  "coinbase": 1,
+  "coursera": 1,
+  "databricks": 1,
+  "datadog": 1,
+  "discord": 1,
+  "doordash": 1,
+  "dropbox": 1,
+  "duolingo": 1,
+  "duolingo_uni": 1,
+  "elastic": 1,
+  "etsy": 18,
+  "figma": 1,
+  "figure": 1,
+  "gitlab": 1,
+  "instacart": 1,
+  "lyft": 1,
+  "mongodb": 1,
+  "nextdoor": 1,
+  "okta": 1,
+  "pinterest": 1,
+  "reddit": 1,
+  "roblox": 1,
+  "scale_ai": 1,
+  "spacex": 1,
+  "squarespace": 1,
+  "stripe": 1,
+  "twilio": 1,
+  "twitch": 1,
+  "vercel": 1,
+  "waymo": 1
  },
  "last": {
   "01010ed050466b6b": "2026-12-18",
@@ -2070,5 +2107,5 @@
   "ff6e7f33fefee10a": "2026-11-21T03:35:06+00:00",
   "ffbec46b18c6eb00": "2026-09-15T05:31:14+00:00"
  },
- "updated_at": "2026-12-18T03:54:36+00:00"
+ "updated_at": "2026-12-18T04:25:46+00:00"
 }
