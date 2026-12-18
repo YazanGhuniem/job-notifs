@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18 01:16 UTC",
- "count": 600,
+ "updated": "2026-12-18 01:46 UTC",
+ "count": 592,
  "jobs": [
   {
    "id": "bd947dd6e8ff0c2e",
@@ -2019,20 +2019,6 @@
    "phd": false
   },
   {
-   "id": "db811232f5097f2b",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Software Engineer Intern - SI Hardware Architecture Simulation",
-   "company": "Tesla",
-   "location": "Palo Alto, CA",
-   "url": "https://www.tesla.com/careers/search/job/290756",
-   "board": "",
-   "jid": "9c50d6d5-ef29-435d-8941-7d083495ada7",
-   "posted": "2026-11-20",
-   "found": "2026-11-21",
-   "phd": false
-  },
-  {
    "id": "c015ee210ab800ec",
    "pri": "",
    "src": "simplify",
@@ -2955,20 +2941,6 @@
    "posted": "2026-11-06",
    "found": "2026-11-07",
    "phd": true
-  },
-  {
-   "id": "e1818b76882a2d7d",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Software Engineer Intern - SI Reinforcement Learning",
-   "company": "Tesla",
-   "location": "Palo Alto, CA",
-   "url": "https://www.tesla.com/careers/search/job/289240",
-   "board": "",
-   "jid": "8c8362c9-f137-4db2-bae1-421d4b24b60c",
-   "posted": "2026-11-06",
-   "found": "2026-11-07",
-   "phd": false
   },
   {
    "id": "c16fa737c399370f",
@@ -5617,20 +5589,6 @@
    "phd": false
   },
   {
-   "id": "adca4998f01afade",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "AI/ML PhD Intern (Summer 2027)",
-   "company": "Sigma Computing",
-   "location": "New York, New York",
-   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8015269003",
-   "board": "sigmacomputing",
-   "jid": "8015269003",
-   "posted": "2026-10-06",
-   "found": "2026-12-06",
-   "phd": true
-  },
-  {
    "id": "668c944ca37dec17",
    "pri": "California",
    "src": "greenhouse",
@@ -5640,6 +5598,20 @@
    "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7861424003",
    "board": "sigmacomputing",
    "jid": "7861424003",
+   "posted": "2026-10-06",
+   "found": "2026-12-06",
+   "phd": true
+  },
+  {
+   "id": "adca4998f01afade",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "AI/ML PhD Intern (Summer 2027)",
+   "company": "Sigma Computing",
+   "location": "New York, New York",
+   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8015269003",
+   "board": "sigmacomputing",
+   "jid": "8015269003",
    "posted": "2026-10-06",
    "found": "2026-12-06",
    "phd": true
@@ -7031,20 +7003,6 @@
    "phd": true
   },
   {
-   "id": "4f9e558e3fb20acf",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Robotics Physics Modeling Engineer Intern - Model Based Design - Optimus",
-   "company": "Tesla",
-   "location": "Palo Alto, CA",
-   "url": "https://www.tesla.com/careers/search/job/283128",
-   "board": "",
-   "jid": "43f7ea35-f35d-4add-a344-e6dc42c8dbaa",
-   "posted": "2026-09-11",
-   "found": "2026-09-11",
-   "phd": false
-  },
-  {
    "id": "3a0f57f18479c29b",
    "pri": "",
    "src": "simplify",
@@ -7073,20 +7031,6 @@
    "phd": false
   },
   {
-   "id": "b696a288a6588e92",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
-   "company": "Lyft",
-   "location": "New York, NY",
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
-   "board": "Lyft",
-   "jid": "8796124002",
-   "posted": "2026-09-11",
-   "found": "2026-09-11",
-   "phd": false
-  },
-  {
    "id": "e6711c48cd1a9dfe",
    "pri": "California",
    "src": "greenhouse",
@@ -7101,17 +7045,17 @@
    "phd": false
   },
   {
-   "id": "c4e025fb7773dbd8",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Software Engineer Intern - Autonomy Systems Foundations",
-   "company": "Tesla",
-   "location": "Palo Alto, CA",
-   "url": "https://www.tesla.com/careers/search/job/282825",
-   "board": "",
-   "jid": "dac9504d-3656-4127-972c-fc70bc04666a",
-   "posted": "2026-09-09",
-   "found": "2026-09-10",
+   "id": "b696a288a6588e92",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
+   "company": "Lyft",
+   "location": "New York, NY",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
+   "board": "Lyft",
+   "jid": "8796124002",
+   "posted": "2026-09-11",
+   "found": "2026-09-11",
    "phd": false
   },
   {
@@ -7171,20 +7115,6 @@
    "phd": false
   },
   {
-   "id": "811e8c956e52744c",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Software Engineer Intern - Code Hardening & Framework Resilience - Robotaxi",
-   "company": "Tesla",
-   "location": "Palo Alto, CA",
-   "url": "https://www.tesla.com/careers/search/job/282598",
-   "board": "",
-   "jid": "9782344e-0072-4996-ae4d-b36ef27d13db",
-   "posted": "2026-09-05",
-   "found": "2026-09-05",
-   "phd": false
-  },
-  {
    "id": "0422fc7468c4c8b6",
    "pri": "California",
    "src": "ashby",
@@ -7227,20 +7157,6 @@
    "phd": false
   },
   {
-   "id": "7186bdddbf019b9a",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Software Engineer Intern - AI Tooling",
-   "company": "Tesla",
-   "location": "Palo Alto, CA",
-   "url": "https://www.tesla.com/careers/search/job/282291",
-   "board": "",
-   "jid": "43841eec-e864-4974-9040-b082631ecd4c",
-   "posted": "2026-09-03",
-   "found": "2026-09-03",
-   "phd": false
-  },
-  {
    "id": "210b3d86f086dc17",
    "pri": "California",
    "src": "simplify",
@@ -7250,20 +7166,6 @@
    "url": "https://www.tesla.com/careers/search/job/282258",
    "board": "",
    "jid": "d1e4eec6-2b6b-4b94-a986-8a25822c4666",
-   "posted": "2026-09-03",
-   "found": "2026-09-04",
-   "phd": false
-  },
-  {
-   "id": "b62394d3ce6eb689",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Embedded Systems Software Engineer Intern - AI Platforms",
-   "company": "Tesla",
-   "location": "Palo Alto, CA",
-   "url": "https://www.tesla.com/careers/search/job/282331",
-   "board": "",
-   "jid": "d6bbc3f2-149a-4cb2-9752-3bcd80011975",
    "posted": "2026-09-03",
    "found": "2026-09-04",
    "phd": false
@@ -7280,20 +7182,6 @@
    "jid": "da56c477-505d-47e8-8a53-536887f0784e",
    "posted": "2026-09-03",
    "found": "2026-09-04",
-   "phd": false
-  },
-  {
-   "id": "cf5eefe302bc84fb",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Software Engineer Intern - SI Data Infrastructure",
-   "company": "Tesla",
-   "location": "Palo Alto, CA",
-   "url": "https://www.tesla.com/careers/search/job/282292",
-   "board": "",
-   "jid": "c2b83547-72d8-4dc5-8cc9-ea1825ebf4e6",
-   "posted": "2026-09-03",
-   "found": "2026-10-16",
    "phd": false
   },
   {
