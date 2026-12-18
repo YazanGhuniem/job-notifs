@@ -1,7 +1,49 @@
 {
- "updated": "2026-12-18 02:53 UTC",
- "count": 592,
+ "updated": "2026-12-18 03:24 UTC",
+ "count": 595,
  "jobs": [
+  {
+   "id": "51b13a1d9faebee6",
+   "pri": "California",
+   "src": "simplify",
+   "title": "Mobile Applications Intern - Automated Diagnostics",
+   "company": "Tesla",
+   "location": "Palo Alto, CA",
+   "url": "https://www.tesla.com/careers/search/job/292512",
+   "board": "",
+   "jid": "f0fecf84-d1b5-486a-98d3-f14ec0c10b3d",
+   "posted": "2026-12-18",
+   "found": "2026-12-18",
+   "phd": false
+  },
+  {
+   "id": "db8308ddd5783286",
+   "pri": "",
+   "src": "simplify",
+   "title": "Software Engineer Intern - Module Infrastructure, Terafab",
+   "company": "Tesla",
+   "location": "Austin, TX",
+   "url": "https://www.tesla.com/careers/search/job/293401",
+   "board": "",
+   "jid": "bd56bba8-0e52-4875-842d-95672f25f4b6",
+   "posted": "2026-12-18",
+   "found": "2026-12-18",
+   "phd": false
+  },
+  {
+   "id": "ebdedfb2c8765209",
+   "pri": "California",
+   "src": "simplify",
+   "title": "Software Engineer Intern - Cell Data Engineering",
+   "company": "Tesla",
+   "location": "Palo Alto, CA",
+   "url": "https://www.tesla.com/careers/search/job/293227",
+   "board": "",
+   "jid": "6ed3c38b-bd29-4731-a694-c33a7d299610",
+   "posted": "2026-12-18",
+   "found": "2026-12-18",
+   "phd": false
+  },
   {
    "id": "bd947dd6e8ff0c2e",
    "pri": "California",
