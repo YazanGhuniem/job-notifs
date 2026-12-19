@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19 01:16 UTC",
- "count": 588,
+ "updated": "2026-12-19 01:43 UTC",
+ "count": 586,
  "jobs": [
   {
    "id": "51b13a1d9faebee6",
@@ -3125,20 +3125,6 @@
    "phd": false
   },
   {
-   "id": "18dfb0129d2c30e0",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "AI Research Intern (PhD)",
-   "company": "Duolingo",
-   "location": "New York, NY; Pittsburgh, PA",
-   "url": "https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002",
-   "board": "duolingo",
-   "jid": "8928712002",
-   "posted": "2026-11-06",
-   "found": "2026-11-06",
-   "phd": true
-  },
-  {
    "id": "de01ed399e4073e2",
    "pri": "NYC",
    "src": "greenhouse",
@@ -3150,6 +3136,20 @@
    "jid": "8928923002",
    "posted": "2026-11-06",
    "found": "2026-12-06",
+   "phd": true
+  },
+  {
+   "id": "18dfb0129d2c30e0",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "AI Research Intern (PhD)",
+   "company": "Duolingo",
+   "location": "New York, NY; Pittsburgh, PA",
+   "url": "https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002",
+   "board": "duolingo",
+   "jid": "8928712002",
+   "posted": "2026-11-06",
+   "found": "2026-11-06",
    "phd": true
   },
   {
@@ -4987,20 +4987,6 @@
    "phd": false
   },
   {
-   "id": "968f6b5e14b1a5cc",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "Data Scientist, Intern (PhD)",
-   "company": "Duolingo",
-   "location": "New York, NY; Pittsburgh, PA",
-   "url": "https://careers.duolingo.com/jobs/8888848002?gh_jid=8888848002",
-   "board": "duolingo",
-   "jid": "8888848002",
-   "posted": "2026-10-15",
-   "found": "2026-10-15",
-   "phd": true
-  },
-  {
    "id": "61ee6be5e9c2e416",
    "pri": "NYC",
    "src": "greenhouse",
@@ -5012,6 +4998,20 @@
    "jid": "8893030002",
    "posted": "2026-10-15",
    "found": "2026-12-06",
+   "phd": true
+  },
+  {
+   "id": "968f6b5e14b1a5cc",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "Data Scientist, Intern (PhD)",
+   "company": "Duolingo",
+   "location": "New York, NY; Pittsburgh, PA",
+   "url": "https://careers.duolingo.com/jobs/8888848002?gh_jid=8888848002",
+   "board": "duolingo",
+   "jid": "8888848002",
+   "posted": "2026-10-15",
+   "found": "2026-10-15",
    "phd": true
   },
   {
@@ -7115,20 +7115,6 @@
    "phd": false
   },
   {
-   "id": "78eba0a9070129b7",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Software Integration Engineer Intern - Optimus",
-   "company": "Tesla",
-   "location": "Palo Alto, CA",
-   "url": "https://www.tesla.com/careers/search/job/282342",
-   "board": "",
-   "jid": "da56c477-505d-47e8-8a53-536887f0784e",
-   "posted": "2026-09-03",
-   "found": "2026-09-04",
-   "phd": false
-  },
-  {
    "id": "e0fe818cdcf6b453",
    "pri": "California",
    "src": "ashby",
@@ -7449,20 +7435,6 @@
    "posted": "2026-08-24",
    "found": "2026-08-24",
    "phd": true
-  },
-  {
-   "id": "557be165a2f57fec",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Internship - Fullstack Engineer - Applications Engineering - Winter/Spring 2027",
-   "company": "Tesla",
-   "location": "Fremont, CA",
-   "url": "https://www.tesla.com/careers/search/job/280820",
-   "board": "",
-   "jid": "7e502eb4-3d9c-4f91-8e83-a471504d8a4b",
-   "posted": "2026-08-20",
-   "found": "2026-08-20",
-   "phd": false
   },
   {
    "id": "ca8c37b93c1a4313",
