@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 22:18 UTC",
+ "updated": "2026-12-19 22:49 UTC",
  "count": 586,
  "jobs": [
   {
@@ -5603,20 +5603,6 @@
    "phd": false
   },
   {
-   "id": "adca4998f01afade",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "AI/ML PhD Intern (Summer 2027)",
-   "company": "Sigma Computing",
-   "location": "New York, New York",
-   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8015269003",
-   "board": "sigmacomputing",
-   "jid": "8015269003",
-   "posted": "2026-10-06",
-   "found": "2026-12-06",
-   "phd": true
-  },
-  {
    "id": "668c944ca37dec17",
    "pri": "California",
    "src": "greenhouse",
@@ -5626,6 +5612,20 @@
    "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7861424003",
    "board": "sigmacomputing",
    "jid": "7861424003",
+   "posted": "2026-10-06",
+   "found": "2026-12-06",
+   "phd": true
+  },
+  {
+   "id": "adca4998f01afade",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "AI/ML PhD Intern (Summer 2027)",
+   "company": "Sigma Computing",
+   "location": "New York, New York",
+   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8015269003",
+   "board": "sigmacomputing",
+   "jid": "8015269003",
    "posted": "2026-10-06",
    "found": "2026-12-06",
    "phd": true
