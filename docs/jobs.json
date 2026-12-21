@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21 19:34 UTC",
- "count": 583,
+ "updated": "2026-12-21 20:05 UTC",
+ "count": 582,
  "jobs": [
   {
    "id": "3d138ef11ede449c",
@@ -6986,20 +6986,6 @@
    "jid": "45022740-b0ca-4a54-a98b-b90f9b4a9a30",
    "posted": "2026-09-09",
    "found": "2026-12-06",
-   "phd": false
-  },
-  {
-   "id": "927c57c2a142832b",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "Analytics Engineer Intern",
-   "company": "Coinbase",
-   "location": "Hybrid - New York, NY",
-   "url": "https://www.coinbase.com/careers/positions/8175471?gh_jid=8175471",
-   "board": "coinbase",
-   "jid": "8175471",
-   "posted": "2026-09-08",
-   "found": "2026-09-08",
    "phd": false
   },
   {
