@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-22 19:00 UTC",
- "count": 583,
+ "updated": "2026-12-22 19:32 UTC",
+ "count": 584,
  "jobs": [
+  {
+   "id": "3eac262582dbf067",
+   "pri": "California",
+   "src": "greenhouse",
+   "title": "2027 Summer Intern, MS/PhD, Machine Learning Intern",
+   "company": "Waymo",
+   "location": "Mountain View, California",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8508232",
+   "board": "waymo",
+   "jid": "8508232",
+   "posted": "2026-12-22",
+   "found": "2026-12-22",
+   "phd": true
+  },
   {
    "id": "745201d00e31b5ff",
    "pri": "California",
