@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22 20:30 UTC",
- "count": 584,
+ "updated": "2026-12-22 21:01 UTC",
+ "count": 585,
  "jobs": [
   {
    "id": "3eac262582dbf067",
@@ -26,6 +26,20 @@
    "url": "https://www.tesla.com/careers/search/job/293543",
    "board": "",
    "jid": "43c4cc87-35f9-450e-8475-809343c44a05",
+   "posted": "2026-12-22",
+   "found": "2026-12-22",
+   "phd": false
+  },
+  {
+   "id": "b6514476ac8d25e8",
+   "pri": "California",
+   "src": "simplify",
+   "title": "Technical Marketing Engineer Intern - Physical AI",
+   "company": "NVIDIA",
+   "location": "Santa Clara, CA",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineer-Intern--Physical-AI---Summer-2027_JR2031675",
+   "board": "",
+   "jid": "7c5d0516-df27-483a-982a-8422a2f6f20a",
    "posted": "2026-12-22",
    "found": "2026-12-22",
    "phd": false
