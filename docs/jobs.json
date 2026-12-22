@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22 00:18 UTC",
- "count": 584,
+ "updated": "2026-12-22 00:48 UTC",
+ "count": 583,
  "jobs": [
   {
    "id": "c1117e0727e9a895",
@@ -6035,20 +6035,6 @@
    "posted": "2026-10-01",
    "found": "2026-10-01",
    "phd": false
-  },
-  {
-   "id": "3ce36ad08a60f3bc",
-   "pri": "California",
-   "src": "greenhouse",
-   "title": "2027 Summer Intern, MS/PhD, Software Engineer, Onboard Developer Platform",
-   "company": "Waymo",
-   "location": "Mountain View, CA, USA",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8240198",
-   "board": "waymo",
-   "jid": "8240198",
-   "posted": "2026-09-30",
-   "found": "2026-09-30",
-   "phd": true
   },
   {
    "id": "ec044df8fdd0e299",
