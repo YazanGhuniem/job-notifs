@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-22 02:49 UTC",
- "count": 583,
+ "updated": "2026-12-22 03:19 UTC",
+ "count": 584,
  "jobs": [
+  {
+   "id": "745201d00e31b5ff",
+   "pri": "California",
+   "src": "simplify",
+   "title": "Software Engineer Intern - Integration Tools",
+   "company": "Tesla",
+   "location": "Palo Alto, CA",
+   "url": "https://www.tesla.com/careers/search/job/293543",
+   "board": "",
+   "jid": "43c4cc87-35f9-450e-8475-809343c44a05",
+   "posted": "2026-12-22",
+   "found": "2026-12-22",
+   "phd": false
+  },
   {
    "id": "c1117e0727e9a895",
    "pri": "California",
@@ -6961,20 +6975,6 @@
    "phd": true
   },
   {
-   "id": "e6711c48cd1a9dfe",
-   "pri": "California",
-   "src": "greenhouse",
-   "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
-   "company": "Lyft",
-   "location": "San Francisco, CA",
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
-   "board": "Lyft",
-   "jid": "8767723002",
-   "posted": "2026-09-11",
-   "found": "2026-09-11",
-   "phd": false
-  },
-  {
    "id": "b696a288a6588e92",
    "pri": "NYC",
    "src": "greenhouse",
@@ -6984,6 +6984,20 @@
    "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
    "board": "Lyft",
    "jid": "8796124002",
+   "posted": "2026-09-11",
+   "found": "2026-09-11",
+   "phd": false
+  },
+  {
+   "id": "e6711c48cd1a9dfe",
+   "pri": "California",
+   "src": "greenhouse",
+   "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
+   "company": "Lyft",
+   "location": "San Francisco, CA",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
+   "board": "Lyft",
+   "jid": "8767723002",
    "posted": "2026-09-11",
    "found": "2026-09-11",
    "phd": false
