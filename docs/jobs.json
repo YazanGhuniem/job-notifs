@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22 18:03 UTC",
- "count": 584,
+ "updated": "2026-12-22 18:30 UTC",
+ "count": 583,
  "jobs": [
   {
    "id": "745201d00e31b5ff",
@@ -4072,20 +4072,6 @@
    "url": "https://www.metacareers.com/jobs/1160814043168431",
    "board": "",
    "jid": "69f26bd4-eb39-4c53-9e7b-4d9600cd9f82",
-   "posted": "2026-10-26",
-   "found": "2026-10-26",
-   "phd": false
-  },
-  {
-   "id": "a179ccf3bfb2c909",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Battery Engineering Intern",
-   "company": "Meta",
-   "location": "Sunnyvale, CA",
-   "url": "https://www.metacareers.com/jobs/938682979075854",
-   "board": "",
-   "jid": "2cec1cec-b0bf-46a3-9d1b-24fd23b3e0f1",
    "posted": "2026-10-26",
    "found": "2026-10-26",
    "phd": false
