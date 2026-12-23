@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23 05:28 UTC",
- "count": 586,
+ "updated": "2026-12-23 06:00 UTC",
+ "count": 584,
  "jobs": [
   {
    "id": "3eac262582dbf067",
@@ -3335,20 +3335,6 @@
    "phd": false
   },
   {
-   "id": "7cb78c9823a29836",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Research and Engineering Intern - Agentic Systems Intelligence",
-   "company": "NVIDIA",
-   "location": "Austin, TX | Redmond, WA | Santa Clara, CA",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-and-Engineering-Intern--Agentic-Systems-Intelligence---Summer-2027_JR2028260",
-   "board": "",
-   "jid": "0c7e5252-d2b8-45c7-880c-9923fc29984a",
-   "posted": "2026-11-05",
-   "found": "2026-11-29",
-   "phd": false
-  },
-  {
    "id": "5a16ec3e1ba513b6",
    "pri": "",
    "src": "simplify",
@@ -6510,20 +6496,6 @@
    "jid": "1a1a2a75-10ef-4a52-9850-702ee859dc3d",
    "posted": "2026-09-22",
    "found": "2026-09-22",
-   "phd": false
-  },
-  {
-   "id": "9772fa7275571a26",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Robotics Modeling & Simulation Engineer Intern",
-   "company": "Tesla",
-   "location": "Palo Alto, CA",
-   "url": "https://www.tesla.com/careers/search/job/284436",
-   "board": "",
-   "jid": "d21b7b94-4ec6-4789-9893-f5bcb8a6d2b8",
-   "posted": "2026-09-22",
-   "found": "2026-09-23",
    "phd": false
   },
   {
