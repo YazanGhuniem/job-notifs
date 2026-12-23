@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23 00:26 UTC",
- "count": 586,
+ "updated": "2026-12-23 00:56 UTC",
+ "count": 587,
  "jobs": [
   {
    "id": "3eac262582dbf067",
@@ -57,6 +57,20 @@
    "posted": "2026-12-22",
    "found": "2026-12-22",
    "phd": false
+  },
+  {
+   "id": "c044583e04dd51d4",
+   "pri": "California",
+   "src": "simplify",
+   "title": "Research Intern - Machine Perception for Input and Interaction, PhD",
+   "company": "Meta",
+   "location": "Sunnyvale, CA",
+   "url": "https://www.metacareers.com/jobs/954075164459022",
+   "board": "",
+   "jid": "13c14bb4-75a9-4378-adf9-a0023ded3f94",
+   "posted": "2026-12-22",
+   "found": "2026-12-23",
+   "phd": true
   },
   {
    "id": "c1117e0727e9a895",
@@ -5659,20 +5673,6 @@
    "phd": false
   },
   {
-   "id": "adca4998f01afade",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "AI/ML PhD Intern (Summer 2027)",
-   "company": "Sigma Computing",
-   "location": "New York, New York",
-   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8015269003",
-   "board": "sigmacomputing",
-   "jid": "8015269003",
-   "posted": "2026-10-06",
-   "found": "2026-12-06",
-   "phd": true
-  },
-  {
    "id": "668c944ca37dec17",
    "pri": "California",
    "src": "greenhouse",
@@ -5682,6 +5682,20 @@
    "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7861424003",
    "board": "sigmacomputing",
    "jid": "7861424003",
+   "posted": "2026-10-06",
+   "found": "2026-12-06",
+   "phd": true
+  },
+  {
+   "id": "adca4998f01afade",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "AI/ML PhD Intern (Summer 2027)",
+   "company": "Sigma Computing",
+   "location": "New York, New York",
+   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8015269003",
+   "board": "sigmacomputing",
+   "jid": "8015269003",
    "posted": "2026-10-06",
    "found": "2026-12-06",
    "phd": true
