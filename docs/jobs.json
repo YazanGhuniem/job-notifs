@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23 18:12 UTC",
- "count": 583,
+ "updated": "2026-12-23 18:42 UTC",
+ "count": 582,
  "jobs": [
   {
    "id": "3eac262582dbf067",
@@ -1233,20 +1233,6 @@
    "posted": "2026-12-08",
    "found": "2026-12-09",
    "phd": false
-  },
-  {
-   "id": "fb048a2e9e3fea36",
-   "pri": "California",
-   "src": "greenhouse",
-   "title": "2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer",
-   "company": "Waymo",
-   "location": "Mountain View, California",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8458009",
-   "board": "waymo",
-   "jid": "8458009",
-   "posted": "2026-12-07",
-   "found": "2026-12-08",
-   "phd": true
   },
   {
    "id": "4b2feeb21462875e",
