@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23 19:13 UTC",
- "count": 582,
+ "updated": "2026-12-23 19:43 UTC",
+ "count": 581,
  "jobs": [
   {
    "id": "3eac262582dbf067",
@@ -3209,20 +3209,6 @@
    "phd": false
   },
   {
-   "id": "de01ed399e4073e2",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "AI Research Intern (PhD)",
-   "company": "Duolingo",
-   "location": "New York, NY; Pittsburgh, PA",
-   "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8928923002",
-   "board": "duolingounirecruitment",
-   "jid": "8928923002",
-   "posted": "2026-11-06",
-   "found": "2026-12-06",
-   "phd": true
-  },
-  {
    "id": "18dfb0129d2c30e0",
    "pri": "NYC",
    "src": "greenhouse",
@@ -3234,6 +3220,20 @@
    "jid": "8928712002",
    "posted": "2026-11-06",
    "found": "2026-11-06",
+   "phd": true
+  },
+  {
+   "id": "de01ed399e4073e2",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "AI Research Intern (PhD)",
+   "company": "Duolingo",
+   "location": "New York, NY; Pittsburgh, PA",
+   "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8928923002",
+   "board": "duolingounirecruitment",
+   "jid": "8928923002",
+   "posted": "2026-11-06",
+   "found": "2026-12-06",
    "phd": true
   },
   {
@@ -3344,20 +3344,6 @@
    "url": "https://www.metacareers.com/jobs/2439439363131036",
    "board": "",
    "jid": "acc1d10c-9e3b-4cd5-a018-7fba5b2fe664",
-   "posted": "2026-11-05",
-   "found": "2026-11-05",
-   "phd": false
-  },
-  {
-   "id": "2c0b23b950e1617c",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Research Scientist Intern - Generative AI & Computational Photography",
-   "company": "Meta",
-   "location": "Cambridge, MA | Burlingame, CA | Redmond, WA | Sunnyvale, CA",
-   "url": "https://www.metacareers.com/jobs/2572072169967580",
-   "board": "",
-   "jid": "df8b9abb-bf4b-429e-bea4-1f4446146ba3",
    "posted": "2026-11-05",
    "found": "2026-11-05",
    "phd": false
@@ -5015,20 +5001,6 @@
    "phd": false
   },
   {
-   "id": "61ee6be5e9c2e416",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "Data Scientist, Intern (PhD)",
-   "company": "Duolingo",
-   "location": "Pittsburgh, PA; New York, NY",
-   "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8893030002",
-   "board": "duolingounirecruitment",
-   "jid": "8893030002",
-   "posted": "2026-10-15",
-   "found": "2026-12-06",
-   "phd": true
-  },
-  {
    "id": "968f6b5e14b1a5cc",
    "pri": "NYC",
    "src": "greenhouse",
@@ -5040,6 +5012,20 @@
    "jid": "8888848002",
    "posted": "2026-10-15",
    "found": "2026-10-15",
+   "phd": true
+  },
+  {
+   "id": "61ee6be5e9c2e416",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "Data Scientist, Intern (PhD)",
+   "company": "Duolingo",
+   "location": "Pittsburgh, PA; New York, NY",
+   "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8893030002",
+   "board": "duolingounirecruitment",
+   "jid": "8893030002",
+   "posted": "2026-10-15",
+   "found": "2026-12-06",
    "phd": true
   },
   {
