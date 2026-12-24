@@ -1,16 +1,14 @@
 {
  "alerted": [
   "empty:doubleverify",
-  "coursera",
-  "etsy"
+  "coursera"
  ],
  "empty": {
   "coursera": "2026-12-17",
   "doubleverify": "2026-12-06"
  },
  "failures": {
-  "coursera": 17,
-  "etsy": 8
+  "coursera": 18
  },
  "last": {
   "01010ed050466b6b": "2026-12-24",
@@ -2103,5 +2101,5 @@
   "ff6e7f33fefee10a": "2026-11-21T03:35:06+00:00",
   "ffbec46b18c6eb00": "2026-09-15T05:31:14+00:00"
  },
- "updated_at": "2026-12-24T02:25:11+00:00"
+ "updated_at": "2026-12-24T02:51:20+00:00"
 }
