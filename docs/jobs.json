@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 23:53 UTC",
+ "updated": "2026-12-24 00:23 UTC",
  "count": 578,
  "jobs": [
   {
@@ -6905,20 +6905,6 @@
    "phd": true
   },
   {
-   "id": "b696a288a6588e92",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
-   "company": "Lyft",
-   "location": "New York, NY",
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
-   "board": "Lyft",
-   "jid": "8796124002",
-   "posted": "2026-09-11",
-   "found": "2026-09-11",
-   "phd": false
-  },
-  {
    "id": "e6711c48cd1a9dfe",
    "pri": "California",
    "src": "greenhouse",
@@ -6928,6 +6914,20 @@
    "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
    "board": "Lyft",
    "jid": "8767723002",
+   "posted": "2026-09-11",
+   "found": "2026-09-11",
+   "phd": false
+  },
+  {
+   "id": "b696a288a6588e92",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
+   "company": "Lyft",
+   "location": "New York, NY",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
+   "board": "Lyft",
+   "jid": "8796124002",
    "posted": "2026-09-11",
    "found": "2026-09-11",
    "phd": false
