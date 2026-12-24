@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24 03:21 UTC",
- "count": 578,
+ "updated": "2026-12-24 03:52 UTC",
+ "count": 581,
  "jobs": [
   {
    "id": "7c093f8e972c7197",
@@ -3741,6 +3741,20 @@
    "phd": true
   },
   {
+   "id": "cc21a9cd7e2f92bd",
+   "pri": "NYC",
+   "src": "simplify",
+   "title": "Research Intern - Office of Applied Research",
+   "company": "Microsoft",
+   "location": "Redmond, WA | NYC",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557051409",
+   "board": "",
+   "jid": "65c35c20-efcf-4c73-8b69-84bf4f90577b",
+   "posted": "2026-10-30",
+   "found": "2026-10-31",
+   "phd": false
+  },
+  {
    "id": "8555f0a556b20ba1",
    "pri": "",
    "src": "simplify",
@@ -4352,6 +4366,20 @@
    "url": "https://jobs.lever.co/palantir/b3d81928-6c26-432f-8a0a-36602c2eefcb",
    "board": "palantir",
    "jid": "b3d81928-6c26-432f-8a0a-36602c2eefcb",
+   "posted": "2026-10-22",
+   "found": "2026-10-22",
+   "phd": false
+  },
+  {
+   "id": "20c70aae8c341860",
+   "pri": "California",
+   "src": "simplify",
+   "title": "Research Intern",
+   "company": "Microsoft",
+   "location": "Redmond, WA | Mountain View, CA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557045445",
+   "board": "",
+   "jid": "6fd97bab-5b56-4ecc-bdb4-b88b61b70ede",
    "posted": "2026-10-22",
    "found": "2026-10-22",
    "phd": false
@@ -5460,6 +5488,20 @@
    "jid": "453db16f-11ff-4cf7-85fb-5f41453a4483",
    "posted": "2026-10-08",
    "found": "2026-11-29",
+   "phd": false
+  },
+  {
+   "id": "184849702eb4a6ad",
+   "pri": "",
+   "src": "simplify",
+   "title": "Research Intern - Brain-Computer Interfaces",
+   "company": "Microsoft",
+   "location": "Redmond, WA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557027378",
+   "board": "",
+   "jid": "b217e2af-9105-4579-b5e6-4e5e7a8bd904",
+   "posted": "2026-10-08",
+   "found": "2026-10-09",
    "phd": false
   },
   {
