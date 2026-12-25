@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 09:26 UTC",
+ "updated": "2026-12-25 09:57 UTC",
  "count": 581,
  "jobs": [
   {
@@ -2649,20 +2649,6 @@
    "phd": false
   },
   {
-   "id": "6b5b4e466f0594f3",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Machine Learning Scientist Intern - Local Services",
-   "company": "TikTok",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7703925583541979445",
-   "board": "",
-   "jid": "0a8f361d-eac9-4e93-9219-0611e828cf85",
-   "posted": "2026-11-13",
-   "found": "2026-11-13",
-   "phd": false
-  },
-  {
    "id": "126d4c9504f7f9ff",
    "pri": "",
    "src": "simplify",
@@ -3237,20 +3223,6 @@
    "phd": false
   },
   {
-   "id": "18dfb0129d2c30e0",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "AI Research Intern (PhD)",
-   "company": "Duolingo",
-   "location": "New York, NY; Pittsburgh, PA",
-   "url": "https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002",
-   "board": "duolingo",
-   "jid": "8928712002",
-   "posted": "2026-11-06",
-   "found": "2026-11-06",
-   "phd": true
-  },
-  {
    "id": "de01ed399e4073e2",
    "pri": "NYC",
    "src": "greenhouse",
@@ -3262,6 +3234,20 @@
    "jid": "8928923002",
    "posted": "2026-11-06",
    "found": "2026-12-06",
+   "phd": true
+  },
+  {
+   "id": "18dfb0129d2c30e0",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "AI Research Intern (PhD)",
+   "company": "Duolingo",
+   "location": "New York, NY; Pittsburgh, PA",
+   "url": "https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002",
+   "board": "duolingo",
+   "jid": "8928712002",
+   "posted": "2026-11-06",
+   "found": "2026-11-06",
    "phd": true
   },
   {
@@ -5001,20 +4987,6 @@
    "phd": false
   },
   {
-   "id": "968f6b5e14b1a5cc",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "Data Scientist, Intern (PhD)",
-   "company": "Duolingo",
-   "location": "New York, NY; Pittsburgh, PA",
-   "url": "https://careers.duolingo.com/jobs/8888848002?gh_jid=8888848002",
-   "board": "duolingo",
-   "jid": "8888848002",
-   "posted": "2026-10-15",
-   "found": "2026-10-15",
-   "phd": true
-  },
-  {
    "id": "61ee6be5e9c2e416",
    "pri": "NYC",
    "src": "greenhouse",
@@ -5029,6 +5001,20 @@
    "phd": true
   },
   {
+   "id": "968f6b5e14b1a5cc",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "Data Scientist, Intern (PhD)",
+   "company": "Duolingo",
+   "location": "New York, NY; Pittsburgh, PA",
+   "url": "https://careers.duolingo.com/jobs/8888848002?gh_jid=8888848002",
+   "board": "duolingo",
+   "jid": "8888848002",
+   "posted": "2026-10-15",
+   "found": "2026-10-15",
+   "phd": true
+  },
+  {
    "id": "5216e40c355e57a3",
    "pri": "",
    "src": "simplify",
@@ -5040,6 +5026,20 @@
    "jid": "82b6632f-b168-481a-8a24-958666999060",
    "posted": "2026-10-14",
    "found": "2026-10-14",
+   "phd": false
+  },
+  {
+   "id": "621f73be74b5221f",
+   "pri": "",
+   "src": "simplify",
+   "title": "Machine Learning Engineer Intern - E-Commerce Recommendation/Search Alliance",
+   "company": "TikTok",
+   "location": "Seattle, WA",
+   "url": "https://lifeattiktok.com/search/7694360101507762485",
+   "board": "",
+   "jid": "b7a2ad59-b10e-44b4-bc5c-53410f04e335",
+   "posted": "2026-10-14",
+   "found": "2026-10-15",
    "phd": false
   },
   {
