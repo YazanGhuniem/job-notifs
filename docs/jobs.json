@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26 09:24 UTC",
- "count": 580,
+ "updated": "2026-12-26 09:54 UTC",
+ "count": 579,
  "jobs": [
   {
    "id": "7c093f8e972c7197",
@@ -7673,20 +7673,6 @@
    "posted": "2026-06-09",
    "found": "2026-11-26",
    "phd": true
-  },
-  {
-   "id": "406a4e4211fccd4a",
-   "pri": "",
-   "src": "simplify",
-   "title": "Machine Learning Software Engineer Intern",
-   "company": "Rippling",
-   "location": "SF",
-   "url": "https://ats.rippling.com/rippling/jobs/82c13e8f-ae96-4c60-a872-c0ddf9eb0781",
-   "board": "",
-   "jid": "0271dfee-afcf-4a95-ad39-156710edc8ce",
-   "posted": "2026-06-05",
-   "found": "2026-11-26",
-   "phd": false
   },
   {
    "id": "336e54c14501ed2e",
