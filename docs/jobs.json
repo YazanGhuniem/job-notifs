@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-28 19:35 UTC",
- "count": 576,
+ "updated": "2026-12-28 20:06 UTC",
+ "count": 577,
  "jobs": [
+  {
+   "id": "75306245e86257bc",
+   "pri": "",
+   "src": "simplify",
+   "title": "Research Intern - AI Frameworks",
+   "company": "Microsoft",
+   "location": "Redmond, WA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557167996",
+   "board": "",
+   "jid": "4c1ab898-2983-43b9-8eb4-10f78eb19c6e",
+   "posted": "2026-12-28",
+   "found": "2026-12-28",
+   "phd": false
+  },
   {
    "id": "7c093f8e972c7197",
    "pri": "California",
