@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28 14:32 UTC",
- "count": 573,
+ "updated": "2026-12-28 15:05 UTC",
+ "count": 577,
  "jobs": [
   {
    "id": "7c093f8e972c7197",
@@ -353,6 +353,20 @@
    "phd": false
   },
   {
+   "id": "fc63957c8018be74",
+   "pri": "California",
+   "src": "eightfold",
+   "title": "Internet Measurement Research Intern - OpenConnect Edge & Traffic Control, Summer 2027",
+   "company": "Netflix",
+   "location": "Los Gatos,California,United States of America",
+   "url": "https://explore.jobs.netflix.net/careers/job/790320171999",
+   "board": "",
+   "jid": "JR44167",
+   "posted": "2026-12-17",
+   "found": "2026-12-18",
+   "phd": false
+  },
+  {
    "id": "963a52619cc5781a",
    "pri": "California",
    "src": "simplify",
@@ -406,6 +420,20 @@
    "jid": "0bcd1553-be4e-462f-af10-239ed6c8ebe9",
    "posted": "2026-12-16",
    "found": "2026-12-16",
+   "phd": false
+  },
+  {
+   "id": "88394c4819c474ac",
+   "pri": "California",
+   "src": "eightfold",
+   "title": "Video Algorithms & Media Systems Intern, Spring/Summer 2027",
+   "company": "Netflix",
+   "location": "Los Gatos,California,United States of America",
+   "url": "https://explore.jobs.netflix.net/careers/job/790320138886",
+   "board": "",
+   "jid": "JR44142",
+   "posted": "2026-12-16",
+   "found": "2026-12-18",
    "phd": false
   },
   {
@@ -1092,20 +1120,6 @@
    "jid": "258f56ca-fb40-4057-9656-9cde682c1f96",
    "posted": "2026-12-08",
    "found": "2026-12-09",
-   "phd": false
-  },
-  {
-   "id": "6b022b171078b962",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "2027 - AI and People Transformation Intern, NYC",
-   "company": "MongoDB",
-   "location": "New York City",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8462940",
-   "board": "mongodb",
-   "jid": "8462940",
-   "posted": "2026-12-08",
-   "found": "2026-12-08",
    "phd": false
   },
   {
@@ -1961,6 +1975,34 @@
    "posted": "2026-11-30",
    "found": "2026-12-06",
    "phd": false
+  },
+  {
+   "id": "522d0a39872b08dd",
+   "pri": "NYC",
+   "src": "eightfold",
+   "title": "Machine Learning/AI Engineer Intern (Master's or PhD), Summer 2027",
+   "company": "Netflix",
+   "location": "Los Gatos,California,United States of America | Los Angeles,California,United States of America | New York,New York,United States of America",
+   "url": "https://explore.jobs.netflix.net/careers/job/790319819644",
+   "board": "",
+   "jid": "JR43907",
+   "posted": "2026-11-30",
+   "found": "2026-12-04",
+   "phd": true
+  },
+  {
+   "id": "5d2e38fdbe51cf97",
+   "pri": "NYC",
+   "src": "eightfold",
+   "title": "Machine Learning/AI Scientist Intern (PhD), Summer 2027",
+   "company": "Netflix",
+   "location": "Los Gatos,California,United States of America | Los Angeles,California,United States of America | New York,New York,United States of America",
+   "url": "https://explore.jobs.netflix.net/careers/job/790319819645",
+   "board": "",
+   "jid": "JR43905",
+   "posted": "2026-11-30",
+   "found": "2026-12-04",
+   "phd": true
   },
   {
    "id": "567738881ef5f669",
@@ -3125,20 +3167,6 @@
    "phd": false
   },
   {
-   "id": "18dfb0129d2c30e0",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "AI Research Intern (PhD)",
-   "company": "Duolingo",
-   "location": "New York, NY; Pittsburgh, PA",
-   "url": "https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002",
-   "board": "duolingo",
-   "jid": "8928712002",
-   "posted": "2026-11-06",
-   "found": "2026-11-06",
-   "phd": true
-  },
-  {
    "id": "de01ed399e4073e2",
    "pri": "NYC",
    "src": "greenhouse",
@@ -3150,6 +3178,20 @@
    "jid": "8928923002",
    "posted": "2026-11-06",
    "found": "2026-12-06",
+   "phd": true
+  },
+  {
+   "id": "18dfb0129d2c30e0",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "AI Research Intern (PhD)",
+   "company": "Duolingo",
+   "location": "New York, NY; Pittsburgh, PA",
+   "url": "https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002",
+   "board": "duolingo",
+   "jid": "8928712002",
+   "posted": "2026-11-06",
+   "found": "2026-11-06",
    "phd": true
   },
   {
@@ -4889,20 +4931,6 @@
    "phd": false
   },
   {
-   "id": "968f6b5e14b1a5cc",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "Data Scientist, Intern (PhD)",
-   "company": "Duolingo",
-   "location": "New York, NY; Pittsburgh, PA",
-   "url": "https://careers.duolingo.com/jobs/8888848002?gh_jid=8888848002",
-   "board": "duolingo",
-   "jid": "8888848002",
-   "posted": "2026-10-15",
-   "found": "2026-10-15",
-   "phd": true
-  },
-  {
    "id": "61ee6be5e9c2e416",
    "pri": "NYC",
    "src": "greenhouse",
@@ -4914,6 +4942,20 @@
    "jid": "8893030002",
    "posted": "2026-10-15",
    "found": "2026-12-06",
+   "phd": true
+  },
+  {
+   "id": "968f6b5e14b1a5cc",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "Data Scientist, Intern (PhD)",
+   "company": "Duolingo",
+   "location": "New York, NY; Pittsburgh, PA",
+   "url": "https://careers.duolingo.com/jobs/8888848002?gh_jid=8888848002",
+   "board": "duolingo",
+   "jid": "8888848002",
+   "posted": "2026-10-15",
+   "found": "2026-10-15",
    "phd": true
   },
   {
@@ -5054,6 +5096,20 @@
    "jid": "79fdda46-4ff5-42c7-b208-55f2084cdb8c",
    "posted": "2026-10-13",
    "found": "2026-12-06",
+   "phd": false
+  },
+  {
+   "id": "1eeb94d1a52d3c82",
+   "pri": "California",
+   "src": "eightfold",
+   "title": "Software Engineer Intern - Summer 2027",
+   "company": "Netflix",
+   "location": "Los Gatos,California,United States of America",
+   "url": "https://explore.jobs.netflix.net/careers/job/790318904468",
+   "board": "",
+   "jid": "JR42989",
+   "posted": "2026-10-13",
+   "found": "2026-10-19",
    "phd": false
   },
   {
