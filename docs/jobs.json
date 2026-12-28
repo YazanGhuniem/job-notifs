@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28 17:06 UTC",
- "count": 577,
+ "updated": "2026-12-28 17:36 UTC",
+ "count": 576,
  "jobs": [
   {
    "id": "7c093f8e972c7197",
@@ -3052,20 +3052,6 @@
    "jid": "85c6aec7-8da2-445d-9c4d-812365dbce97",
    "posted": "2026-11-06",
    "found": "2026-12-06",
-   "phd": false
-  },
-  {
-   "id": "7ec55a24ce4de6a6",
-   "pri": "California",
-   "src": "greenhouse",
-   "title": "2027 Summer Intern, BS/MS, Software Engineer, Multiverse",
-   "company": "Waymo",
-   "location": "San Francisco, California, USA",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8350832",
-   "board": "waymo",
-   "jid": "8350832",
-   "posted": "2026-11-06",
-   "found": "2026-11-06",
    "phd": false
   },
   {
