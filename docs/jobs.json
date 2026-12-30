@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-30 18:49 UTC",
- "count": 576,
+ "updated": "2026-12-30 19:22 UTC",
+ "count": 577,
  "jobs": [
+  {
+   "id": "33c4c479ee4a4079",
+   "pri": "California",
+   "src": "ashby",
+   "title": "Embedded Software Engineer Intern - Fall 2027",
+   "company": "Skydio",
+   "location": "San Mateo, California, United States | United States | Remote",
+   "url": "https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260",
+   "board": "Skydio",
+   "jid": "8994767e-fd53-4ca2-b0ef-fe0923c1e260",
+   "posted": "2026-12-30",
+   "found": "2026-12-30",
+   "phd": false
+  },
   {
    "id": "75306245e86257bc",
    "pri": "",
@@ -5561,20 +5575,6 @@
    "phd": false
   },
   {
-   "id": "adca4998f01afade",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "AI/ML PhD Intern (Summer 2027)",
-   "company": "Sigma Computing",
-   "location": "New York, New York",
-   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8015269003",
-   "board": "sigmacomputing",
-   "jid": "8015269003",
-   "posted": "2026-10-06",
-   "found": "2026-12-06",
-   "phd": true
-  },
-  {
    "id": "668c944ca37dec17",
    "pri": "California",
    "src": "greenhouse",
@@ -5584,6 +5584,20 @@
    "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7861424003",
    "board": "sigmacomputing",
    "jid": "7861424003",
+   "posted": "2026-10-06",
+   "found": "2026-12-06",
+   "phd": true
+  },
+  {
+   "id": "adca4998f01afade",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "AI/ML PhD Intern (Summer 2027)",
+   "company": "Sigma Computing",
+   "location": "New York, New York",
+   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8015269003",
+   "board": "sigmacomputing",
+   "jid": "8015269003",
    "posted": "2026-10-06",
    "found": "2026-12-06",
    "phd": true
