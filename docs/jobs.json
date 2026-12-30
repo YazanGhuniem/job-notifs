@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30 11:31 UTC",
- "count": 575,
+ "updated": "2026-12-30 12:00 UTC",
+ "count": 574,
  "jobs": [
   {
    "id": "75306245e86257bc",
@@ -4648,20 +4648,6 @@
    "jid": "a6a45fbf-b6a2-4f6b-8387-744c60b29d18",
    "posted": "2026-10-19",
    "found": "2026-10-24",
-   "phd": false
-  },
-  {
-   "id": "3008fb1a67c7e903",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Research Scientist Intern - Smart Glasses in Wearables AI",
-   "company": "Meta",
-   "location": "Burlingame, CA | Menlo Park, CA",
-   "url": "https://www.metacareers.com/jobs/1584033410435097",
-   "board": "",
-   "jid": "f6f20555-4a84-437d-b1a6-7fd9a56e0046",
-   "posted": "2026-10-19",
-   "found": "2026-10-19",
    "phd": false
   },
   {
