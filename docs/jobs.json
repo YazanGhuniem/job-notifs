@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31 01:03 UTC",
- "count": 577,
+ "updated": "2026-12-31 01:27 UTC",
+ "count": 578,
  "jobs": [
   {
    "id": "f047cbc4432f2593",
@@ -28,6 +28,20 @@
    "jid": "8994767e-fd53-4ca2-b0ef-fe0923c1e260",
    "posted": "2026-12-30",
    "found": "2026-12-30",
+   "phd": false
+  },
+  {
+   "id": "2b6d41943bcb4f3d",
+   "pri": "California",
+   "src": "greenhouse",
+   "title": "2027 Summer Intern, Embedded Software Engineer",
+   "company": "Nuro",
+   "location": "Mountain View, California (HQ)",
+   "url": "https://nuro.ai/careersitem?gh_jid=8470421",
+   "board": "nuro",
+   "jid": "8470421",
+   "posted": "2026-12-30",
+   "found": "2026-12-31",
    "phd": false
   },
   {
