@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-31 00:02 UTC",
- "count": 576,
+ "updated": "2026-12-31 00:30 UTC",
+ "count": 577,
  "jobs": [
+  {
+   "id": "f047cbc4432f2593",
+   "pri": "California",
+   "src": "simplify",
+   "title": "Electrical Engineer Intern - Embedded Systems & Test Engineering, Supply Chain",
+   "company": "Tesla",
+   "location": "Palo Alto, CA | Fremont, CA",
+   "url": "https://www.tesla.com/careers/search/job/292731",
+   "board": "",
+   "jid": "d1c1a8bd-d88d-4abb-8b6f-7efd0d5e71b7",
+   "posted": "2026-12-30",
+   "found": "2026-12-31",
+   "phd": false
+  },
   {
    "id": "33c4c479ee4a4079",
    "pri": "California",
