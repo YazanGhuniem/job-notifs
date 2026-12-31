@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-31 02:58 UTC",
- "count": 578,
+ "updated": "2026-12-31 03:31 UTC",
+ "count": 579,
  "jobs": [
+  {
+   "id": "8955e46413023e04",
+   "pri": "",
+   "src": "simplify",
+   "title": "Research Intern - Large Language Model Foundations",
+   "company": "Microsoft",
+   "location": "Redmond, WA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557168603",
+   "board": "",
+   "jid": "c0a73649-705f-4e9a-bfcd-a255c47784d0",
+   "posted": "2026-12-31",
+   "found": "2026-12-31",
+   "phd": false
+  },
   {
    "id": "f047cbc4432f2593",
    "pri": "California",
