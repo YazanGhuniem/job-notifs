@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31 23:56 UTC",
- "count": 579,
+ "updated": "2027-01-01 00:27 UTC",
+ "count": 575,
  "jobs": [
   {
    "id": "8955e46413023e04",
@@ -3195,20 +3195,6 @@
    "phd": false
   },
   {
-   "id": "de01ed399e4073e2",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "AI Research Intern (PhD)",
-   "company": "Duolingo",
-   "location": "New York, NY; Pittsburgh, PA",
-   "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8928923002",
-   "board": "duolingounirecruitment",
-   "jid": "8928923002",
-   "posted": "2026-11-06",
-   "found": "2026-12-06",
-   "phd": true
-  },
-  {
    "id": "18dfb0129d2c30e0",
    "pri": "NYC",
    "src": "greenhouse",
@@ -3220,6 +3206,20 @@
    "jid": "8928712002",
    "posted": "2026-11-06",
    "found": "2026-11-06",
+   "phd": true
+  },
+  {
+   "id": "de01ed399e4073e2",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "AI Research Intern (PhD)",
+   "company": "Duolingo",
+   "location": "New York, NY; Pittsburgh, PA",
+   "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8928923002",
+   "board": "duolingounirecruitment",
+   "jid": "8928923002",
+   "posted": "2026-11-06",
+   "found": "2026-12-06",
    "phd": true
   },
   {
@@ -4959,20 +4959,6 @@
    "phd": false
   },
   {
-   "id": "61ee6be5e9c2e416",
-   "pri": "NYC",
-   "src": "greenhouse",
-   "title": "Data Scientist, Intern (PhD)",
-   "company": "Duolingo",
-   "location": "Pittsburgh, PA; New York, NY",
-   "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8893030002",
-   "board": "duolingounirecruitment",
-   "jid": "8893030002",
-   "posted": "2026-10-15",
-   "found": "2026-12-06",
-   "phd": true
-  },
-  {
    "id": "968f6b5e14b1a5cc",
    "pri": "NYC",
    "src": "greenhouse",
@@ -4984,6 +4970,20 @@
    "jid": "8888848002",
    "posted": "2026-10-15",
    "found": "2026-10-15",
+   "phd": true
+  },
+  {
+   "id": "61ee6be5e9c2e416",
+   "pri": "NYC",
+   "src": "greenhouse",
+   "title": "Data Scientist, Intern (PhD)",
+   "company": "Duolingo",
+   "location": "Pittsburgh, PA; New York, NY",
+   "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8893030002",
+   "board": "duolingounirecruitment",
+   "jid": "8893030002",
+   "posted": "2026-10-15",
+   "found": "2026-12-06",
    "phd": true
   },
   {
@@ -7549,20 +7549,6 @@
    "phd": false
   },
   {
-   "id": "43a5b6a575d59dbf",
-   "pri": "",
-   "src": "simplify",
-   "title": "Applied Data Solutions Program Intern",
-   "company": "Apple",
-   "location": "Austin, TX",
-   "url": "https://jobs.apple.com/en-us/details/200673612",
-   "board": "",
-   "jid": "f1381efc-bd99-480d-b226-47a4c8e911f0",
-   "posted": "2026-07-28",
-   "found": "2026-11-26",
-   "phd": false
-  },
-  {
    "id": "63a5c6bb4d4ea59f",
    "pri": "",
    "src": "greenhouse",
@@ -7588,34 +7574,6 @@
    "jid": "8007788",
    "posted": "2026-07-08",
    "found": "2026-11-29",
-   "phd": false
-  },
-  {
-   "id": "c2c38608518b2b80",
-   "pri": "California",
-   "src": "simplify",
-   "title": "RL Engineer Intern - RL Engineer - Tesla AI",
-   "company": "Tesla",
-   "location": "Palo Alto, CA",
-   "url": "https://www.tesla.com/careers/search/job/275494",
-   "board": "",
-   "jid": "904269e6-581d-458f-9376-a8c3d9e74a98",
-   "posted": "2026-07-01",
-   "found": "2026-11-26",
-   "phd": false
-  },
-  {
-   "id": "c2c84b9e963e810f",
-   "pri": "California",
-   "src": "simplify",
-   "title": "Machine Learning Intern - AI Engineer - Tesla AI",
-   "company": "Tesla",
-   "location": "Palo Alto, CA",
-   "url": "https://www.tesla.com/careers/search/job/275331",
-   "board": "",
-   "jid": "5288f66e-452b-4ae7-a62d-12249dce5312",
-   "posted": "2026-07-01",
-   "found": "2026-11-26",
    "phd": false
   },
   {
@@ -7715,20 +7673,6 @@
    "posted": "2026-04-23",
    "found": "2026-11-26",
    "phd": false
-  },
-  {
-   "id": "eb465afa4aea521a",
-   "pri": "",
-   "src": "amazon",
-   "title": "2026 Fall Applied Science Internship - Automated Reasoning - United States, PhD Student Science Recruiting",
-   "company": "Amazon",
-   "location": "Seattle, Washington, USA",
-   "url": "https://www.amazon.jobs/en/jobs/10394156/2026-fall-applied-science-internship-automated-reasoning-united-states-phd-student-science-recruiting",
-   "board": "",
-   "jid": "10394156",
-   "posted": "2026-04-16",
-   "found": "2026-12-06",
-   "phd": true
   },
   {
    "id": "793f5cbdba16fd68",
