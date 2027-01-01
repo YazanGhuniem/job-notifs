@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01 08:03 UTC",
- "count": 575,
+ "updated": "2027-01-01 08:33 UTC",
+ "count": 573,
  "jobs": [
   {
    "id": "8955e46413023e04",
@@ -1834,34 +1834,6 @@
    "jid": "ec82eb16-a5b4-46e7-827a-326b33d7d2cb",
    "posted": "2026-12-01",
    "found": "2026-12-06",
-   "phd": false
-  },
-  {
-   "id": "41243f4cdf306520",
-   "pri": "California",
-   "src": "greenhouse",
-   "title": "Enterprise Security Intern (Summer 2027)",
-   "company": "Robinhood",
-   "location": "Menlo Park, CA",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312",
-   "board": "robinhood",
-   "jid": "8383312",
-   "posted": "2026-12-01",
-   "found": "2026-12-06",
-   "phd": false
-  },
-  {
-   "id": "e774c6d53591770a",
-   "pri": "California",
-   "src": "greenhouse",
-   "title": "Software Engineering Intern, iOS (Summer 2027)",
-   "company": "Robinhood",
-   "location": "Menlo Park, CA",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735",
-   "board": "robinhood",
-   "jid": "8417735",
-   "posted": "2026-12-01",
-   "found": "2026-12-01",
    "phd": false
   },
   {
