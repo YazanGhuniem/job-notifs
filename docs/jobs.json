@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02 00:27 UTC",
- "count": 571,
+ "updated": "2027-01-02 00:55 UTC",
+ "count": 570,
  "jobs": [
   {
    "id": "8955e46413023e04",
@@ -5096,20 +5096,6 @@
    "jid": "79fdda46-4ff5-42c7-b208-55f2084cdb8c",
    "posted": "2026-10-13",
    "found": "2026-12-06",
-   "phd": false
-  },
-  {
-   "id": "1eeb94d1a52d3c82",
-   "pri": "California",
-   "src": "eightfold",
-   "title": "Software Engineer Intern - Summer 2027",
-   "company": "Netflix",
-   "location": "Los Gatos,California,United States of America",
-   "url": "https://explore.jobs.netflix.net/careers/job/790318904468",
-   "board": "",
-   "jid": "JR42989",
-   "posted": "2026-10-13",
-   "found": "2026-10-19",
    "phd": false
   },
   {
